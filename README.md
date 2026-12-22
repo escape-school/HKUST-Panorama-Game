@@ -25,7 +25,7 @@
 
 ## 开始漫游
 
-**已在电脑上有完整游戏**　直接双击 [启动文件](启动文件/) 里的 `Clearwater79.exe`。运行游戏无需安装 Blender。
+**本机已有完整游戏**　直接双击 [启动文件](启动文件/) 里的 `Clearwater79.exe`。运行游戏无需安装 Blender。
 
 **第一次从仓库下载**　使用有仓库访问权限的账号，在 Windows 上安装 [Git](https://git-scm.com/download/win) 和 [Git LFS](https://git-lfs.com/)，然后在 PowerShell 中运行以下命令。
 
