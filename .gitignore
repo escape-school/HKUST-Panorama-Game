@@ -1,0 +1,15 @@
+# Restored locally from the lossless .blend.gz stored in Git LFS
+/Blender模型/清水湾79_生活实验室与咖啡廊.blend
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+/启动文件/启动游戏.lnk
+/审查/游戏测试/运行记录.txt
+/审查/游戏测试/shots47/
+/审查/游戏测试/原位56.txt
+/游戏源码与编译/build-*/
+*.restore-tmp
+Thumbs.db
+.DS_Store
+.env
+.env.*
