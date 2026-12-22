@@ -13,3 +13,8 @@ Thumbs.db
 .DS_Store
 .env
 .env.*
+
+# Restored Blender source projects
+/Blender模型/HKUST_校园.blend
+/Blender模型/HKUST_清水湾主楼.blend
+/Blender模型/独立样间_全景机位.blend
