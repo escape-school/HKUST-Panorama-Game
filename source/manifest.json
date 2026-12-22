@@ -1,0 +1,1197 @@
+[
+ {
+  "uri": "11/Data/temp0/Tile_149_73_L1.b3dm",
+  "sha256": "a3944d85ddf0dab7301a90cb20e6c47940d32cfc65b0ab70c25fbcccc99bf652",
+  "tris": 4549
+ },
+ {
+  "uri": "11/Data/temp0/Tile_149_72_L1.b3dm",
+  "sha256": "22bf75ed9e30189954a6edc22c1fe71ac28503ed70b4e6a8a6bec6d28e834646",
+  "tris": 4473
+ },
+ {
+  "uri": "11/Data/temp0/Tile_149_74_L1.b3dm",
+  "sha256": "aed8faa2d44b6a5db45df2e9916affb4f09fb84c4ce6f6ff8ccb41114ec66ea7",
+  "tris": 4607
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_73_L1.b3dm",
+  "sha256": "4640773b7769c22b3ce63cc9f15e06d5ce0d2638076d2cdde6fdfbca95379e8e",
+  "tris": 2565
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_74_L1.b3dm",
+  "sha256": "a9f0ea33094ee72417f94e444a739247a778f8ae9cd47071e670ea51a1876099",
+  "tris": 3601
+ },
+ {
+  "uri": "11/Data/temp0/Tile_149_75_L1.b3dm",
+  "sha256": "15c20d597944418fae2e4bbca1f68acc9915e8895c9bf3d30a86dce452da3a00",
+  "tris": 3135
+ },
+ {
+  "uri": "11/Data/temp0/Tile_149_71_L1.b3dm",
+  "sha256": "41133aa129844f161faef25b2fbd32486922ad9d936ff528a0b5131e323f66f1",
+  "tris": 3900
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_72_L1.b3dm",
+  "sha256": "26a1a652093168bb878dd1e447b9f91423eb0d715199f09d0b9e00e89ce1d900",
+  "tris": 2132
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_71_L1.b3dm",
+  "sha256": "7e5e41a8455f6a4f5d703bb30617688e19277cb795febc8f7f9a4cee63abdb55",
+  "tris": 1956
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_75_L1.b3dm",
+  "sha256": "65abc0244645703f722052a1ff983736504639fbc213959ea6e2d4acfeac5433",
+  "tris": 3647
+ },
+ {
+  "uri": "11/Data/temp0/Tile_149_70_L1.b3dm",
+  "sha256": "20618a1ea3803e1a031db47407fdf8057fb709bb1fcf9c57c4fa5072c8b0c72e",
+  "tris": 4102
+ },
+ {
+  "uri": "11/Data/temp0/Tile_148_70_L1.b3dm",
+  "sha256": "5c39bf1e4922811df54101dd6abb797fc729f3128ca886552ebaa966e91429b2",
+  "tris": 2821
+ },
+ {
+  "uri": "11/Data/temp0/Tile_74_38_L2.b3dm",
+  "sha256": "7fa86868678df47cf4f9da81bbb0902e495ed61a014b097cf18bd515c57145c0",
+  "tris": 3237
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003330.b3dm",
+  "sha256": "85bd6c8f4f3968d75180b88e30bcf4818c39bd7170647a434fc625aee928d893",
+  "tris": 5708
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003324.b3dm",
+  "sha256": "080234f42bb7b62d300d605e3291b850f0f1f5406d5961a16438165df392e719",
+  "tris": 5463
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003322.b3dm",
+  "sha256": "6d8246a76eef9d034fd4dd0f827591634d069c873977b53659f832999f1d7fb3",
+  "tris": 2795
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003310.b3dm",
+  "sha256": "8f1a52d022d9ea5b888677aa51b25b1d42003e57369a0f7f434d191a907613e3",
+  "tris": 12980
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003303.b3dm",
+  "sha256": "09b1255d69f7805feddba9f0d004b878aff24777c14fb6c6ccb524b952549274",
+  "tris": 3058
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003323.b3dm",
+  "sha256": "fd7a6f7ad562cf5d1b80a7a7203c94e9132c7fb074f2ee71bf7dcb3cf6ff7616",
+  "tris": 5063
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003321.b3dm",
+  "sha256": "e3b205aa4d89e80f939c5bf18d14d1642cf90f1586fb3b74b4cebfb4a4c4a6f2",
+  "tris": 3322
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003320.b3dm",
+  "sha256": "af12e9ef7bd13bc910800bf3f757627ec390408d01d87d2d828b00a4e470f959",
+  "tris": 1653
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003325.b3dm",
+  "sha256": "d3408cb4128fa52b7a6470bb6c8116ca7b4e900065b97cb8fbcab8dce955ff64",
+  "tris": 211
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003301.b3dm",
+  "sha256": "ee96ba5089fd31cc0ebb141438e4a083b5d807180329e726561bfac1a606782d",
+  "tris": 3867
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003302.b3dm",
+  "sha256": "c3dd829643a296003923674789a250a232dffdc1efd1dc319b66b835cad95d47",
+  "tris": 6025
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003304.b3dm",
+  "sha256": "dd3d0172950c6b5b79547476e248f10544aa0216ed9a0f30182cf67a476ca1d1",
+  "tris": 596
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L20_003300.b3dm",
+  "sha256": "ade8a85de1a9c671876fe7032fde0962f6340e21fdd4ca50866cc0bec64f4f2f",
+  "tris": 6893
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0031.b3dm",
+  "sha256": "9592c72e037448314cc6e863699d722948b8df4f676d93ed28280b5fb033872a",
+  "tris": 5409
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0032.b3dm",
+  "sha256": "1e5af813987c83fa02199e106f7129640bdedec1013616ef2e32b3360c4d2a62",
+  "tris": 4127
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0030.b3dm",
+  "sha256": "7272a2e4db64bb6d00c542a807f75649a30483e796c243fb19f3094da5635b58",
+  "tris": 4337
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0023.b3dm",
+  "sha256": "1b99c5704bcb5320dd285b6e6d79cabbddce70871f0f38e4f739f282c926fe78",
+  "tris": 3583
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0021.b3dm",
+  "sha256": "5421a459ad2c800a0eb36ea3ba3a88ca0ce9eea3c252ccae34b236aaa098a0ee",
+  "tris": 4476
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L17_001.b3dm",
+  "sha256": "ef6da78316b84670e6bac5e0ac996ec0c896b73f284c79a475367b38cfa6f6aa",
+  "tris": 6240
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0022.b3dm",
+  "sha256": "4f5db113334a2ebd4ce0bc1bf8a5632283b5dccfac7bb77f7a5e894a6c771116",
+  "tris": 3023
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L18_0020.b3dm",
+  "sha256": "443353e649bd0c8eb97c3aefb2bca9fef9e5bf8f90e6a1477db6667b1cae0f89",
+  "tris": 3717
+ },
+ {
+  "uri": "12/Data/Tile_+300_+146/Tile_+300_+146_L17_000.b3dm",
+  "sha256": "73fb0a03be841f8da6bf3f501ca2782990d4c2d760ddf59432cb2c3999c9cd32",
+  "tris": 6360
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00110.b3dm",
+  "sha256": "1a570cbfc0f22eda4f2fffce6e079e7b82ec4280cf9ff5dfb88bc87d577c5c5f",
+  "tris": 6832
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00112.b3dm",
+  "sha256": "701cf0039d9e004ff3bfd83883378147240ceab2a4879c5a70498a83345577a5",
+  "tris": 7847
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00113.b3dm",
+  "sha256": "636af4ece855f07b5a3cb786b8a7158684d033b854e9def11db89a6d748986f7",
+  "tris": 6824
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00111.b3dm",
+  "sha256": "cbe584bafd517385980d87a4507f948cf1ae29c92ac714ccfe863b2b7c4fca4e",
+  "tris": 8715
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00100.b3dm",
+  "sha256": "b683112fd08c1f6fcbf992165ec835730a400f2bc5e437447bd9063621faf659",
+  "tris": 1384
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00130.b3dm",
+  "sha256": "85a3163540979c01ce44e236857c40456e4a311dc95f2bf5b21294e36d834f0a",
+  "tris": 6702
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00101.b3dm",
+  "sha256": "35426b2da4aa31a05ec62e009c9eda057fe2b8eb084dd24dde4a6374f26009a2",
+  "tris": 3302
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00132.b3dm",
+  "sha256": "b176818515a0182abc59eca6cf639cf8fcbf52482a315f101f891d15ef75902e",
+  "tris": 4529
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00102.b3dm",
+  "sha256": "35f4b90481005b9ab9adb744f50c7e66c47eb9b55b7d07feae68aa6891171c20",
+  "tris": 2499
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00122.b3dm",
+  "sha256": "0045a73ef1ccd69e3402b2ce6ec7c69c2af19225c4cd0a21d9964708472df8da",
+  "tris": 4204
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00131.b3dm",
+  "sha256": "fe5d8ebbb349610cf9e858adc4ab66968a4510e9b7ab1132d90a30ac6c5a816d",
+  "tris": 7569
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00120.b3dm",
+  "sha256": "bdeb6fe36b295254b32e9af4b5db790ead03302e46b4d932fab15d401b0b86f8",
+  "tris": 1775
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00121.b3dm",
+  "sha256": "547f71801927e350d1379dacef50070abdd958e74c18ab463a2637d792602104",
+  "tris": 6352
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L20_00123.b3dm",
+  "sha256": "14657aa449c3c99ef4dfeb5e8ad9b6e7b6ebe517913e520a3e8a5f45585a208e",
+  "tris": 8711
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L19_0031.b3dm",
+  "sha256": "f0ce10bc54fc63c1ac8ce7aa4b4fb840af5920b92c9e043640fb7e624c9f503e",
+  "tris": 5841
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L19_0030.b3dm",
+  "sha256": "18b25ade47011ddeb8dc5c4c28ae8a45eb60ec8e81db159b5207f91b96a406a7",
+  "tris": 5152
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L18_000.b3dm",
+  "sha256": "895c3d6aab001051186d26907e634e6dbde8c97dc50d4240436e7800bb32a480",
+  "tris": 7737
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L19_0033.b3dm",
+  "sha256": "f613857e88dd2522df231d26f2c94b4a41390377834b8163d50c43870feab38d",
+  "tris": 11058
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L19_0032.b3dm",
+  "sha256": "3ccea1743429134831998fac2fead0cce59fe28c6b74f335ed3e7034f4ccf121",
+  "tris": 6717
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L18_0031.b3dm",
+  "sha256": "b0391886324402290d0d2cb83b074612c5e51fa37f9524edd90b06bdcacc6b80",
+  "tris": 356
+ },
+ {
+  "uri": "12/Data/Tile_+301_+146/Tile_+301_+146_L18_002.b3dm",
+  "sha256": "dd50bd8453451eece9830329cbca2d4320a1f5eef55f7fa18900a89ce29a7f17",
+  "tris": 11528
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00000.b3dm",
+  "sha256": "d2be6b997c8ed2ae4b0daaf29bfe908dfdbd952ea6a4ab4fe5d6d948866095a8",
+  "tris": 10282
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00002.b3dm",
+  "sha256": "db56a5e0e26035be46d3e4d726342881d1306da55805b25bc9bdfc003d3d737a",
+  "tris": 1704
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00001.b3dm",
+  "sha256": "5056072c83cd29f09392febc65d3099b86a64b78c2297580dc8036390c2e3e57",
+  "tris": 8817
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00011.b3dm",
+  "sha256": "34bae92044fce40aabb85007ac9d0b4bdfeaac30948098196262ada54ce7f750",
+  "tris": 8193
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00022.b3dm",
+  "sha256": "8e3d68c49f347416177a0f72018916af646cb76e9a58ef7094d9d212b76e4fe4",
+  "tris": 3904
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00021.b3dm",
+  "sha256": "52c242a3124b8f21391321b74de43975e932f479994736607ba6e87c4b47c9f7",
+  "tris": 6944
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00013.b3dm",
+  "sha256": "a9ac9c7347e7d40793d769147ec511a7097c528e3cc5d39446c6c6fa5b03ec89",
+  "tris": 3761
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00020.b3dm",
+  "sha256": "e2e4b569eae451d26223342679e25a1a81a19717d2aa10ecfa4959e7e04da4a0",
+  "tris": 8422
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00012.b3dm",
+  "sha256": "87fb9dca0cebc3cd5bfd2c4c582a1b6832fb0b2f545d1f7c0539f30c1837fa77",
+  "tris": 4909
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00010.b3dm",
+  "sha256": "ebae3be362e1ff07859aadb439bcc578990de9b98b9e99b6fb1307411dc3cb5f",
+  "tris": 4947
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00032.b3dm",
+  "sha256": "a4d388ddd90160a32fb2c52f4416450158b89cf55f3a6115d70da8c2883966a5",
+  "tris": 2865
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00030.b3dm",
+  "sha256": "a9eef61c670f0aeb0da3daa2a53cc7d5f038dea381dc8289034dbafabfb28191",
+  "tris": 7211
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L20_00031.b3dm",
+  "sha256": "d36af073cf4b2c1dabcabe7a78234f0da22c17abefc8eac038d42cb7cc06b9a3",
+  "tris": 8863
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0020.b3dm",
+  "sha256": "1ed22bb6d3134666178f4265d978d7cf8d0e680a7c7abf3ea6900ca579c999f1",
+  "tris": 2397
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0010.b3dm",
+  "sha256": "1d329b16d3ab444d13f88ded487c0cfe7c852e96e30a4f09bd5199dcaeae495a",
+  "tris": 3287
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0021.b3dm",
+  "sha256": "b55e19bf62fe2cb32593e880cc4113b74d2a9118b619f2020ede4a51387039d7",
+  "tris": 1573
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0012.b3dm",
+  "sha256": "dcf510586ad59434149700722843b351700ff433c02ff27fa6ec668d52832e3b",
+  "tris": 11377
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0030.b3dm",
+  "sha256": "907d0e9dd71ad59085cb0851c39b0b55cd48e513da232d7064f891060d582818",
+  "tris": 3508
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0011.b3dm",
+  "sha256": "e81846311906d86eb2050e1922c067248d7191b40a997fdfa7fc6253eb2739ff",
+  "tris": 6671
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0022.b3dm",
+  "sha256": "9d9285a7aac3379ae5fef5508a2833207b455578509ccabf7b10eb3e1a41de0e",
+  "tris": 13057
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0023.b3dm",
+  "sha256": "447759c3d772741f4efc00f6e7a8db249ec30fcb55541b30ef6b234e2d521c77",
+  "tris": 10716
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0013.b3dm",
+  "sha256": "f1ce82928ad595aae44197b8dbab929427c5d2d4820e3532950115070868be78",
+  "tris": 14319
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0031.b3dm",
+  "sha256": "b489196f52e415fa6f94df2350f8b482e15a1f9075a98e0ab3ffd72eaec51dcd",
+  "tris": 5160
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0032.b3dm",
+  "sha256": "936fffc57178fa3bc5257a00e3c296a0b9ef260fa8a5ce86852f036f78f60351",
+  "tris": 13608
+ },
+ {
+  "uri": "12/Data/Tile_+301_+147/Tile_+301_+147_L19_0033.b3dm",
+  "sha256": "3c7b40d72033c96ae262139a6edccee9ee8cb685df93bfae63eaa93a827b4077",
+  "tris": 19953
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L20_00223.b3dm",
+  "sha256": "d0a42edba9ed619cb704f8989fbf6027ba5610a94ac95dd51b368621ce1e60b0",
+  "tris": 9311
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L20_00220.b3dm",
+  "sha256": "779a55872f3ecaf5efedc4c21db07adcc2a8c8b44912921721c11d621142604c",
+  "tris": 9802
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L20_00221.b3dm",
+  "sha256": "7cc17032b2c6f9ae9cbd3208a19c95579d3d453d1ed4351a49e03578bd9a2b08",
+  "tris": 7887
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L20_00222.b3dm",
+  "sha256": "87a13259e0c66d941cc3f7383f002ae6e4471b1fe95835318fb76daf6232f44f",
+  "tris": 9419
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0020.b3dm",
+  "sha256": "cedb19a13edf7cc33e4d672033248e9a6008db47d28b3de40b09efb0608199dc",
+  "tris": 10141
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0023.b3dm",
+  "sha256": "890febe5fe322e277c81cff1f419f3968f0b9304bedec40968a5f159ff687099",
+  "tris": 6787
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0021.b3dm",
+  "sha256": "ec381a85372ae105cc8e1a080d33084509330dba253597bdd721067cda9b39b0",
+  "tris": 11133
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0032.b3dm",
+  "sha256": "e61008d1267a5e9afe5047f6a6b8185be4bf71b3c9e25e6aafba1a753f016cd7",
+  "tris": 3761
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0030.b3dm",
+  "sha256": "dcc8051bcdd76cd10ffb6393dd876b70d179d8fe73cd8c6d271b68077f5bf96c",
+  "tris": 7347
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L18_000.b3dm",
+  "sha256": "92bae5bc8ce9b89d8543ffb45978161260c72d18a95a57e67ba2b0ea59140d14",
+  "tris": 8946
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0033.b3dm",
+  "sha256": "292d29678db068ec5d353e2b96c9608f3d7ccecf2abe20edde488815ae43eee5",
+  "tris": 5926
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L19_0031.b3dm",
+  "sha256": "d362372d0cc9da31ef93fe1c82dc3b821b8c54002c701ddbe6ddb10579985704",
+  "tris": 9756
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L18_0031.b3dm",
+  "sha256": "2ba4d1b5957ade22c54214826c74233aa15f459fbcc5a057d55695f20db05e36",
+  "tris": 544
+ },
+ {
+  "uri": "12/Data/Tile_+300_+147/Tile_+300_+147_L18_001.b3dm",
+  "sha256": "4d7e2a286069a3250f9149c150a1dd8162e810df1ad16b5268cacb4bfc3483d7",
+  "tris": 9202
+ },
+ {
+  "uri": "12/Data/Tile_+302_+147/Tile_+302_+147_L18_000.b3dm",
+  "sha256": "6e854d6062220c14ad69f33db2b21fb300e6550b3475d3e6cf00261112071b3f",
+  "tris": 12993
+ },
+ {
+  "uri": "12/Data/Tile_+302_+147/Tile_+302_+147_L18_002.b3dm",
+  "sha256": "b2fded53c2d0e50b351ed80e45d6a8b5074d4ff47109e3f3633d752ddc0e1669",
+  "tris": 9769
+ },
+ {
+  "uri": "12/Data/Tile_+302_+147/Tile_+302_+147_L18_001.b3dm",
+  "sha256": "1300c4ce7cf4f7c3bbd718d221ca500b0618c52c189ac89f93e00855fc57a3d1",
+  "tris": 10067
+ },
+ {
+  "uri": "12/Data/Tile_+302_+147/Tile_+302_+147_L18_0031.b3dm",
+  "sha256": "1990934ec0894f7fb13079034100543165437b3086c9df5a0c2bb48f95aee0d6",
+  "tris": 1108
+ },
+ {
+  "uri": "12/Data/Tile_+302_+147/Tile_+302_+147_L18_003.b3dm",
+  "sha256": "f8cc39309d1fed9d0ed980d85edbfd634ff2edcb33db1e2c4eb602526751af8e",
+  "tris": 11010
+ },
+ {
+  "uri": "12/Data/Tile_+302_+146/Tile_+302_+146_L18_001.b3dm",
+  "sha256": "cd3c0110380e80c94f6c4eecb88f1eab9b685b7d54a06e673254d0f834b6a783",
+  "tris": 8350
+ },
+ {
+  "uri": "12/Data/Tile_+302_+146/Tile_+302_+146_L18_000.b3dm",
+  "sha256": "bc62a70b8376ef23a52a12a2a13d71a19059cc83a99c6e677424cd601b8e054f",
+  "tris": 7559
+ },
+ {
+  "uri": "12/Data/Tile_+302_+146/Tile_+302_+146_L18_003.b3dm",
+  "sha256": "623c4ae77c5824643db55da697f9dfea14e7fc328f048fc5f3e6e0acdf2fa2fa",
+  "tris": 10929
+ },
+ {
+  "uri": "12/Data/Tile_+302_+146/Tile_+302_+146_L18_002.b3dm",
+  "sha256": "3bb13c673971ffbe7c271ce372fa598ad4ba793f8aee8a98f7ecc59de53e383a",
+  "tris": 7274
+ },
+ {
+  "uri": "12/Data/Tile_+301_+145/Tile_+301_+145_L18_001.b3dm",
+  "sha256": "d73e8098641744fb90173ad7ef0deb7f355eb30fc11cbd7bac5c141623be773d",
+  "tris": 7189
+ },
+ {
+  "uri": "12/Data/Tile_+301_+145/Tile_+301_+145_L18_003.b3dm",
+  "sha256": "183c540a62dcb292d4eeec7794931e71b598259654d10f6b4724b3bd8de42893",
+  "tris": 12466
+ },
+ {
+  "uri": "12/Data/Tile_+301_+145/Tile_+301_+145_L18_0031.b3dm",
+  "sha256": "f7dcb916d59423fab88f2eda5d3be7c9f11300af64cbca5a3facd5db2f7e355f",
+  "tris": 506
+ },
+ {
+  "uri": "12/Data/Tile_+301_+145/Tile_+301_+145_L18_000.b3dm",
+  "sha256": "352fedc6b1213740beb3768e817f610db345ef2d72e9756ff7e9628bf75e8a6e",
+  "tris": 6960
+ },
+ {
+  "uri": "12/Data/Tile_+301_+145/Tile_+301_+145_L18_002.b3dm",
+  "sha256": "6572f190a23595b59c9934a8bba8a57b6f563b3ff76c9060122872f7eaf0a94d",
+  "tris": 11678
+ },
+ {
+  "uri": "12/Data/Tile_+300_+148/Tile_+300_+148_L17_00.b3dm",
+  "sha256": "e5980f30061de8d155a8d12780f2e774443f0e0819ed884725ca7874c545d3f2",
+  "tris": 15729
+ },
+ {
+  "uri": "12/Data/Tile_+301_+148/Tile_+301_+148_L17_00.b3dm",
+  "sha256": "2ea8dfbf554d8801296f5bfccb2aa6c10d4b58170bdb2de2bb1bea04aea3e61b",
+  "tris": 10331
+ },
+ {
+  "uri": "12/Data/Tile_+300_+145/Tile_+300_+145_L17_00.b3dm",
+  "sha256": "2af3de6eb681bc06d7522c2339c5c0b494c46f585c0c327986f1ac88ec444812",
+  "tris": 11215
+ },
+ {
+  "uri": "12/Data/Tile_+302_+148/Tile_+302_+148_L18_000.b3dm",
+  "sha256": "20639e77e133c7a7c94b4fd3d0f3c54668d49ef763b47cb664ce22a328fb60a9",
+  "tris": 9237
+ },
+ {
+  "uri": "12/Data/Tile_+302_+148/Tile_+302_+148_L18_0031.b3dm",
+  "sha256": "83a5ad4d0f5d5b8b345b4d2986239a3d7e0596312d50a878a8ceb305c4a9c0b6",
+  "tris": 1693
+ },
+ {
+  "uri": "12/Data/Tile_+302_+148/Tile_+302_+148_L18_001.b3dm",
+  "sha256": "4118cc409924e2abaa59467f08c66b9d32e7eb299fa0564ecbba32061ea7ed84",
+  "tris": 7418
+ },
+ {
+  "uri": "12/Data/Tile_+302_+148/Tile_+302_+148_L18_002.b3dm",
+  "sha256": "f733dd9333918cfd55713104527c7b347663c80f3ff6641818318494320bd09b",
+  "tris": 7797
+ },
+ {
+  "uri": "12/Data/Tile_+302_+148/Tile_+302_+148_L18_003.b3dm",
+  "sha256": "383aa8baeac5a51396b7f1ea68cef76e50f564a4b524ed2f103b99330c5e3612",
+  "tris": 8756
+ },
+ {
+  "uri": "12/Data/Tile_+302_+145/Tile_+302_+145_L17_00.b3dm",
+  "sha256": "7498174f85cfc0048505b00f16cb96d24bf1945579c3c988abc5003fd18ecf88",
+  "tris": 11948
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0000.b3dm",
+  "sha256": "0eff5a3af380b20a65e9ee8c04089d59c440980080d3668cc3d51517c1107375",
+  "tris": 6389
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0002.b3dm",
+  "sha256": "c8085d5ae09715eb7d00dd0182e56b14334ce93bdd5c01d2971ac22ec816d25d",
+  "tris": 8331
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0020.b3dm",
+  "sha256": "a2ff6ca150606d13d3a3375487874d82da0625548c3bfba5fcadd5f4ff60edb2",
+  "tris": 9680
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L17_0031.b3dm",
+  "sha256": "f1f33d14c70919c6b2862d8db8734439f5cf3ea94679952d2be8ffed6b55d3ff",
+  "tris": 964
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0022.b3dm",
+  "sha256": "309693583deaab06512e65faaa87751ec8adb8f7cf41b3effda6c3c4a102a00b",
+  "tris": 9510
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0001.b3dm",
+  "sha256": "35d7d7053eb3f837b63e1db4658ca2070e78866b7b437cdb68d35cd8b7f0ef72",
+  "tris": 6152
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0003.b3dm",
+  "sha256": "b7cac1f8665ea369243cd5b705a780a784702dd99c5a7e72372c16c33fed5d5c",
+  "tris": 5358
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0021.b3dm",
+  "sha256": "9bb28475effb8be9e267ab44173b9c8135b42b0b2262557df1791d4ef62ea7d9",
+  "tris": 8741
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0023.b3dm",
+  "sha256": "5cbffcd010e224a981141654c915e2210e9e0cdec3a6a60e4998a802af30ba2e",
+  "tris": 10031
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0010.b3dm",
+  "sha256": "7595619580498298d2e022193d3749fc62e8b63060a5e7ccfa9e8fbcf71d046c",
+  "tris": 10839
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0012.b3dm",
+  "sha256": "3815c467bee40574ff17715592cf75e037af1618d80890c932e1357a8d2baee5",
+  "tris": 4906
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0030.b3dm",
+  "sha256": "18536e279a466e55e362d5af0b18540063b6f50af12ea6948a1ceb4433748532",
+  "tris": 6857
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0032.b3dm",
+  "sha256": "98d625bba59c7e39400deae62893009d6c061e06c4660ccb166a8ff71ffd2746",
+  "tris": 3046
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0011.b3dm",
+  "sha256": "c782fb0960157101d00d08e932cff1ebd5cbc05d6b2ade977d0bedf48d81cb44",
+  "tris": 7414
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0013.b3dm",
+  "sha256": "e4c6ad0f5dd73699edc63afa480881bc879e01b213cbaca230a54d8b0610951a",
+  "tris": 5002
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0031.b3dm",
+  "sha256": "8e75c503632531f9c74936428c34039e66f8546925ab11da519ed692b10fcdbe",
+  "tris": 4031
+ },
+ {
+  "uri": "12/Data/Tile_+303_+147/Tile_+303_+147_L18_0033.b3dm",
+  "sha256": "be0dbbeac9a9739717cb83047701eb70aac048f2de913804b4bea1cad6e55b27",
+  "tris": 225
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0011.b3dm",
+  "sha256": "0d8a54a968fc31610b09e3264a8e2c2807f7294612e368f6b46954ba0c92f939",
+  "tris": 9740
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0010.b3dm",
+  "sha256": "e46cf472cda2cf0cfa65f8086267d7b786e5bc8b60b585370b1c4a3d14995eba",
+  "tris": 7355
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0001.b3dm",
+  "sha256": "5815a771f456390d1322d1b1cbc313d6a9f130241a6c92631ecb1280ffef62b9",
+  "tris": 6717
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0000.b3dm",
+  "sha256": "caccc31bef078fadc55d09fb3d53f823e1faeba782bb455354e30228a7da23d3",
+  "tris": 6738
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0013.b3dm",
+  "sha256": "66041d7370471e8d807651331d6175ee6d05325e9d28e48ce5c025719065280d",
+  "tris": 5622
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0012.b3dm",
+  "sha256": "0e272db63a2ef6c31377d9e694cf3e22855264f0d0c6c38a051542babc8dfb5e",
+  "tris": 7163
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0003.b3dm",
+  "sha256": "275998ba11d15ddaf811458aac8c05433a6ea3559b60fdaf039323c26b21bed3",
+  "tris": 9187
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0002.b3dm",
+  "sha256": "dbf44e4091b6eaa7ad0018439dcf4b80e3242380c4766a08b7cd769190b13317",
+  "tris": 7646
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0031.b3dm",
+  "sha256": "b7229f09d391e59e3b13f639ec17a9b4bdce17553fd5b73fb61e9ffa73c4b6ca",
+  "tris": 7331
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0030.b3dm",
+  "sha256": "7bba43bac279a77b8c4d80612937af08f11b42ce0927f9afe09b711956856c1a",
+  "tris": 7475
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0021.b3dm",
+  "sha256": "9192ae2c7b119665f51b2e776f734fa1ec33833594ea497e6d9cca51ec155131",
+  "tris": 8941
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L17_0031.b3dm",
+  "sha256": "39b58c5cbbfd0e9182aca3993a925faea319880b33fe043ec44d63bedb6708dc",
+  "tris": 274
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0020.b3dm",
+  "sha256": "522a7bfcbfb2827888bd25ed6fcf542330460787b24945d37975d280751d52e3",
+  "tris": 6480
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0033.b3dm",
+  "sha256": "a697abf663fbd4891182c1a1eb7da636538a0b3b372b5a6f7fdcc92626a03c48",
+  "tris": 8251
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0032.b3dm",
+  "sha256": "cb366d58ea387f4213f06b7ead1b48978c6e19aa0bbc4bb83435cb722bd07e67",
+  "tris": 6219
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0023.b3dm",
+  "sha256": "ee680055fed65053afee03d794f7bb1b2fff017b05c49ad17e942b5b0a8bac6e",
+  "tris": 6157
+ },
+ {
+  "uri": "12/Data/Tile_+303_+146/Tile_+303_+146_L18_0022.b3dm",
+  "sha256": "a5a8c06b9460f07c54ab4d155bc5de1ef37b7afbe7814cc10922dd4787d868a1",
+  "tris": 6748
+ },
+ {
+  "uri": "12/Data/Tile_+300_+144/Tile_+300_+144_L17_00.b3dm",
+  "sha256": "fbd2cfa816e5afee5f83ca4c16c769020ff50e08410d4503605aafe0ebbcb81f",
+  "tris": 14257
+ },
+ {
+  "uri": "12/Data/Tile_+301_+144/Tile_+301_+144_L17_00.b3dm",
+  "sha256": "fcf19568d00f249f21022166288af3df8cc5d309c272a6227faf5f3eda58dad1",
+  "tris": 11990
+ },
+ {
+  "uri": "12/Data/Tile_+301_+149/Tile_+301_+149_L17_00.b3dm",
+  "sha256": "dd8b033c74c64b40214f84f2fa14d823a085bb35b266d2d5a7fc285455bfdafd",
+  "tris": 15927
+ },
+ {
+  "uri": "12/Data/Tile_+300_+149/Tile_+300_+149_L17_00.b3dm",
+  "sha256": "d6547522c921a116b4939b8641391d8bba7edbe2f22515962420af51fbfd8b0b",
+  "tris": 17118
+ },
+ {
+  "uri": "12/Data/Tile_+303_+145/Tile_+303_+145_L17_00.b3dm",
+  "sha256": "b3adb22b6ca1d5632e7487cc2c16aa3110560989a4bb7e27d33f1218d5c86703",
+  "tris": 16848
+ },
+ {
+  "uri": "12/Data/Tile_+302_+149/Tile_+302_+149_L16_00.b3dm",
+  "sha256": "63694b52822d996492b9fd790a724e04a24625bdbc859cf61b4be6ef8cccff50",
+  "tris": 29842
+ },
+ {
+  "uri": "12/Data/Tile_+302_+144/Tile_+302_+144_L17_00.b3dm",
+  "sha256": "094d5b5a76d476e3ad4f9089d8f6097eb786096ac1fbf041496a45971e4f5749",
+  "tris": 16626
+ },
+ {
+  "uri": "12/Data/Tile_+303_+148/Tile_+303_+148_L17_000.b3dm",
+  "sha256": "5610d3e48f2a1998ede859f9f01c5fc6ac0adab51baf936b8dfe400c454a6c5b",
+  "tris": 20343
+ },
+ {
+  "uri": "12/Data/Tile_+303_+148/Tile_+303_+148_L17_001.b3dm",
+  "sha256": "ef9cb8543e1057b3714845a5ecbd3d829a16c2dc3b0168bd4e1b67ea2b0d8684",
+  "tris": 14903
+ },
+ {
+  "uri": "12/Data/Tile_+303_+148/Tile_+303_+148_L17_002.b3dm",
+  "sha256": "6616c4ab73b0cef223c8e67a05ae692b290cffbc5eadef7ee14dfbe527b2d878",
+  "tris": 8179
+ },
+ {
+  "uri": "12/Data/Tile_+303_+148/Tile_+303_+148_L17_003.b3dm",
+  "sha256": "9e89d51c8771b7b332ed1ac9e4d79caf8f96cef897d2e99243d30ffa54162350",
+  "tris": 6825
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0011.b3dm",
+  "sha256": "35e2abbdca31e815697f5594e7faa5ffc4af8ec1740bbc0c3b35c720dc2e55f2",
+  "tris": 8685
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0010.b3dm",
+  "sha256": "7d09b517cf187d5c486c5a92b97aba310f27010133bbfc6f7e7e1493494301f8",
+  "tris": 11575
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0001.b3dm",
+  "sha256": "49c3c7dfac48148bce468fd8eada80d2ab9d4c61b013e25a897c7ac503e37fdf",
+  "tris": 6789
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0000.b3dm",
+  "sha256": "a8d089cd3028b15e0687ebe5575c1f486015abde260b9acd1075068717bc9e4b",
+  "tris": 11523
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0013.b3dm",
+  "sha256": "ea99d364a2b1de8c0d08ad83a5aca3d8ad1e773df278ee3c17464ab40391d7c7",
+  "tris": 5298
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0012.b3dm",
+  "sha256": "04d79c1b5660d14b33bc3cc710d0dd0fbeca3412dd89e80683a5d87b45929b7a",
+  "tris": 4946
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0003.b3dm",
+  "sha256": "f8995d770c80b561d26a70c22053a2dcb36d2b6d02962dd8fd53fd5f249f19d0",
+  "tris": 8758
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0002.b3dm",
+  "sha256": "506b8dfb6e6cb0ee10fb0da5110fdafbc2bda6b94cdac09c0d34e3e9c3aafc5f",
+  "tris": 10159
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L17_0031.b3dm",
+  "sha256": "897fc663babe310b6d467c5c433440e1f407bc0fa7a0884b7d65d3cdc343859f",
+  "tris": 1622
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0031.b3dm",
+  "sha256": "25e4fc5a9e24e4446207752a9e92b7dc5b39ea29ea1b16e6da76ba5999cef33f",
+  "tris": 4259
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0030.b3dm",
+  "sha256": "daecc17d9e02f686b2b639c262040edecbb69f8a98c7c4f76b6f990f47d2fba6",
+  "tris": 3812
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0021.b3dm",
+  "sha256": "3fa228adca902987b2fdd7a57e7ace3f2078690f204d3c7b1af57727da2264bd",
+  "tris": 4990
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0020.b3dm",
+  "sha256": "e760c6af429dd8b885c611077e71711edd0dec491393a24b1dcb7e513797af52",
+  "tris": 5825
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0033.b3dm",
+  "sha256": "51f0eadee88d2a457c6e06ce07c075fbbb8f499d88b883cf62bc56dedf8b1709",
+  "tris": 8466
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0032.b3dm",
+  "sha256": "a8fec46f3e24b97cc41f5c5338d4f65287b953397c4920579a1ec6fb30f51066",
+  "tris": 4336
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0023.b3dm",
+  "sha256": "acde4cf5efab1808f090218db2e902b9eac4c1b45d283e9ac3e6cd9b328f7f37",
+  "tris": 4863
+ },
+ {
+  "uri": "12/Data/Tile_+304_+146/Tile_+304_+146_L18_0022.b3dm",
+  "sha256": "ac21c43eae9ec1b3c2f7f53a3a5e86e3ddb3aae5f1f39d5f71b0e339b5fffab2",
+  "tris": 9681
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0000.b3dm",
+  "sha256": "7e91b9bbd3856cbe48774f879cbc62c3d2d5523e305e61a1787e3a590d814653",
+  "tris": 8194
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0001.b3dm",
+  "sha256": "4bacc8a81aad230066dcfc20d2c8b5aa7049b8643e8ae47641996738463b7233",
+  "tris": 8050
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L17_001.b3dm",
+  "sha256": "15210650863c5903a1a1d26e2901d2495800c096697b516f0cc1c85d467fcf20",
+  "tris": 7911
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0002.b3dm",
+  "sha256": "87d0709b6de0b2bb0c7c4e063c4c46d3f6c2e8d6dd97997a4e2e0edf0f66ed6f",
+  "tris": 3996
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0003.b3dm",
+  "sha256": "ae1d1ac8d5db98e4949f8f292738ed56d93be374a47016cd21cb919d4a02b72d",
+  "tris": 4152
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0020.b3dm",
+  "sha256": "3deac02910ecb9c7b79b4c215a97efa1a61bf56c17b9d5d56ceb63dfa36db095",
+  "tris": 5266
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0021.b3dm",
+  "sha256": "1146e05de1b1e0778de0494c2e2d602034a2042c09570c0c77d2a265f26d732f",
+  "tris": 3093
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L17_003.b3dm",
+  "sha256": "950158c54127ac23e1b3865c19a2813f283dc6646cafe656a1693760ebf14350",
+  "tris": 6537
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0022.b3dm",
+  "sha256": "c7369868e973cc72b87660b28257bf838857f24464e0e93cb22d574f1f0b1905",
+  "tris": 7981
+ },
+ {
+  "uri": "12/Data/Tile_+304_+147/Tile_+304_+147_L18_0023.b3dm",
+  "sha256": "d984ce59cc5355208158eb9bb52185552fce97b0363102352c65fdb7942f3fac",
+  "tris": 3047
+ },
+ {
+  "uri": "12/Data/Tile_+303_+144/Tile_+303_+144_L17_00.b3dm",
+  "sha256": "fbf94db3f41c8632b389330165d7c53f2dea487a616138e5ab109079dbb81ab2",
+  "tris": 12547
+ },
+ {
+  "uri": "12/Data/Tile_+303_+149/Tile_+303_+149_L17_00.b3dm",
+  "sha256": "da7d65038a003a1e633d81ae724b36870afa01b7fb46ea16bfd747cd51fd814d",
+  "tris": 24803
+ },
+ {
+  "uri": "12/Data/Tile_+304_+148/Tile_+304_+148_L17_00.b3dm",
+  "sha256": "a89797e40b870fce1ef08cade094f0269e809fba2be863f79402e404ec88b5e5",
+  "tris": 19611
+ },
+ {
+  "uri": "12/Data/Tile_+304_+145/Tile_+304_+145_L16_00.b3dm",
+  "sha256": "057ac91ddcd3fac7c444fcd9a8171d2c5ec5fc2b5bf01e3e775f2a10de8c58c7",
+  "tris": 14375
+ },
+ {
+  "uri": "12/Data/temp0/Tile_150_75_L1.b3dm",
+  "sha256": "e6a79e34dd846af64c3f88964cef3ea0485596b582028e1da2475eb64711222d",
+  "tris": 2746
+ },
+ {
+  "uri": "12/Data/temp0/Tile_150_71_L1.b3dm",
+  "sha256": "ef3a3b077156c2dfc96ab801301c5e2ec7242b049eee4f451f59778078381363",
+  "tris": 3978
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L18_0000.b3dm",
+  "sha256": "a9a4438484826fb5ed0316ec59366b6e4a31aa62ef185fe0c2d2028157791aee",
+  "tris": 7695
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L17_0031.b3dm",
+  "sha256": "a3feee0c843e5e24abc268c8f0a8efeec704167f3c9e875bc224f956a025eca2",
+  "tris": 100
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L18_0002.b3dm",
+  "sha256": "d75ed2a36bf481f5bb115be6b2df4644af053c1a16532c86970c00032d8ac146",
+  "tris": 3026
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L17_002.b3dm",
+  "sha256": "04aa2033d43b5d67d92952708c1527ab98381a81de85f7dcd889d9130bba3ca7",
+  "tris": 2912
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L18_0001.b3dm",
+  "sha256": "6cdda07149a9f6b37f7af3a08a3e3ac0005c608eaa1dd8954dfc8edd0a009de6",
+  "tris": 3643
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L18_0010.b3dm",
+  "sha256": "93c6660a896e67359b0390ffbf1d3c4875fa0b1711987ab7ddd86a54384c3415",
+  "tris": 4360
+ },
+ {
+  "uri": "12/Data/Tile_+305_+147/Tile_+305_+147_L17_003.b3dm",
+  "sha256": "449bbbf08ba51e06995eccb669ad3b36b410f81be6500dab0c88d1f3fd0a124e",
+  "tris": 5192
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0022.b3dm",
+  "sha256": "17218740661211bc0fbb5a7d3884eb89726034baa54e5dcb82969cf006b11419",
+  "tris": 12158
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0020.b3dm",
+  "sha256": "10e5c91decd6b8b858aa4b2adec7b010e72972d085322fe5c39126d956694bba",
+  "tris": 5805
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0002.b3dm",
+  "sha256": "25c1b1eba5f830f42718d1942a286ca292578f5d93fffd400729f990bf534e5c",
+  "tris": 5138
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L17_0031.b3dm",
+  "sha256": "e11045097123582f8fad57deb6bd2226ef3cfe50838901067e3bd82a5c6cd704",
+  "tris": 52
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0000.b3dm",
+  "sha256": "0bfbd193d51c64a91880faa09e37ac23f3a795383973184887fbc2149881372c",
+  "tris": 9106
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0023.b3dm",
+  "sha256": "b1299f6c2769ea295f9bf2bbbd85b6b897e7d36c57d5c1cebc9eb4e860f648d3",
+  "tris": 5238
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0021.b3dm",
+  "sha256": "8746830c46187658a1a31662f0ebe1cf72e594e02f51d2922df97a436a14f479",
+  "tris": 3492
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0003.b3dm",
+  "sha256": "b87c6af376d886537dbe70095372a4bbfdd3edc2c8704d0f8cde390050ca97e6",
+  "tris": 3294
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0001.b3dm",
+  "sha256": "dace0c58d8c6f5bd1bc70a7fb67eaf66f07b5144db450257fb104da1bfdb1337",
+  "tris": 6526
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0030.b3dm",
+  "sha256": "1f10f35ef80fe8dd7278a7bbc1860e1eae5446f35fc1db2ee3f4b7877b5afc11",
+  "tris": 3390
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0012.b3dm",
+  "sha256": "9da5637d761bc3a8a84886db601bc18c8c40611082fa273b782deca36b128d40",
+  "tris": 3129
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0010.b3dm",
+  "sha256": "1d8ed1e5134a7ef2c4ed9c44ed40387436eed103d4c551c507b830980ec1070d",
+  "tris": 5019
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0032.b3dm",
+  "sha256": "fbd200d167cdf76d67af93edfba9780029e1cad7f49f5070a945f19b1fe97082",
+  "tris": 1340
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0031.b3dm",
+  "sha256": "2ee187eb9d8a2a761a519a5b8908e52153711522bf83b9b60b9b50b3ccd4dcae",
+  "tris": 2742
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0013.b3dm",
+  "sha256": "82bb93dc7a50f12f9c1b2f27fd3d1baf57c0cd95067a01e6adc17de1ad678e51",
+  "tris": 3508
+ },
+ {
+  "uri": "12/Data/Tile_+305_+146/Tile_+305_+146_L18_0011.b3dm",
+  "sha256": "d7243c13b9929c3aae24184050ccbc5f88084c6b9179be4385ea31ee607f1905",
+  "tris": 4532
+ },
+ {
+  "uri": "12/Data/Tile_+304_+149/Tile_+304_+149_L17_00.b3dm",
+  "sha256": "b702a4ad5718666723665e7702e9571a8b29c171c1cb40893cb5f8fcb5d1cfd0",
+  "tris": 22473
+ },
+ {
+  "uri": "12/Data/Tile_+304_+144/Tile_+304_+144_L16_00.b3dm",
+  "sha256": "0ea15ba7184bf641125b9f2a212f05f87606f96cc31c38dfb426029ef98a8219",
+  "tris": 11299
+ },
+ {
+  "uri": "12/Data/temp0/Tile_151_75_L1.b3dm",
+  "sha256": "663f2fa0e9a2f37b22601da93ce3b27e120310cf57eeb2c3939105e92f7a709c",
+  "tris": 898
+ },
+ {
+  "uri": "12/Data/temp0/Tile_151_71_L1.b3dm",
+  "sha256": "73d89cf3e11eade791f2a98e4893794d52d2db541080971539defdd423b740fc",
+  "tris": 2363
+ },
+ {
+  "uri": "12/Data/Tile_+305_+145/Tile_+305_+145_L16_00.b3dm",
+  "sha256": "072e1ce3cf1fe1e770e4440bddfe8bc8ccf6b6a81a3b91ff2445302b7eac9e67",
+  "tris": 25958
+ },
+ {
+  "uri": "12/Data/Tile_+305_+144/Tile_+305_+144_L16_00.b3dm",
+  "sha256": "af82670f528ae858aba0c069d967402efff66b185dcc91a9ea3cb59d9265b8cb",
+  "tris": 31137
+ },
+ {
+  "uri": "12/Data/temp0/Tile_152_75_L1.b3dm",
+  "sha256": "d2075ac091350701f15d5d1ea768f8904673cae940086e1f88dafd5baf0a3d29",
+  "tris": 138
+ },
+ {
+  "uri": "12/Data/temp0/Tile_152_71_L1.b3dm",
+  "sha256": "12db0f9dd88592704c9c186f79efd8c9afc45e755cf9cb1687d35ac109e10fe6",
+  "tris": 2184
+ },
+ {
+  "uri": "12/Data/Tile_+306_+145/Tile_+306_+145_L17_00.b3dm",
+  "sha256": "2182bc2f8ffee65a793d9b7d430bd6d53eac529802d6f0665a9008b1a5e77e0e",
+  "tris": 23337
+ },
+ {
+  "uri": "12/Data/temp0/Tile_150_70_L1.b3dm",
+  "sha256": "138427f0817180d7c1cd17a8019b998ef7af696a4000f8cd3deceb5dc5f2360f",
+  "tris": 4052
+ },
+ {
+  "uri": "12/Data/temp0/Tile_153_73_L1.b3dm",
+  "sha256": "b13a3cc21740945f9c09788abc1efc80572984b526e5293e0662b45695a30fa9",
+  "tris": 397
+ },
+ {
+  "uri": "12/Data/Tile_+306_+144/Tile_+306_+144_L16_00.b3dm",
+  "sha256": "ab74505f2e04671d05769e270a6cf2203d50d87959949ba1e89f8f632bdafd37",
+  "tris": 29055
+ },
+ {
+  "uri": "12/Data/temp0/Tile_151_70_L1.b3dm",
+  "sha256": "e880c23498f45f6812177543223e0c62f1be0a19a5e3b8f1ebd0777318fffe5e",
+  "tris": 2774
+ },
+ {
+  "uri": "12/Data/Tile_+307_+145/Tile_+307_+145_L17_00.b3dm",
+  "sha256": "6eb2785d3ee5b6ee14b07d684d54b4408020541534f4002aa2a28056558f16a0",
+  "tris": 21963
+ },
+ {
+  "uri": "12/Data/Tile_+307_+144/Tile_+307_+144_L17_00.b3dm",
+  "sha256": "d47e93ef6a28cfa66b0f933a7b87f8f935655ca63f62b58c864039e92bf74179",
+  "tris": 6504
+ },
+ {
+  "uri": "12/Data/temp0/Tile_75_38_L2.b3dm",
+  "sha256": "df1611c4ceb393405b339ac9fa4e1363cfbc29abb4f6c39d2d5e6a509683fc9f",
+  "tris": 1939
+ },
+ {
+  "uri": "12/Data/temp0/Tile_153_71_L1.b3dm",
+  "sha256": "97c19a14cb9a2650d1d8f30f73e52de6c10edf0ad38e8a074cbe46d6ede3930e",
+  "tris": 399
+ },
+ {
+  "uri": "12/Data/temp0/Tile_152_70_L1.b3dm",
+  "sha256": "57fef88762dbcab23e8372ec1371a82339b25b646be3e3d56e07a651f49b5e62",
+  "tris": 2998
+ },
+ {
+  "uri": "12/Data/temp0/Tile_153_70_L1.b3dm",
+  "sha256": "be4cfb7a5d54347859ea13467ecec2d95267839c54522f14ba100a36085f1765",
+  "tris": 1822
+ },
+ {
+  "uri": "12/Data/temp0/Tile_76_38_L2.b3dm",
+  "sha256": "16b94e77c5113ebf4cf26d4f2b300953c59d5ec0cd9b110c7627be2f3a27ba6b",
+  "tris": 224
+ }
+]
