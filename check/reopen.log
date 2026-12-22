@@ -1,0 +1,25 @@
+CHECK HKUST_室内_v4.blend 1 108 []
+CHECK HKUST_室内_v5.blend 1 108 []
+CHECK HKUST_室内漫游.blend 1 0 []
+CHECK HKUST_室内精细版.blend 1 0 []
+CHECK HKUST_室外精细版.blend 1 272 []
+CHECK HKUST_校园.blend 1 272 []
+CHECK HKUST_清水湾.blend 1 272 []
+CHECK HKUST_清水湾_室内外.blend 2 272 []
+CHECK HKUST_清水湾校园_v3.blend 2 272 []
+CHECK 教学楼_SLABIM_分层巡检.blend 1 0 []
+CHECK 教学楼_SLABIM_核对.blend 1 0 []
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室内_v4.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室内_v5.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室内漫游.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室内精细版.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室外精细版.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_校园.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_清水湾.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_清水湾_室内外.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_清水湾校园_v3.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\教学楼_SLABIM_分层巡检.blend"
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\教学楼_SLABIM_核对.blend"
+
+Blender quit

@@ -1,0 +1,555 @@
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_室内_v5.blend"
+Fra:33 Mem:237.52M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 大堂 | 瓷砖、十字嵌带与方饰
+Fra:33 Mem:237.52M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | Lee Shau Kee Library
+Fra:33 Mem:240.02M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 弧顶下 | 四层蓝窗、白柱和红三角
+Fra:33 Mem:240.02M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 东西端 | 拱形洞口与过桥
+Fra:33 Mem:240.02M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 红檐 · 弧形天窗与空间钢桁架
+Fra:33 Mem:240.07M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 大堂 · 花槽与树
+Fra:33 Mem:241.52M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 远山 · 三重等深面示意
+Fra:33 Mem:241.93M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 天窗漫射
+Fra:33 Mem:243.55M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 天窗漫射.001
+Fra:33 Mem:245.04M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 天窗漫射.002
+Fra:33 Mem:246.13M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 天窗漫射.003
+Fra:33 Mem:246.42M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 窗外 · 东侧地形与水面组合
+Fra:33 Mem:246.95M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 出入口天光.001
+Fra:33 Mem:248.93M (Peak 261.01M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 中庭反射光
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+146_L18_000_0.jpg
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+147_L18_0002_0.jpg
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+147_L18_0000_0.jpg
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0030_0.jpg
+Fra:33 Mem:339.58M (Peak 354.76M) | Time:00:00.60 | Mem:0.00M, Peak:0.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0023_0.jpg
+Fra:33 Mem:367.63M (Peak 379.61M) | Time:00:00.62 | Mem:4.00M, Peak:4.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0022_0.jpg
+Fra:33 Mem:369.77M (Peak 379.61M) | Time:00:00.63 | Mem:8.00M, Peak:8.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0021_0.jpg
+Fra:33 Mem:373.78M (Peak 379.61M) | Time:00:00.63 | Mem:12.00M, Peak:12.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0020_0.jpg
+Fra:33 Mem:399.77M (Peak 399.77M) | Time:00:00.63 | Mem:12.13M, Peak:12.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0012_0.jpg
+Fra:33 Mem:393.74M (Peak 403.77M) | Time:00:00.63 | Mem:14.13M, Peak:14.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0010_0.jpg
+Fra:33 Mem:389.72M (Peak 403.77M) | Time:00:00.63 | Mem:18.13M, Peak:18.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0003_0.jpg
+Fra:33 Mem:393.72M (Peak 403.77M) | Time:00:00.64 | Mem:22.13M, Peak:22.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0002_0.jpg
+Fra:33 Mem:397.73M (Peak 403.77M) | Time:00:00.64 | Mem:26.13M, Peak:26.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0001_0.jpg
+Fra:33 Mem:401.73M (Peak 403.77M) | Time:00:00.64 | Mem:30.13M, Peak:30.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+146_L18_001_0.jpg
+Fra:33 Mem:409.73M (Peak 409.74M) | Time:00:00.65 | Mem:34.13M, Peak:34.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L18_0000_0.jpg
+Fra:33 Mem:417.73M (Peak 425.75M) | Time:00:00.65 | Mem:38.13M, Peak:38.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+305_+146_L17_0031_0.png
+Fra:33 Mem:418.25M (Peak 425.75M) | Time:00:00.65 | Mem:42.13M, Peak:42.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+148_L17_00_0.jpg
+Fra:33 Mem:423.24M (Peak 427.25M) | Time:00:00.65 | Mem:46.13M, Peak:46.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0023_0.jpg
+Fra:33 Mem:423.24M (Peak 427.25M) | Time:00:00.66 | Mem:46.63M, Peak:46.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0022_0.jpg
+Fra:33 Mem:428.23M (Peak 431.24M) | Time:00:00.66 | Mem:50.63M, Peak:50.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0021_0.jpg
+Fra:33 Mem:431.23M (Peak 432.23M) | Time:00:00.66 | Mem:54.63M, Peak:54.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0020_0.jpg
+Fra:33 Mem:439.23M (Peak 439.23M) | Time:00:00.66 | Mem:55.63M, Peak:55.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0003_0.jpg
+Fra:33 Mem:451.24M (Peak 455.24M) | Time:00:00.66 | Mem:59.63M, Peak:59.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+146_L18_002_0.jpg
+Fra:33 Mem:451.24M (Peak 463.25M) | Time:00:00.67 | Mem:63.63M, Peak:63.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0002_0.jpg
+Fra:33 Mem:451.23M (Peak 463.25M) | Time:00:00.67 | Mem:71.63M, Peak:71.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0001_0.jpg
+Fra:33 Mem:455.23M (Peak 463.25M) | Time:00:00.67 | Mem:75.63M, Peak:75.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L18_0000_0.jpg
+Fra:33 Mem:459.26M (Peak 475.25M) | Time:00:00.69 | Mem:79.63M, Peak:79.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L17_003_0.jpg
+Fra:33 Mem:469.27M (Peak 475.25M) | Time:00:00.69 | Mem:83.63M, Peak:83.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+147_L17_001_0.jpg
+Fra:33 Mem:478.28M (Peak 482.28M) | Time:00:00.70 | Mem:91.63M, Peak:91.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0033_0.jpg
+Fra:33 Mem:484.26M (Peak 492.28M) | Time:00:00.70 | Mem:95.63M, Peak:95.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+146_L18_003_0.jpg
+Fra:33 Mem:470.22M (Peak 492.28M) | Time:00:00.70 | Mem:103.63M, Peak:103.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0032_0.jpg
+Fra:33 Mem:474.22M (Peak 492.28M) | Time:00:00.70 | Mem:104.63M, Peak:104.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0031_0.jpg
+Fra:33 Mem:478.22M (Peak 492.28M) | Time:00:00.70 | Mem:106.63M, Peak:106.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0030_0.jpg
+Fra:33 Mem:482.22M (Peak 492.28M) | Time:00:00.70 | Mem:110.63M, Peak:110.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0023_0.jpg
+Fra:33 Mem:486.23M (Peak 492.28M) | Time:00:00.71 | Mem:114.63M, Peak:114.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0022_0.jpg
+Fra:33 Mem:488.24M (Peak 492.28M) | Time:00:00.71 | Mem:122.63M, Peak:122.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0021_0.jpg
+Fra:33 Mem:500.23M (Peak 504.24M) | Time:00:00.71 | Mem:126.63M, Peak:126.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0020_0.jpg
+Fra:33 Mem:502.26M (Peak 504.24M) | Time:00:00.72 | Mem:130.63M, Peak:130.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0013_0.jpg
+Fra:33 Mem:518.25M (Peak 524.27M) | Time:00:00.72 | Mem:134.63M, Peak:134.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0012_0.jpg
+Fra:33 Mem:522.25M (Peak 524.27M) | Time:00:00.72 | Mem:136.63M, Peak:136.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0011_0.jpg
+Fra:33 Mem:514.22M (Peak 526.25M) | Time:00:00.72 | Mem:140.63M, Peak:140.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0010_0.jpg
+Fra:33 Mem:516.23M (Peak 526.25M) | Time:00:00.72 | Mem:144.63M, Peak:144.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_000_0.jpg
+Fra:33 Mem:520.24M (Peak 526.25M) | Time:00:00.72 | Mem:148.63M, Peak:148.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0003_0.jpg
+Fra:33 Mem:522.23M (Peak 526.25M) | Time:00:00.72 | Mem:150.63M, Peak:150.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0002_0.jpg
+Fra:33 Mem:528.23M (Peak 532.25M) | Time:00:00.73 | Mem:152.63M, Peak:152.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0001_0.jpg
+Fra:33 Mem:528.23M (Peak 532.25M) | Time:00:00.73 | Mem:154.63M, Peak:154.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L18_0000_0.jpg
+Fra:33 Mem:530.24M (Peak 532.25M) | Time:00:00.73 | Mem:158.63M, Peak:158.63M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_0.png
+Fra:33 Mem:532.30M (Peak 532.30M) | Time:00:00.73 | Mem:158.69M, Peak:158.69M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_1.png
+Fra:33 Mem:532.36M (Peak 532.36M) | Time:00:00.73 | Mem:158.75M, Peak:158.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_2.png
+Fra:33 Mem:540.43M (Peak 540.43M) | Time:00:00.73 | Mem:158.82M, Peak:158.82M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_3.png
+Fra:33 Mem:539.42M (Peak 541.43M) | Time:00:00.73 | Mem:160.82M, Peak:160.82M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_4.png
+Fra:33 Mem:539.55M (Peak 541.43M) | Time:00:00.74 | Mem:160.94M, Peak:160.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+304_+146_L17_0031_5.png
+Fra:33 Mem:540.05M (Peak 541.43M) | Time:00:00.74 | Mem:161.94M, Peak:161.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+148_L17_003_0.jpg
+Fra:33 Mem:548.07M (Peak 548.57M) | Time:00:00.74 | Mem:162.44M, Peak:162.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+148_L17_002_0.jpg
+Fra:33 Mem:551.06M (Peak 553.07M) | Time:00:00.74 | Mem:164.44M, Peak:164.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+148_L17_001_0.jpg
+Fra:33 Mem:536.08M (Peak 553.07M) | Time:00:00.75 | Mem:168.44M, Peak:168.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+148_L17_000_0.jpg
+Fra:33 Mem:545.08M (Peak 553.07M) | Time:00:00.75 | Mem:176.44M, Peak:176.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0033_0.jpg
+Fra:33 Mem:549.08M (Peak 553.07M) | Time:00:00.75 | Mem:180.44M, Peak:180.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_001_0.jpg
+Fra:33 Mem:555.06M (Peak 557.09M) | Time:00:00.76 | Mem:182.44M, Peak:182.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0032_0.jpg
+Fra:33 Mem:558.06M (Peak 559.06M) | Time:00:00.76 | Mem:183.44M, Peak:183.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0031_0.jpg
+Fra:33 Mem:562.06M (Peak 562.06M) | Time:00:00.76 | Mem:184.44M, Peak:184.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0030_0.jpg
+Fra:33 Mem:571.06M (Peak 571.06M) | Time:00:00.76 | Mem:185.44M, Peak:185.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0023_0.jpg
+Fra:33 Mem:574.06M (Peak 575.07M) | Time:00:00.76 | Mem:186.44M, Peak:186.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0022_0.jpg
+Fra:33 Mem:566.04M (Peak 578.06M) | Time:00:00.76 | Mem:190.44M, Peak:190.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0021_0.jpg
+Fra:33 Mem:570.04M (Peak 578.06M) | Time:00:00.76 | Mem:198.44M, Peak:198.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0020_0.jpg
+Fra:33 Mem:578.05M (Peak 582.06M) | Time:00:00.77 | Mem:202.44M, Peak:202.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0013_0.jpg
+Fra:33 Mem:576.04M (Peak 582.06M) | Time:00:00.77 | Mem:206.44M, Peak:206.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0012_0.jpg
+Fra:33 Mem:584.06M (Peak 588.06M) | Time:00:00.77 | Mem:210.44M, Peak:210.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0011_0.jpg
+Fra:33 Mem:586.05M (Peak 590.06M) | Time:00:00.77 | Mem:214.44M, Peak:214.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0010_0.jpg
+Fra:33 Mem:590.05M (Peak 592.06M) | Time:00:00.78 | Mem:216.44M, Peak:216.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0003_0.jpg
+Fra:33 Mem:594.05M (Peak 602.07M) | Time:00:00.78 | Mem:220.44M, Peak:220.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_002_0.jpg
+Fra:33 Mem:594.04M (Peak 602.07M) | Time:00:00.78 | Mem:224.44M, Peak:224.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0002_0.jpg
+Fra:33 Mem:596.04M (Peak 602.07M) | Time:00:00.78 | Mem:228.44M, Peak:228.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0001_0.jpg
+Fra:33 Mem:602.06M (Peak 608.07M) | Time:00:00.79 | Mem:232.44M, Peak:232.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L18_0000_0.jpg
+Fra:33 Mem:602.06M (Peak 608.07M) | Time:00:00.79 | Mem:234.44M, Peak:234.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L17_0031_0.png
+Fra:33 Mem:612.19M (Peak 612.19M) | Time:00:00.79 | Mem:238.44M, Peak:238.44M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+147_L17_0031_1.png
+Fra:33 Mem:612.18M (Peak 612.19M) | Time:00:00.79 | Mem:238.50M, Peak:238.50M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0033_0.jpg
+Fra:33 Mem:618.19M (Peak 618.19M) | Time:00:00.79 | Mem:238.57M, Peak:238.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0032_0.jpg
+Fra:33 Mem:620.18M (Peak 622.19M) | Time:00:00.79 | Mem:240.57M, Peak:240.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0031_0.jpg
+Fra:33 Mem:620.17M (Peak 622.19M) | Time:00:00.79 | Mem:242.57M, Peak:242.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0030_0.jpg
+Fra:33 Mem:616.18M (Peak 624.18M) | Time:00:00.80 | Mem:250.57M, Peak:250.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0023_0.jpg
+Fra:33 Mem:624.18M (Peak 628.18M) | Time:00:00.80 | Mem:254.57M, Peak:254.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_003_0.jpg
+Fra:33 Mem:626.17M (Peak 630.18M) | Time:00:00.80 | Mem:258.57M, Peak:258.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0022_0.jpg
+Fra:33 Mem:632.17M (Peak 634.18M) | Time:00:00.80 | Mem:260.57M, Peak:260.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0021_0.jpg
+Fra:33 Mem:640.17M (Peak 644.18M) | Time:00:00.81 | Mem:264.57M, Peak:264.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0020_0.jpg
+Fra:33 Mem:644.17M (Peak 648.18M) | Time:00:00.81 | Mem:268.57M, Peak:268.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0013_0.jpg
+Fra:33 Mem:650.17M (Peak 654.18M) | Time:00:00.81 | Mem:272.57M, Peak:272.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0012_0.jpg
+Fra:33 Mem:652.17M (Peak 654.18M) | Time:00:00.82 | Mem:276.57M, Peak:276.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0011_0.jpg
+Fra:33 Mem:658.18M (Peak 660.19M) | Time:00:00.82 | Mem:278.57M, Peak:278.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0010_0.jpg
+Fra:33 Mem:658.17M (Peak 662.18M) | Time:00:00.82 | Mem:282.57M, Peak:282.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_0031_2.png
+Fra:33 Mem:654.68M (Peak 662.18M) | Time:00:00.82 | Mem:286.57M, Peak:286.57M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0003_0.jpg
+Fra:33 Mem:662.42M (Peak 662.68M) | Time:00:00.82 | Mem:286.82M, Peak:286.82M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_0031_1.png
+Fra:33 Mem:661.42M (Peak 666.44M) | Time:00:00.82 | Mem:290.82M, Peak:290.82M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0002_0.jpg
+Fra:33 Mem:665.42M (Peak 666.44M) | Time:00:00.82 | Mem:291.82M, Peak:291.82M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+147_L18_0031_0.jpg
+Fra:33 Mem:663.48M (Peak 666.44M) | Time:00:00.83 | Mem:293.88M, Peak:293.88M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_000_0.jpg
+Fra:33 Mem:663.48M (Peak 666.44M) | Time:00:00.83 | Mem:293.88M, Peak:293.88M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0001_0.jpg
+Fra:33 Mem:671.48M (Peak 673.49M) | Time:00:00.83 | Mem:295.88M, Peak:295.88M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L18_0000_0.jpg
+Fra:33 Mem:675.48M (Peak 679.49M) | Time:00:00.83 | Mem:299.88M, Peak:299.88M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L17_0031_0.png
+Fra:33 Mem:679.61M (Peak 679.61M) | Time:00:00.84 | Mem:300.00M, Peak:300.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L17_0031_1.png
+Fra:33 Mem:679.74M (Peak 679.74M) | Time:00:00.84 | Mem:300.13M, Peak:300.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+303_+146_L17_0031_2.png
+Fra:33 Mem:676.24M (Peak 679.74M) | Time:00:00.84 | Mem:304.13M, Peak:304.13M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_0031_0.jpg
+Fra:33 Mem:676.80M (Peak 679.74M) | Time:00:00.84 | Mem:304.19M, Peak:304.19M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_0031_1.png
+Fra:33 Mem:676.54M (Peak 679.74M) | Time:00:00.84 | Mem:304.69M, Peak:304.69M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_003_0.jpg
+Fra:33 Mem:688.55M (Peak 688.55M) | Time:00:00.84 | Mem:304.94M, Peak:304.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_002_0.jpg
+Fra:33 Mem:708.57M (Peak 708.58M) | Time:00:00.85 | Mem:308.94M, Peak:308.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images | Loading 12_Tile_+302_+148_L18_001_0.jpg
+Fra:33 Mem:688.53M (Peak 712.58M) | Time:00:00.86 | Mem:348.94M, Peak:348.94M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:33 Mem:688.53M (Peak 712.58M) | Time:00:00.86 | Mem:348.94M, Peak:348.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:33 Mem:688.53M (Peak 712.58M) | Time:00:00.86 | Mem:348.94M, Peak:348.94M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:33 Mem:688.53M (Peak 712.58M) | Time:00:00.86 | Mem:348.94M, Peak:348.94M | 室内 | 清水湾公共空间研究, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.95 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.96 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.96 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:33 Mem:688.70M (Peak 715.70M) | Time:00:00.96 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.96 | Mem:349.04M, Peak:349.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH light 18/17 | Building BVH
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 大堂 | 瓷砖、十字嵌带与方饰 2/17 | Building OptiX acceleration structure
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 东西端 | 拱形洞口与过桥 5/17 | Building BVH
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 远山 · 三重等深面示意 17/17 | Building OptiX acceleration structure
+Fra:33 Mem:705.27M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH Lee Shau Kee Library 3/17 | Building BVH
+Fra:33 Mem:705.31M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH Lee Shau Kee Library 3/17 | Building OptiX acceleration structure
+Fra:33 Mem:705.35M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 弧顶下 | 四层蓝窗、白柱和红三角 4/17 | Building BVH
+Fra:33 Mem:705.70M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 弧顶下 | 四层蓝窗、白柱和红三角 4/17 | Building OptiX acceleration structure
+Fra:33 Mem:706.50M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 红檐 · 弧形天窗与空间钢桁架 6/17 | Building BVH
+Fra:33 Mem:706.50M (Peak 715.70M) | Time:00:00.97 | Mem:365.61M, Peak:365.61M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 红檐 · 弧形天窗与空间钢桁架 6/17 | Building OptiX acceleration structure
+Fra:33 Mem:706.94M (Peak 715.70M) | Time:00:00.97 | Mem:365.65M, Peak:365.65M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 东侧楼梯及两座扶梯 | 位置近似 7/17 | Building BVH
+Fra:33 Mem:707.31M (Peak 715.70M) | Time:00:00.97 | Mem:366.00M, Peak:366.00M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 东侧楼梯及两座扶梯 | 位置近似 7/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.16M (Peak 715.70M) | Time:00:00.97 | Mem:366.04M, Peak:366.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 大堂 · 花槽与树 8/17 | Building BVH
+Fra:33 Mem:708.16M (Peak 715.70M) | Time:00:00.97 | Mem:366.04M, Peak:366.04M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 大堂 · 花槽与树 8/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射 9/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射 9/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.001 10/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.001 10/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.002 11/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.002 11/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.003 12/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 天窗漫射.003 12/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 出入口天光 13/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 出入口天光 13/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 出入口天光.001 14/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 出入口天光.001 14/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 中庭反射光 15/17 | Building BVH
+Fra:33 Mem:708.90M (Peak 715.70M) | Time:00:00.97 | Mem:369.34M, Peak:369.68M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 中庭反射光 15/17 | Building OptiX acceleration structure
+Fra:33 Mem:708.54M (Peak 715.70M) | Time:00:00.97 | Mem:373.22M, Peak:373.77M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 16/17 | Building BVH
+Fra:33 Mem:708.54M (Peak 715.70M) | Time:00:00.97 | Mem:373.22M, Peak:373.77M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 16/17 | Building OptiX acceleration structure
+Fra:33 Mem:705.27M (Peak 727.68M) | Time:00:01.00 | Mem:384.49M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:33 Mem:705.27M (Peak 727.68M) | Time:00:01.00 | Mem:384.49M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:33 Mem:705.27M (Peak 727.68M) | Time:00:01.01 | Mem:384.49M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:33 Mem:705.27M (Peak 727.68M) | Time:00:01.01 | Mem:384.49M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.03 | Mem:384.49M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:417.99M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:417.99M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:417.99M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:417.99M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:417.99M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.00M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:33 Mem:738.78M (Peak 738.78M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:33 Mem:738.79M (Peak 738.79M) | Time:00:01.04 | Mem:418.08M, Peak:452.42M | 室内 | 清水湾公共空间研究, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:33 Mem:742.80M (Peak 742.80M) | Time:00:01.05 | Mem:770.10M, Peak:770.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:33 Mem:982.81M (Peak 982.81M) | Time:00:01.77 | Remaining:00:22.01 | Mem:1010.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:33 Mem:982.81M (Peak 982.81M) | Time:00:09.69 | Remaining:00:08.44 | Mem:1010.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:33 Mem:982.81M (Peak 982.81M) | Time:00:09.69 | Remaining:00:08.44 | Mem:1010.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:33 Mem:952.81M (Peak 982.81M) | Time:00:09.97 | Remaining:00:07.79 | Mem:980.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:33 Mem:952.81M (Peak 982.81M) | Time:00:15.24 | Remaining:00:00.77 | Mem:980.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:33 Mem:952.81M (Peak 982.81M) | Time:00:15.24 | Remaining:00:00.77 | Mem:980.10M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:33 Mem:755.93M (Peak 982.81M) | Time:00:15.28 | Remaining:00:00.75 | Mem:783.23M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:33 Mem:755.93M (Peak 982.81M) | Time:00:15.73 | Remaining:00:00.36 | Mem:783.23M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:33 Mem:755.93M (Peak 982.81M) | Time:00:15.73 | Remaining:00:00.36 | Mem:783.23M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:33 Mem:754.29M (Peak 982.81M) | Time:00:15.76 | Remaining:00:00.34 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:33 Mem:754.29M (Peak 982.81M) | Time:00:16.12 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:33 Mem:754.29M (Peak 982.81M) | Time:00:16.12 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:33 Mem:754.29M (Peak 982.81M) | Time:00:16.13 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:33 Mem:754.30M (Peak 982.81M) | Time:00:16.13 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:33 Mem:1228.91M (Peak 1228.91M) | Time:00:16.55 | Mem:781.59M, Peak:1010.10M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:33 Mem:1228.91M (Peak 1703.52M) | Time:00:17.40 | Mem:2873.81M, Peak:3348.42M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_33.png'
+Time: 00:18.58 (Saving: 00:00.80)
+
+Fra:190 Mem:749.14M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 1F · 退台楼板、海湾窗与周界
+Fra:190 Mem:749.15M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.001
+Fra:190 Mem:749.23M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.002
+Fra:190 Mem:749.23M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 远山 · 三重等深面示意
+Fra:190 Mem:749.30M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.003
+Fra:190 Mem:750.59M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.004
+Fra:190 Mem:750.67M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 海侧天光
+Fra:190 Mem:750.51M (Peak 793.05M) | Time:00:00.09 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 窗外 · 东侧地形与水面组合
+Fra:190 Mem:762.93M (Peak 813.02M) | Time:00:00.12 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.12 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.12 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.12 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:190 Mem:754.98M (Peak 813.02M) | Time:00:00.13 | Mem:2399.20M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:190 Mem:704.91M (Peak 813.02M) | Time:00:00.13 | Mem:2349.12M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:190 Mem:704.91M (Peak 813.02M) | Time:00:00.13 | Mem:2349.12M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.13 | Mem:2349.13M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2365.81M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.002 13/12 | Building BVH
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2365.81M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 1F · 退台楼板、海湾窗与周界 5/12 | Building BVH
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2365.28M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 远山 · 三重等深面示意 7/12 | Building BVH
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2362.34M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 远山 · 三重等深面示意 7/12 | Building OptiX acceleration structure
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2362.34M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海侧天光 12/12 | Building BVH
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.14 | Mem:2362.28M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海侧天光 12/12 | Building OptiX acceleration structure
+Fra:190 Mem:721.69M (Peak 813.02M) | Time:00:00.14 | Mem:2362.28M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带 9/12 | Building BVH
+Fra:190 Mem:721.69M (Peak 813.02M) | Time:00:00.14 | Mem:2362.28M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.004 11/12 | Building OptiX acceleration structure
+Fra:190 Mem:721.69M (Peak 813.02M) | Time:00:00.14 | Mem:2362.28M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 1F · 阅览桌、椅与设备 6/12 | Building BVH
+Fra:190 Mem:721.76M (Peak 813.02M) | Time:00:00.14 | Mem:2362.31M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 1F · 阅览桌、椅与设备 6/12 | Building OptiX acceleration structure
+Fra:190 Mem:722.84M (Peak 813.02M) | Time:00:00.14 | Mem:2362.38M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 1F · 分区书库与合并书列 8/12 | Building BVH
+Fra:190 Mem:722.88M (Peak 813.02M) | Time:00:00.14 | Mem:2362.38M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 1F · 分区书库与合并书列 8/12 | Building OptiX acceleration structure
+Fra:190 Mem:725.07M (Peak 813.02M) | Time:00:00.14 | Mem:2366.39M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 3/12 | Building BVH
+Fra:190 Mem:725.07M (Peak 813.02M) | Time:00:00.14 | Mem:2351.04M, Peak:2399.20M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 3/12 | Building OptiX acceleration structure
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.17 | Mem:2365.31M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.17 | Mem:2365.31M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.17 | Mem:2365.31M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:190 Mem:721.59M (Peak 813.02M) | Time:00:00.17 | Mem:2365.31M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.20 | Mem:2365.31M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.21 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:190 Mem:754.95M (Peak 813.02M) | Time:00:00.22 | Mem:2398.67M, Peak:2420.41M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:190 Mem:983.47M (Peak 983.47M) | Time:00:00.80 | Remaining:00:17.87 | Mem:2627.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:190 Mem:983.47M (Peak 983.47M) | Time:00:06.26 | Remaining:00:05.90 | Mem:2627.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:190 Mem:983.47M (Peak 983.47M) | Time:00:06.26 | Remaining:00:05.90 | Mem:2627.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:190 Mem:953.47M (Peak 983.47M) | Time:00:06.61 | Remaining:00:05.59 | Mem:2597.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:190 Mem:953.47M (Peak 983.47M) | Time:00:11.39 | Remaining:00:00.61 | Mem:2597.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:190 Mem:953.47M (Peak 983.47M) | Time:00:11.39 | Remaining:00:00.61 | Mem:2597.19M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:190 Mem:756.59M (Peak 983.47M) | Time:00:11.47 | Remaining:00:00.59 | Mem:2400.31M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:190 Mem:756.59M (Peak 983.47M) | Time:00:11.72 | Remaining:00:00.28 | Mem:2400.31M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:190 Mem:756.59M (Peak 983.47M) | Time:00:11.72 | Remaining:00:00.28 | Mem:2400.31M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:190 Mem:754.95M (Peak 983.47M) | Time:00:11.74 | Remaining:00:00.26 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:190 Mem:754.95M (Peak 983.47M) | Time:00:12.03 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:190 Mem:754.95M (Peak 983.47M) | Time:00:12.03 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:190 Mem:754.95M (Peak 983.47M) | Time:00:12.04 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:190 Mem:754.95M (Peak 983.47M) | Time:00:12.04 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:190 Mem:1229.56M (Peak 1229.56M) | Time:00:12.77 | Mem:2398.67M, Peak:2627.19M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:190 Mem:1229.56M (Peak 1704.17M) | Time:00:14.17 | Mem:2873.28M, Peak:3347.89M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_190.png'
+Time: 00:15.59 (Saving: 00:00.74)
+
+Fra:337 Mem:754.84M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG4 · 退台楼板、海湾窗与周界
+Fra:337 Mem:754.84M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG4 · 阅览桌、椅与设备
+Fra:337 Mem:754.94M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG4 · 西侧圆桌区
+Fra:337 Mem:754.99M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG4 · 小组讨论室与白板
+Fra:337 Mem:755.25M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.024
+Fra:337 Mem:757.53M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.025
+Fra:337 Mem:757.69M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.026
+Fra:337 Mem:761.16M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 窗外 · 东侧地形与水面组合
+Fra:337 Mem:773.92M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.027
+Fra:337 Mem:788.05M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.028
+Fra:337 Mem:788.05M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.029
+Fra:337 Mem:788.05M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.030
+Fra:337 Mem:789.23M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 阅览灯带.031
+Fra:337 Mem:789.23M (Peak 827.01M) | Time:00:00.22 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 海侧天光.004
+Fra:337 Mem:805.94M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:337 Mem:798.10M (Peak 862.74M) | Time:00:00.27 | Mem:2398.67M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:337 Mem:748.06M (Peak 862.74M) | Time:00:00.28 | Mem:2348.63M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:337 Mem:748.06M (Peak 862.74M) | Time:00:00.29 | Mem:2348.63M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.29 | Mem:2348.63M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.30 | Mem:2370.02M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 小组讨论室与白板 18/17 | Building BVH
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.30 | Mem:2370.02M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 远山 · 三重等深面示意 7/17 | Building BVH
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.31 | Mem:2367.14M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 远山 · 三重等深面示意 7/17 | Building OptiX acceleration structure
+Fra:337 Mem:769.51M (Peak 862.74M) | Time:00:00.31 | Mem:2367.14M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.026 9/17 | Building BVH
+Fra:337 Mem:769.51M (Peak 862.74M) | Time:00:00.31 | Mem:2367.05M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.027 10/17 | Building BVH
+Fra:337 Mem:769.51M (Peak 862.74M) | Time:00:00.31 | Mem:2367.09M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.031 11/17 | Building BVH
+Fra:337 Mem:769.51M (Peak 862.74M) | Time:00:00.31 | Mem:2367.03M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海侧天光.004 12/17 | Building OptiX acceleration structure
+Fra:337 Mem:769.51M (Peak 862.74M) | Time:00:00.31 | Mem:2367.03M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.028 13/17 | Building BVH
+Fra:337 Mem:769.64M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 阅览灯带.028 13/17 | Building OptiX acceleration structure
+Fra:337 Mem:769.64M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 退台楼板、海湾窗与周界 14/17 | Building BVH
+Fra:337 Mem:769.74M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 退台楼板、海湾窗与周界 14/17 | Building OptiX acceleration structure
+Fra:337 Mem:769.86M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 西侧圆桌区 17/17 | Building BVH
+Fra:337 Mem:769.86M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 西侧圆桌区 17/17 | Building OptiX acceleration structure
+Fra:337 Mem:770.23M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 阅览桌、椅与设备 15/17 | Building BVH
+Fra:337 Mem:770.49M (Peak 862.74M) | Time:00:00.31 | Mem:2367.06M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 阅览桌、椅与设备 15/17 | Building OptiX acceleration structure
+Fra:337 Mem:773.22M (Peak 862.74M) | Time:00:00.31 | Mem:2367.12M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 3/17 | Building BVH
+Fra:337 Mem:773.22M (Peak 862.74M) | Time:00:00.31 | Mem:2351.77M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 海面 3/17 | Building OptiX acceleration structure
+Fra:337 Mem:780.80M (Peak 862.74M) | Time:00:00.31 | Mem:2351.87M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 分区书库与合并书列 16/17 | Building BVH
+Fra:337 Mem:780.80M (Peak 862.74M) | Time:00:00.31 | Mem:2351.87M, Peak:2398.67M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG4 · 分区书库与合并书列 16/17 | Building OptiX acceleration structure
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.49 | Mem:2376.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.49 | Mem:2376.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.49 | Mem:2376.65M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:337 Mem:769.45M (Peak 862.74M) | Time:00:00.49 | Mem:2376.65M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.55 | Mem:2376.65M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:337 Mem:816.44M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:337 Mem:816.45M (Peak 862.74M) | Time:00:00.56 | Mem:2423.64M, Peak:2431.75M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:337 Mem:1044.96M (Peak 1044.96M) | Time:00:01.93 | Remaining:00:41.82 | Mem:2652.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:337 Mem:1044.96M (Peak 1044.96M) | Time:00:09.12 | Remaining:00:08.36 | Mem:2652.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:337 Mem:1044.96M (Peak 1044.96M) | Time:00:09.12 | Remaining:00:08.36 | Mem:2652.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:337 Mem:1014.96M (Peak 1044.96M) | Time:00:09.39 | Remaining:00:07.71 | Mem:2622.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:337 Mem:1014.96M (Peak 1044.96M) | Time:00:13.38 | Remaining:00:00.70 | Mem:2622.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:337 Mem:1014.96M (Peak 1044.96M) | Time:00:13.38 | Remaining:00:00.70 | Mem:2622.15M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:337 Mem:818.09M (Peak 1044.96M) | Time:00:13.41 | Remaining:00:00.67 | Mem:2425.28M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:337 Mem:818.09M (Peak 1044.96M) | Time:00:13.65 | Remaining:00:00.32 | Mem:2425.28M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:337 Mem:818.09M (Peak 1044.96M) | Time:00:13.65 | Remaining:00:00.32 | Mem:2425.28M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:337 Mem:816.45M (Peak 1044.96M) | Time:00:13.68 | Remaining:00:00.30 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:337 Mem:816.45M (Peak 1044.96M) | Time:00:13.90 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:337 Mem:816.45M (Peak 1044.96M) | Time:00:13.90 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:337 Mem:816.45M (Peak 1044.96M) | Time:00:13.91 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:337 Mem:816.45M (Peak 1044.96M) | Time:00:13.91 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:337 Mem:1291.06M (Peak 1291.06M) | Time:00:14.58 | Mem:2423.64M, Peak:2652.15M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:337 Mem:1291.06M (Peak 1765.67M) | Time:00:15.12 | Mem:2898.25M, Peak:3372.86M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_337.png'
+Time: 00:16.28 (Saving: 00:00.76)
+
+Fra:384 Mem:805.85M (Peak 865.48M) | Time:00:00.26 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5灯盘
+Fra:384 Mem:805.85M (Peak 865.48M) | Time:00:00.26 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5 · 独立研习区与灯盘
+Fra:384 Mem:805.85M (Peak 865.48M) | Time:00:00.26 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5-03
+Fra:384 Mem:813.10M (Peak 865.48M) | Time:00:00.26 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5-02
+Fra:384 Mem:815.15M (Peak 865.48M) | Time:00:00.26 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5-01
+Fra:384 Mem:815.49M (Peak 865.48M) | Time:00:00.27 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | LG5 · 研习室 01 至 03、服务台、门禁和圆柱
+Fra:384 Mem:818.19M (Peak 865.48M) | Time:00:00.27 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:384 Mem:736.52M (Peak 865.48M) | Time:00:00.27 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:384 Mem:736.52M (Peak 865.48M) | Time:00:00.27 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:384 Mem:736.52M (Peak 865.48M) | Time:00:00.27 | Mem:2423.64M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:384 Mem:736.48M (Peak 865.48M) | Time:00:00.27 | Mem:2423.60M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:384 Mem:668.10M (Peak 865.48M) | Time:00:00.27 | Mem:2355.22M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:384 Mem:668.10M (Peak 865.48M) | Time:00:00.27 | Mem:2355.22M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2355.22M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2356.19M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5灯盘.001 10/9 | Building BVH
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2356.19M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5灯盘 4/9 | Building BVH
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2355.94M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5 · 研习室 01 至 03、服务台、门禁和圆柱 7/9 | Building BVH
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2355.94M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5 · 南北向与东西向拼桌群 3/9 | Building BVH
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.28 | Mem:2331.18M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5 · 南北向与东西向拼桌群 3/9 | Building OptiX acceleration structure
+Fra:384 Mem:669.17M (Peak 865.48M) | Time:00:00.28 | Mem:2331.18M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH LG5-01 9/9 | Building OptiX acceleration structure
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.29 | Mem:2334.37M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.29 | Mem:2334.37M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.29 | Mem:2334.37M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:384 Mem:669.07M (Peak 865.48M) | Time:00:00.29 | Mem:2334.37M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.29 | Mem:2334.37M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:384 Mem:673.44M (Peak 865.48M) | Time:00:00.30 | Mem:2338.74M, Peak:2423.64M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:384 Mem:901.95M (Peak 901.95M) | Time:00:00.55 | Remaining:00:07.77 | Mem:2567.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:384 Mem:901.95M (Peak 901.95M) | Time:00:04.33 | Remaining:00:03.93 | Mem:2567.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:384 Mem:901.95M (Peak 901.95M) | Time:00:04.33 | Remaining:00:03.93 | Mem:2567.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:384 Mem:871.95M (Peak 901.95M) | Time:00:04.56 | Remaining:00:03.72 | Mem:2537.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:384 Mem:871.95M (Peak 901.95M) | Time:00:07.98 | Remaining:00:00.42 | Mem:2537.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:384 Mem:871.95M (Peak 901.95M) | Time:00:07.98 | Remaining:00:00.42 | Mem:2537.26M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:384 Mem:675.08M (Peak 901.95M) | Time:00:08.01 | Remaining:00:00.40 | Mem:2340.38M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:384 Mem:675.08M (Peak 901.95M) | Time:00:08.22 | Remaining:00:00.19 | Mem:2340.38M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:384 Mem:675.08M (Peak 901.95M) | Time:00:08.22 | Remaining:00:00.19 | Mem:2340.38M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:384 Mem:673.44M (Peak 901.95M) | Time:00:08.24 | Remaining:00:00.18 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:384 Mem:673.44M (Peak 901.95M) | Time:00:08.41 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:384 Mem:673.44M (Peak 901.95M) | Time:00:08.41 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:384 Mem:673.44M (Peak 901.95M) | Time:00:08.42 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:384 Mem:673.44M (Peak 901.95M) | Time:00:08.42 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:384 Mem:1148.05M (Peak 1148.05M) | Time:00:08.73 | Mem:2338.74M, Peak:2567.26M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:384 Mem:1148.05M (Peak 1622.66M) | Time:00:09.15 | Mem:2813.35M, Peak:3287.96M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_384.png'
+Time: 00:09.87 (Saving: 00:00.41)
+
+Fra:431 Mem:662.06M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 一舍 · 墙、窗与双管灯
+Fra:431 Mem:662.06M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 宿舍日光
+Fra:431 Mem:663.58M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:431 Mem:657.11M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:431 Mem:657.11M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:431 Mem:657.11M (Peak 673.35M) | Time:00:00.01 | Mem:2338.74M, Peak:2338.74M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:431 Mem:657.13M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:431 Mem:657.13M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:431 Mem:657.13M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:431 Mem:657.13M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:431 Mem:657.13M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:431 Mem:657.12M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:431 Mem:657.12M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:431 Mem:657.12M (Peak 673.35M) | Time:00:00.01 | Mem:2338.75M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:431 Mem:651.78M (Peak 673.35M) | Time:00:00.01 | Mem:2333.41M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:431 Mem:651.78M (Peak 673.35M) | Time:00:00.01 | Mem:2333.41M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2333.41M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2333.53M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 双管灯 3/4 | Building BVH
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2333.53M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 一舍 · 墙、窗与双管灯 2/4 | Building BVH
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2330.35M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 一舍 · 墙、窗与双管灯 2/4 | Building OptiX acceleration structure
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2330.77M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.01 | Mem:2330.77M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.02 | Mem:2330.77M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:431 Mem:651.90M (Peak 673.35M) | Time:00:00.02 | Mem:2330.77M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2330.77M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:431 Mem:652.44M (Peak 673.35M) | Time:00:00.02 | Mem:2331.31M, Peak:2338.75M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:431 Mem:880.96M (Peak 880.96M) | Time:00:00.31 | Remaining:00:08.84 | Mem:2559.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:431 Mem:880.96M (Peak 880.96M) | Time:00:04.50 | Remaining:00:04.38 | Mem:2559.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:431 Mem:880.96M (Peak 880.96M) | Time:00:04.50 | Remaining:00:04.38 | Mem:2559.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:431 Mem:850.96M (Peak 880.96M) | Time:00:04.76 | Remaining:00:04.14 | Mem:2529.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:431 Mem:850.96M (Peak 880.96M) | Time:00:08.28 | Remaining:00:00.45 | Mem:2529.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:431 Mem:850.96M (Peak 880.96M) | Time:00:08.28 | Remaining:00:00.45 | Mem:2529.83M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:431 Mem:654.08M (Peak 880.96M) | Time:00:08.31 | Remaining:00:00.43 | Mem:2332.95M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:431 Mem:654.08M (Peak 880.96M) | Time:00:08.55 | Remaining:00:00.21 | Mem:2332.95M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:431 Mem:654.08M (Peak 880.96M) | Time:00:08.55 | Remaining:00:00.21 | Mem:2332.95M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:431 Mem:652.44M (Peak 880.96M) | Time:00:08.57 | Remaining:00:00.19 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:431 Mem:652.44M (Peak 880.96M) | Time:00:08.77 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:431 Mem:652.44M (Peak 880.96M) | Time:00:08.77 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:431 Mem:652.44M (Peak 880.96M) | Time:00:08.77 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:431 Mem:652.44M (Peak 880.96M) | Time:00:08.77 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:431 Mem:1127.05M (Peak 1127.05M) | Time:00:09.03 | Mem:2331.31M, Peak:2559.83M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:431 Mem:1127.05M (Peak 1601.66M) | Time:00:09.41 | Mem:2805.92M, Peak:3280.53M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_431.png'
+Time: 00:10.05 (Saving: 00:00.36)
+
+Fra:613 Mem:660.56M (Peak 791.88M) | Time:00:00.18 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 主厅 · 木质反声板、舞台、帷幕与两侧挑台
+Fra:613 Mem:660.56M (Peak 791.88M) | Time:00:00.18 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 剧场顶光.001
+Fra:613 Mem:660.56M (Peak 791.88M) | Time:00:00.18 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Synchronizing object | 剧场顶光.004
+Fra:613 Mem:683.45M (Peak 791.88M) | Time:00:00.19 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Initializing
+Fra:613 Mem:682.65M (Peak 791.88M) | Time:00:00.19 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Waiting for render to start
+Fra:613 Mem:682.65M (Peak 791.88M) | Time:00:00.19 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene
+Fra:613 Mem:682.65M (Peak 791.88M) | Time:00:00.19 | Mem:2331.31M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Shaders
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Procedurals
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Background
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes Flags
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects
+Fra:613 Mem:682.63M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Particle Systems
+Fra:613 Mem:682.64M (Peak 791.88M) | Time:00:00.19 | Mem:2331.29M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Meshes
+Fra:613 Mem:681.98M (Peak 791.88M) | Time:00:00.19 | Mem:2330.63M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:613 Mem:681.98M (Peak 791.88M) | Time:00:00.19 | Mem:2330.63M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing attributes
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2330.63M, Peak:2331.31M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2332.41M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.001 9/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2332.30M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.003 2/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.003 2/8 | Building OptiX acceleration structure
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光 8/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光 8/8 | Building OptiX acceleration structure
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.005 4/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.002 5/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 剧场顶光.002 5/8 | Building OptiX acceleration structure
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 主厅 · 木质反声板、舞台、帷幕与两侧挑台 6/8 | Building BVH
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 主厅 · 木质反声板、舞台、帷幕与两侧挑台 6/8 | Building OptiX acceleration structure
+Fra:613 Mem:684.66M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 主厅 · 梯级观众席与走道灯 7/8 | Building BVH
+Fra:613 Mem:684.66M (Peak 791.88M) | Time:00:00.19 | Mem:2331.99M, Peak:2332.41M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Geometry BVH 主厅 · 梯级观众席与走道灯 7/8 | Building OptiX acceleration structure
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.20 | Mem:2338.82M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.20 | Mem:2338.82M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.20 | Mem:2338.82M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:613 Mem:683.76M (Peak 791.88M) | Time:00:00.20 | Mem:2338.82M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Computing normals
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2338.82M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Objects Flags
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Primitive Offsets
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Images
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Camera Volume
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lights | Computing tree
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Integrator
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Film
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Lookup Tables
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Baking
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Updating Device | Writing constant memory
+Fra:613 Mem:691.89M (Peak 791.88M) | Time:00:00.20 | Mem:2346.96M, Peak:2362.21M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 0/16
+Fra:613 Mem:920.41M (Peak 920.41M) | Time:00:00.50 | Remaining:00:08.98 | Mem:2575.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 1/16
+Fra:613 Mem:920.41M (Peak 920.41M) | Time:00:04.81 | Remaining:00:04.50 | Mem:2575.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 0/4 Tiles, Sample 16/16
+Fra:613 Mem:920.41M (Peak 920.41M) | Time:00:04.81 | Remaining:00:04.50 | Mem:2575.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:613 Mem:890.41M (Peak 920.41M) | Time:00:05.08 | Remaining:00:04.26 | Mem:2545.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 1/16
+Fra:613 Mem:890.41M (Peak 920.41M) | Time:00:08.87 | Remaining:00:00.47 | Mem:2545.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 1/4 Tiles, Sample 16/16
+Fra:613 Mem:890.41M (Peak 920.41M) | Time:00:08.87 | Remaining:00:00.47 | Mem:2545.47M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:613 Mem:693.53M (Peak 920.41M) | Time:00:08.91 | Remaining:00:00.45 | Mem:2348.60M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 1/16
+Fra:613 Mem:693.53M (Peak 920.41M) | Time:00:09.13 | Remaining:00:00.22 | Mem:2348.60M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 2/4 Tiles, Sample 16/16
+Fra:613 Mem:693.53M (Peak 920.41M) | Time:00:09.13 | Remaining:00:00.22 | Mem:2348.60M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:613 Mem:691.89M (Peak 920.41M) | Time:00:09.16 | Remaining:00:00.20 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 1/16
+Fra:613 Mem:691.89M (Peak 920.41M) | Time:00:09.35 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 16/16
+Fra:613 Mem:691.89M (Peak 920.41M) | Time:00:09.35 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Rendered 3/4 Tiles, Sample 0/16
+Fra:613 Mem:691.89M (Peak 920.41M) | Time:00:09.36 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究, ViewLayer | Finished
+Fra:613 Mem:691.89M (Peak 920.41M) | Time:00:09.36 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究 | Reading full buffer from disk
+Fra:613 Mem:1166.50M (Peak 1166.50M) | Time:00:09.67 | Mem:2346.96M, Peak:2575.47M | 室内 | 清水湾公共空间研究 | ViewLayer | Denoising
+Fra:613 Mem:1166.50M (Peak 1641.11M) | Time:00:10.04 | Mem:2821.57M, Peak:3296.18M | 室内 | 清水湾公共空间研究 | ViewLayer | Finishing
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\room_613.png'
+Time: 00:10.66 (Saving: 00:00.35)
+
+
+Blender quit

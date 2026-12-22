@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html itemtype="http://schema.org/WebPage" itemscope="itemscope">
+
+<head>
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="viewport" content="width=device-width, height=device-height, user-scalable=no" />
+	<!--- Bootstrap CSS -->
+	<!-- Load jquery js -->
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+	<!-- blueprint CSS framework -->
+	 			<link rel="stylesheet" type="text/css" href="/floorplans/css/custom.css" />	
+				
+			<meta name="description" content="View Library Ground Floor" />
+<link rel="stylesheet" type="text/css" href="/floorplans/js/jquery-ui/jquery-ui.theme.css" />
+<script type="text/javascript" src="/floorplans/js/jquery-ui/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/jquery.ui.touch-punch.min.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/hammer.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/jquery.hammer.js"></script>
+<script type="text/javascript" src="/floorplans/js/jquery.cookie.js"></script>
+<title>Library Ground Floor - HKUST Library Floorplans</title>
+</head>
+<body style='border: none; padding: 0; /*max-width:767px;*/ margin-left: auto; margin-right:auto;'>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<script type="text/javascript">
+	var idleTime = 0;
+	$(window).on('load',function() {		
+		show();
+		
+		//timeout script for xibo
+			});
+	
+	
+	
+	function show() {
+		$('#loading').hide();	   
+		$('#loaded_content').show();
+	};
+	
+</script>
+<div id="loading" style="position: fixed; top:50%; left:50%;"><img src="/floorplans/images/ajax-loader.gif"><br/>Loading...</div>
+<div id="loaded_content" style="display: none;">
+	
+	<!-- content -->	
+	<style type="text/css">
+    .banner-text {
+        font-size: 24px !important;
+        font-weight: 600;
+        color: #222;
+        margin-left: 18px;
+        letter-spacing: 1px;
+    }
+
+    @media (max-width: 600px) {
+        .banner-text {
+            font-size: 1.1rem;
+            margin-left: 10px;
+        }
+    }
+
+
+    .tooltip.bs-tooltip-top .tooltip-arrow::before,
+    .tooltip.bs-tooltip-auto[data-popper-placement^="top"] .tooltip-arrow::before {
+        border-top-color: #1976d2 !important;
+    }
+
+    .tooltip.bs-tooltip-bottom .tooltip-arrow::before,
+    .tooltip.bs-tooltip-auto[data-popper-placement^="bottom"] .tooltip-arrow::before {
+        border-bottom-color: #1976d2 !important;
+    }
+
+    .tooltip.bs-tooltip-start .tooltip-arrow::before,
+    .tooltip.bs-tooltip-auto[data-popper-placement^="left"] .tooltip-arrow::before {
+        border-left-color: #1976d2 !important;
+    }
+
+    .tooltip.bs-tooltip-end .tooltip-arrow::before,
+    .tooltip.bs-tooltip-auto[data-popper-placement^="right"] .tooltip-arrow::before {
+        border-right-color: #1976d2 !important;
+    }
+
+    .tooltip .tooltip-inner {
+        background-color: #1976d2 !important;
+        color: #fff !important;
+    }
+
+    .tooltip {
+        background-color: transparent !important;
+        border-radius: 8px;
+        opacity: 1 !important;
+        box-shadow: none !important;
+        
+    }
+
+    .tooltip .tooltip-inner {
+        background-color: #1976d2 !important;
+        color: #fff !important;
+        font-weight: 500 !important;
+        font-size: 14px;
+        text-align: left;
+        border-radius: 8px;
+        box-shadow: 0 4px 16px rgba(25, 118, 210, 0.18), 0 1.5px 5px rgba(60, 60, 60, 0.12);
+        letter-spacing: 0.01em;
+        padding: 8px 14px;
+        
+    }
+
+    .lib_obj {
+        position: absolute;
+        background: url(/floorplans/images//transparent.gif) repeat;
+        cursor: pointer;
+        z-index: 999;
+    }
+
+    #place_1{top:590px;left:1025px;width:110px;height:65px;}#place_2{top:550px;left:1032px;width:147px;height:46px;}#place_6{top:408px;left:1337px;width:29px;height:111px;}#place_7{top:595px;left:672px;width:11px;height:30px;}#place_8{top:517px;left:465px;width:15px;height:23px;}#place_9{top:546px;left:637px;width:16px;height:14px;}#place_10{top:625px;left:625px;width:150px;height:51px;}#place_11{top:396px;left:761px;width:181px;height:19px;}#place_13{top:460px;left:952px;width:99px;height:69px;}#place_17{top:420px;left:927px;width:12px;height:24px;}#place_18{top:527px;left:1221px;width:116px;height:149px;}#place_19{top:348px;left:50px;width:406px;height:186px;}#place_20{top:562px;left:978px;width:39px;height:44px;}#place_21{top:562px;left:627px;width:34px;height:42px;}#place_22{top:593px;left:321px;width:31px;height:56px;}#place_23{top:360px;left:807px;width:109px;height:9px;}#place_24{top:-48px;left:21px;width:px;height:px;}#place_27{top:-48px;left:21px;width:px;height:px;}#place_28{top:410px;left:1000px;width:60px;height:30px;}#place_55{top:489px;left:474px;width:18px;height:18px;}#place_108{top:502px;left:480px;width:53px;height:11px;}#place_181{top:424px;left:831px;width:7px;height:7px;}#place_182{top:431px;left:831px;width:6px;height:8px;}#place_183{top:457px;left:834px;width:46px;height:48px;}#place_188{top:518px;left:830px;width:7px;height:15px;}#place_196{top:398px;left:1170px;width:17px;height:8px;}#place_202{top:456px;left:1043px;width:12px;height:6px;}#place_203{top:551px;left:363px;width:52px;height:12px;}#place_210{top:454px;left:736px;width:7px;height:14px;}#place_211{top:432px;left:730px;width:20px;height:20px;}#place_216{top:462px;left:1053px;width:11px;height:71px;}#place_218{top:425px;left:762px;width:24px;height:38px;}#place_221{top:432px;left:700px;width:20px;height:20px;}#place_227{top:600px;left:450px;width:150px;height:100px;}#place_242{top:530px;left:321px;width:25px;height:40px;}#place_248{top:385px;left:700px;width:40px;height:45px;}#floor-label-div {
+        position: fixed;
+        z-index: 999;
+        width: 100%;
+        top: 54px;
+        text-align: center;
+    }
+
+    .btn-group .btn {
+        border-radius: 0;
+    }
+
+    .btn-group .btn:first-child {
+        border-top-left-radius: 4px;
+        border-bottom-left-radius: 4px;
+    }
+
+    .btn-group .btn:last-child {
+        border-top-right-radius: 4px;
+        border-bottom-right-radius: 4px;
+    }
+</style>
+<!-- Modern Bootstrap 5 UI -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap Icons for modern icon support -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<script type='text/javascript'>
+    var map_origin_left;
+    var map_origin_top;
+    var timeout;
+    var dragging = 0; //fix for mouseleave event and mouseup event
+    var draggable_active = 0; //fix for draggable and mousedown event
+
+    function displayMenu(){
+        var window_width = parseInt($(window).width());
+
+        console.log('Window width: ' + window_width);
+        if (window_width >= 1170) {
+            console.log('desktop menu 1');
+            $('.desktop_menu').removeClass('d-none').addClass('d-flex');
+            $('.desktop_menu_2').addClass('d-none');
+            $('.mobile_menu').addClass('d-none');
+            $('#zoom_in_btn').css('top', 54);
+            $('#zoom_out_btn').css('top', 54);
+            $('#max_size_btn').css('top', 54);
+            $('#min_size_btn').css('top', 54);
+            $('#space_before_container').css('height', 54);
+            $('#floor-label-div').css('top', 54);
+            $('#floor-label-div').css('text-align', 'center');
+            $('#floor-label-div').show();
+        } else {
+            if (window_width >= 705) {
+                console.log('desktop menu 2');
+                $('.desktop_menu').addClass('d-none').removeClass('d-flex');
+                $('.desktop_menu_2').removeClass('d-none');
+                $('.mobile_menu').addClass('d-none');
+                $('#zoom_in_btn').css('top', 75);
+                $('#zoom_out_btn').css('top', 75);
+                $('#max_size_btn').css('top', 75);
+                $('#min_size_btn').css('top', 75);
+                $('#space_before_container').css('height', 75);
+                $('#floor-label-div').css('top', 75);
+                $('#floor-label-div').css('text-align', 'center');
+                $('#floor-label-div').show();
+            } else {
+                console.log('mobile menu');
+                $('.desktop_menu').removeClass('d-flex').addClass('d-none');
+                $('.desktop_menu_2').addClass('d-none');
+                $('.mobile_menu').removeClass('d-none');
+                //$('#zoom_in_btn').css('top', 49);
+                //$('#zoom_out_btn').css('top', 49);
+                //$('#max_size_btn').css('top', 49);
+                //$('#min_size_btn').css('top', 49);
+                //$('#space_before_container').css('height', 49);
+                $('#zoom_in_btn').css('top', 105);
+                $('#zoom_out_btn').css('top', 105);
+                $('#max_size_btn').css('top', 105);
+                $('#min_size_btn').css('top', 105);
+                $('#space_before_container').css('height', 105);
+                                $('#floor-label-div').hide();
+            }
+        }
+    }
+
+    $(document).ready(
+        function() {
+            console.log('Document ready');
+            //hide back btn if history does not exist
+            if (history.length < 2) {
+                $('#back_btn').remove();
+            }
+
+            var circle_width_amplify_ratio = "0.2";
+            var circle_height_amplify_ratio = "0.1";
+            //cache html element
+            var tooltip = $('.tooltip');
+            var place_focus = $('#place_focus');
+            var map = $('#map');
+            var draggable_div = $('#draggable_div');
+            var lib_obj = $('.lib_obj');
+
+                        var map_container = $('#map_container');
+            var map_origin_width = parseFloat(map.css('max-width'));
+            var banner = $('#banner');
+            var menu_cell = $('#menu');
+            var lib_obj_array = new Array();
+            for (var i = 0; i < lib_obj.length; i++) {
+                lib_obj_array[i] = $(lib_obj[i]);
+            }
+            var lib_obj_origin_array = new Array();
+            for (var i = 0; i < lib_obj.length; i++) {
+                lib_obj_array[i] = $(lib_obj[i]);
+                var temp = new Array();
+                temp['id'] = lib_obj_array[i].attr('id');
+                temp['left'] = lib_obj_array[i].css('left');
+                temp['top'] = lib_obj_array[i].css('top');
+                temp['width'] = lib_obj_array[i].css('width');
+                temp['height'] = lib_obj_array[i].css('height');
+                lib_obj_origin_array.push(temp);
+            }
+            var zoom_max_level = "in";
+            var origin_left = 0;
+            var origin_top = 0;
+
+            //fix for IE and chrome, initiate position
+            map.css({
+                'left': 0,
+                'top': 0
+            });
+            var menu_width = $('#menu').width(); //width of left hand side menu
+
+            //tooltip
+            lib_obj.tooltip();
+
+            
+
+
+
+
+            //place div click action
+                            $('#place_1').click(function() {
+                    window.location.href = "/floorplans/place/detail/1";
+                });
+                            $('#place_2').click(function() {
+                    window.location.href = "/floorplans/place/detail/2";
+                });
+                            $('#place_6').click(function() {
+                    window.location.href = "/floorplans/place/detail/6";
+                });
+                            $('#place_7').click(function() {
+                    window.location.href = "/floorplans/place/detail/7";
+                });
+                            $('#place_8').click(function() {
+                    window.location.href = "/floorplans/place/detail/8";
+                });
+                            $('#place_9').click(function() {
+                    window.location.href = "/floorplans/place/detail/9";
+                });
+                            $('#place_10').click(function() {
+                    window.location.href = "/floorplans/place/detail/10";
+                });
+                            $('#place_11').click(function() {
+                    window.location.href = "/floorplans/place/detail/11";
+                });
+                            $('#place_13').click(function() {
+                    window.location.href = "/floorplans/place/detail/13";
+                });
+                            $('#place_17').click(function() {
+                    window.location.href = "/floorplans/place/detail/17";
+                });
+                            $('#place_18').click(function() {
+                    window.location.href = "/floorplans/place/detail/18";
+                });
+                            $('#place_19').click(function() {
+                    window.location.href = "/floorplans/place/detail/19";
+                });
+                            $('#place_20').click(function() {
+                    window.location.href = "/floorplans/place/detail/20";
+                });
+                            $('#place_21').click(function() {
+                    window.location.href = "/floorplans/place/detail/21";
+                });
+                            $('#place_22').click(function() {
+                    window.location.href = "/floorplans/place/detail/22";
+                });
+                            $('#place_23').click(function() {
+                    window.location.href = "/floorplans/place/detail/23";
+                });
+                            $('#place_24').click(function() {
+                    window.location.href = "/floorplans/place/detail/24";
+                });
+                            $('#place_27').click(function() {
+                    window.location.href = "/floorplans/place/detail/27";
+                });
+                            $('#place_28').click(function() {
+                    window.location.href = "/floorplans/place/detail/28";
+                });
+                            $('#place_55').click(function() {
+                    window.location.href = "/floorplans/place/detail/55";
+                });
+                            $('#place_108').click(function() {
+                    window.location.href = "/floorplans/place/detail/108";
+                });
+                            $('#place_181').click(function() {
+                    window.location.href = "/floorplans/place/detail/181";
+                });
+                            $('#place_182').click(function() {
+                    window.location.href = "/floorplans/place/detail/182";
+                });
+                            $('#place_183').click(function() {
+                    window.location.href = "/floorplans/place/detail/183";
+                });
+                            $('#place_188').click(function() {
+                    window.location.href = "/floorplans/place/detail/188";
+                });
+                            $('#place_196').click(function() {
+                    window.location.href = "/floorplans/place/detail/196";
+                });
+                            $('#place_202').click(function() {
+                    window.location.href = "/floorplans/place/detail/202";
+                });
+                            $('#place_203').click(function() {
+                    window.location.href = "/floorplans/place/detail/203";
+                });
+                            $('#place_210').click(function() {
+                    window.location.href = "/floorplans/place/detail/210";
+                });
+                            $('#place_211').click(function() {
+                    window.location.href = "/floorplans/place/detail/211";
+                });
+                            $('#place_216').click(function() {
+                    window.location.href = "/floorplans/place/detail/216";
+                });
+                            $('#place_218').click(function() {
+                    window.location.href = "/floorplans/place/detail/218";
+                });
+                            $('#place_221').click(function() {
+                    window.location.href = "/floorplans/place/detail/221";
+                });
+                            $('#place_227').click(function() {
+                    window.location.href = "/floorplans/place/detail/227";
+                });
+                            $('#place_242').click(function() {
+                    window.location.href = "/floorplans/place/detail/242";
+                });
+                            $('#place_248').click(function() {
+                    window.location.href = "/floorplans/place/detail/248";
+                });
+            
+
+            displayMenu();
+
+                            //if place_id is set, focus that place
+                                    centerMap(800, 425); //mid pixel of map
+                                            zoomOutMax();
+                                                 
+
+            //draggable div (the response area that float on top of map)
+            
+            $("#draggable_div").draggable({
+                scroll: false,
+                cursor: "move",
+                handle: ".lib_obj, .item_locator",
+                start: function() {
+                    draggable_active = 1;
+                    $('#circle').hide();
+                    $('.lib_obj').hide();
+                    $('.tooltip').hide();
+                                        origin_left = parseFloat(document.getElementById('draggable_div').style.left);
+                    origin_top = parseFloat(document.getElementById('draggable_div').style.top);
+                    if (isNaN(origin_left)) {
+                        origin_left = 0;
+                    }
+                    if (isNaN(origin_top)) {
+                        origin_top = 0;
+                    }
+                },
+                stop: function() {
+                    console.log('draggable stop');
+                    //calculate the displacement of draggable div
+                    var moved_left = parseFloat(document.getElementById('draggable_div').style.left) - origin_left;
+                    var moved_top = parseFloat(document.getElementById('draggable_div').style.top) - origin_top;
+
+                    //restore draggable div position
+                    $('#draggable_div').css({
+                        'left': origin_left,
+                        'top': origin_top
+                    });
+                    //move map and all its related element
+                    moveMap(moved_left, moved_top);
+
+                    $('.lib_obj').show();
+                    if (place_focus.val() != "") {
+                        $('#' + place_focus.val()).tooltip('dispose');
+                        $('#' + place_focus.val()).tooltip('show');
+                    }
+                    console.log('draggable stop place_focus: ' + place_focus.val());
+                                        draggable_active = 0;
+                }
+            });
+            
+
+            //draggable map (the floor flan picture)
+            $("#map").draggable({
+                scroll: false,
+                cursor: "move",
+                start: function() {
+                    draggable_active = 1;
+                    $('.lib_obj').hide();
+                    $('.tooltip').hide();
+                    $('#circle').hide();
+                                        origin_left = parseFloat($("#map").css('left'));
+                    origin_top = parseFloat($("#map").css('top'));
+                },
+                stop: function() {
+                    console.log('map draggable stop');
+                    //calculate the displacement of map
+                    var moved_left = parseFloat($("#map").css('left')) - origin_left;
+                    var moved_top = parseFloat($("#map").css('top')) - origin_top;
+
+                    $('.lib_obj').each(function(index) {
+                        //get element position
+                        var element_left = parseFloat($(this).css('left'));
+                        var element_top = parseFloat($(this).css('top'));
+
+                        //calculate new position of element
+                        var final_left = element_left + moved_left;
+                        var final_top = element_top + moved_top;
+
+                        //move the element
+                        $(this).css({
+                            'left': final_left,
+                            'top': final_top
+                        });
+                    });
+
+                    //move circle if there is place focus
+                    if (place_focus.val() !== "") {
+                        var circle = $('#circle');
+                        var circle_left = parseFloat(circle.css('left'));
+                        var circle_top = parseFloat(circle.css('top'));
+                        var circle_final_left = circle_left + moved_left;
+                        var circle_final_top = circle_top + moved_top;
+                        circle.css({
+                            'left': circle_final_left,
+                            'top': circle_final_top
+                        });
+                        if (place_focus.val() != "item_locator") {
+                            circle.show();
+                        }
+                    }
+
+                    
+                    $('.lib_obj').show();
+                    //show the tooltip of place focus
+                    if (place_focus.val() != "") {
+                        $('#' + place_focus.val()).tooltip('dispose');
+                        $('#' + place_focus.val()).tooltip('show');
+                        console.log('map drag place_focus: ' + place_focus.val());
+                    }
+                                        draggable_active = 0;
+                }
+            });
+
+            //other browser call window load event
+            // $(window).on('load', function() {
+            window.onload = function() {
+                console.log('Window on load');
+                //focus on initial
+                //if item is set, focus item
+                                    //if place_id is set, focus that place
+                                            centerMap(800, 425); //mid pixel of map
+                                                    zoomOutMax();
+                                                            
+                //show desktop menu or mobile menu
+                var window_width = parseInt($(window).width());
+                
+                console.log('Window width: ' + window_width);
+                if (window_width >= 1170) {
+                    console.log('desktop menu 1');
+                    $('.desktop_menu').removeClass('d-none').addClass('d-flex');
+                    $('.desktop_menu_2').addClass('d-none');
+                    $('.mobile_menu').addClass('d-none');
+                    $('#zoom_in_btn').css('top', 54);
+                    $('#zoom_out_btn').css('top', 54);
+                    $('#max_size_btn').css('top', 54);
+                    $('#min_size_btn').css('top', 54);
+                    $('#space_before_container').css('height', 54);
+                    $('#floor-label-div').css('top', 54);
+                    $('#floor-label-div').css('text-align', 'center');
+                    $('#floor-label-div').show();
+                } else {
+                    if (window_width >= 705) {
+                        console.log('desktop menu 2');
+                        $('.desktop_menu').addClass('d-none').removeClass('d-flex');
+                        $('.desktop_menu_2').removeClass('d-none');
+                        $('.mobile_menu').addClass('d-none');
+                        $('#zoom_in_btn').css('top', 75);
+                        $('#zoom_out_btn').css('top', 75);
+                        $('#max_size_btn').css('top', 75);
+                        $('#min_size_btn').css('top', 75);
+                        $('#space_before_container').css('height', 75);
+                        $('#floor-label-div').css('top', 75);
+                        $('#floor-label-div').css('text-align', 'center');
+                        $('#floor-label-div').show();
+                    } else {
+                        console.log('mobile menu');
+                        $('.desktop_menu').removeClass('d-flex').addClass('d-none');
+                        $('.desktop_menu_2').addClass('d-none');
+                        $('.mobile_menu').removeClass('d-none');
+                        //$('#zoom_in_btn').css('top', 49);
+                        //$('#zoom_out_btn').css('top', 49);
+                        //$('#max_size_btn').css('top', 49);
+                        //$('#min_size_btn').css('top', 49);
+                        //$('#space_before_container').css('height', 49);
+                        $('#zoom_in_btn').css('top', 105);
+                        $('#zoom_out_btn').css('top', 105);
+                        $('#max_size_btn').css('top', 105);
+                        $('#min_size_btn').css('top', 105);
+                        $('#space_before_container').css('height', 105);
+                                                $('#floor-label-div').hide();
+                    }
+                }                
+                // console.log('place_focus: ' + place_focus.val());
+                //if place_focus is set, destroy all tooltips and change cursor back to default
+                // if (place_focus.val() != "") {
+                //     lib_obj.css('cursor', 'default');
+                //     $(+ place_focus.val()).tooltip('show');
+                // }
+            };
+            // }
+
+            /**
+             * Touch event
+             */
+            if (/Android|webOS|iPhone|iPad|iPod|BlackBerry/i.test(navigator.userAgent)) {
+                //doubletap
+                $('#map_container').hammer({
+                    prevent_default: false
+                }).on("doubletap", function(ev) {
+                    switch (zoom_max_level) {
+                        case 'in':
+                            zoomOutMax();
+                            zoom_max_level = 'out';
+                            break;
+                        case 'out':
+                            zoomInMax();
+                            zoom_max_level = 'in';
+                            break;
+                    }
+
+
+                });
+            }
+
+            //window resize event
+            window.onresize = function(event) {
+                //update the map container height
+                var window_height = parseFloat($(window).height()) - 36;
+                var window_width = parseFloat($(window).width());
+                map_container.css('height', window_height);
+
+                //show desktop menu or mobile menu
+
+                var window_width = parseInt($(window).width());
+                if (window_width >= 1170) {
+                    console.log('desktop menu 1');
+                    $('.desktop_menu').removeClass('d-none').addClass('d-flex');
+                    $('.desktop_menu_2').addClass('d-none');
+                    $('.mobile_menu').addClass('d-none');
+                    $('#zoom_in_btn').css('top', 54);
+                    $('#zoom_out_btn').css('top', 54);
+                    $('#max_size_btn').css('top', 54);
+                    $('#min_size_btn').css('top', 54);
+                    $('#space_before_container').css('height', 54);
+                    $('#floor-label-div').css('top', 54);
+                    $('#floor-label-div').css('text-align', 'center');
+                    $('#floor-label-div').show();
+                } else {
+                    if (window_width >= 705) {
+                        console.log('desktop menu 2');
+                        $('.desktop_menu').addClass('d-none').removeClass('d-flex');
+                        $('.desktop_menu_2').removeClass('d-none');
+                        $('.mobile_menu').addClass('d-none');
+                        $('#zoom_in_btn').css('top', 75);
+                        $('#zoom_out_btn').css('top', 75);
+                        $('#max_size_btn').css('top', 75);
+                        $('#min_size_btn').css('top', 75);
+                        $('#space_before_container').css('height', 75);
+                        $('#floor-label-div').css('top', 75);
+                        $('#floor-label-div').css('text-align', 'center');
+                        $('#floor-label-div').show();
+                    } else {
+                        console.log('mobile menu');
+                        $('.desktop_menu').removeClass('d-flex').addClass('d-none');
+                        $('.desktop_menu_2').addClass('d-none');
+                        $('.mobile_menu').removeClass('d-none');
+                        //$('#zoom_in_btn').css('top', 49);
+                        //$('#zoom_out_btn').css('top', 49);
+                        //$('#max_size_btn').css('top', 49);
+                        //$('#min_size_btn').css('top', 49);
+                        //$('#space_before_container').css('height', 49);
+                        $('#zoom_in_btn').css('top', 105);
+                        $('#zoom_out_btn').css('top', 105);
+                        $('#max_size_btn').css('top', 105);
+                        $('#min_size_btn').css('top', 105);
+                        $('#space_before_container').css('height', 105);
+                                                $('#floor-label-div').hide();
+                    }
+                }
+            }
+
+            /**
+             * zoom btn
+             */
+            $('#zoom_out_btn').click(function() {
+                var circle = $('#circle');
+                circle.hide();
+                lib_obj.hide();
+                tooltip.hide();
+
+                                var zoom_ratio = 0.6;
+
+                //calculate adjusted_left
+                var container_width = parseFloat(map_container.css('width'));
+                var new_container_width = container_width * zoom_ratio;
+                var adjusted_left = ((new_container_width - container_width) / 2) * (-1);
+
+                //calculate adjusted_top
+                var container_height = parseFloat(map_container.css('height'));
+                var new_container_height = container_height * zoom_ratio;
+                var adjusted_top = ((new_container_height - container_height) / 2) * (-1);
+
+                //zoom map
+                zoomMap(zoom_ratio);
+
+                //fix the container height
+                var window_height = parseFloat($(window).height()) - 36;
+                var window_width = parseFloat($(window).width());
+                map_container.css('height', window_height);
+
+                //adjust position
+                moveMap(adjusted_left, adjusted_top);
+
+                lib_obj.show();
+                if (place_focus.val() !== "") {
+                    $('#' + place_focus.val()).tooltip('dispose');
+                    $('#' + place_focus.val()).tooltip('show');
+                }
+                                //if there is place_focus, adjust circle
+                if (place_focus.val() !== "") {
+                    var element = $('#' + place_focus.val());
+                    var target_width = parseFloat(element.css('width'));
+                    var target_height = parseFloat(element.css('height'));
+                    var target_left = parseFloat(element.css('left'));
+                    var target_top = parseFloat(element.css('top'));
+                    var width_offset = target_width * circle_width_amplify_ratio;
+                    var height_offset = target_height * circle_height_amplify_ratio;
+                    target_width = target_width + width_offset;
+                    target_height = target_height + height_offset;
+                    target_left = target_left - (width_offset / 2);
+                    target_top = target_top - (height_offset / 2);
+                    circle.css({
+                        'left': target_left,
+                        'top': target_top,
+                        'min-width': target_width,
+                        'min-height': target_height,
+                        'max-width': target_width,
+                        'max-height': target_height
+                    });
+                    if (place_focus.val() != "item_locator") {
+                        circle.show();
+                    }
+                }
+            });
+            $('#zoom_in_btn').click(function() {
+                lib_obj.hide();
+                tooltip.hide();
+                var circle = $('#circle');
+                circle.hide();
+                                var zoom_ratio = parseFloat(1 / 0.6);
+
+                //calculate adjusted_left
+                var container_width = parseFloat(map_container.css('width'));
+                var new_container_width = container_width * zoom_ratio;
+                var adjusted_left = ((new_container_width - container_width) / 2) * (-1);
+
+                //calculate adjusted_top
+                var container_height = parseFloat(map_container.css('height'));
+                var new_container_height = container_height * zoom_ratio;
+                var adjusted_top = ((new_container_height - container_height) / 2) * (-1);
+
+                //zoom map
+                zoomMap(zoom_ratio);
+
+                //fix the container height
+                var window_height = parseFloat($(window).height()) - 36;
+                var window_width = parseFloat($(window).width());
+                map_container.css('height', window_height);
+
+                //adjust position
+                moveMap(adjusted_left, adjusted_top);
+
+                lib_obj.show();
+                if (place_focus.val() !== "") {
+                    $('#' + place_focus.val()).tooltip('dispose');
+                    $('#' + place_focus.val()).tooltip('show');
+                }
+                
+                //if there is place_focus, adjust circle
+                if (place_focus.val() !== "") {
+                    var element = $('#' + place_focus.val());
+                    var target_width = parseFloat(element.css('width'));
+                    var target_height = parseFloat(element.css('height'));
+                    var target_left = parseFloat(element.css('left'));
+                    var target_top = parseFloat(element.css('top'));
+                    var width_offset = target_width * circle_width_amplify_ratio;
+                    var height_offset = target_height * circle_height_amplify_ratio;
+                    target_width = target_width + width_offset;
+                    target_height = target_height + height_offset;
+                    target_left = target_left - (width_offset / 2);
+                    target_top = target_top - (height_offset / 2);
+                    circle.css({
+                        'left': target_left,
+                        'top': target_top,
+                        'width': target_width,
+                        'height': target_height,
+                        'max-width': target_width,
+                        'max-height': target_height
+                    });
+                    if (place_focus.val() != "item_locator") {
+                        circle.show();
+                    }
+                }
+            });
+
+
+            /**
+             * Zoom in max (restore to default)
+             */
+            $('#max_size_btn').click(function() {
+                zoomInMax();
+            });
+            /**
+             * Zoom out max (fit container)
+             */
+            $('#min_size_btn').click(function() {
+                zoomOutMax();
+            });
+
+            function zoomInMax() {
+                var circle = $('#circle');
+                circle.hide();
+                lib_obj.hide();
+                tooltip.hide();
+                                var map_width = parseFloat(map.css('width'));
+                var zoom_ratio = 1600 / map_width;
+
+                //calculate adjusted_left
+                var container_width = parseFloat(map_container.css('width'));
+                var new_container_width = container_width * zoom_ratio;
+                var adjusted_left = ((new_container_width - container_width) / 2) * (-1);
+
+                //calculate adjusted_top
+                var container_height = parseFloat(map_container.css('height'));
+                var new_container_height = container_height * zoom_ratio;
+                var adjusted_top = ((new_container_height - container_height) / 2) * (-1);
+
+                //zoom map
+                zoomMap(zoom_ratio);
+
+                //zoom map
+                // zoomMap(zoom_ratio);
+
+                //fix the container height
+                var window_height = parseFloat($(window).height()) - 36;
+                var window_width = parseFloat($(window).width());
+                map_container.css('height', window_height);
+
+                //adjust position
+                moveMap(adjusted_left, adjusted_top);
+
+                lib_obj.show();
+                if (place_focus.val() !== "") {
+                    $('#' + place_focus.val()).tooltip('dispose');
+                    $('#' + place_focus.val()).tooltip('show');
+                }
+                                //if there is place_focus, adjust circle
+                if (place_focus.val() !== "") {
+                    var element = $('#' + place_focus.val());
+                    var target_width = parseFloat(element.css('width'));
+                    var target_height = parseFloat(element.css('height'));
+                    var target_left = parseFloat(element.css('left'));
+                    var target_top = parseFloat(element.css('top'));
+                    var width_offset = target_width * circle_width_amplify_ratio;
+                    var height_offset = target_height * circle_height_amplify_ratio;
+                    target_width = target_width + width_offset;
+                    target_height = target_height + height_offset;
+                    target_left = target_left - (width_offset / 2);
+                    target_top = target_top - (height_offset / 2);
+                    //var circle = $('#circle');
+                    circle.css({
+                        'left': target_left,
+                        'top': target_top,
+                        'width': target_width,
+                        'height': target_height,
+                        'max-width': target_width,
+                        'max-height': target_height
+                    });
+                    if (place_focus.val() != "item_locator") {
+                        circle.show();
+                    }
+                }
+            }
+
+            function zoomOutMax() {
+                var circle = $('#circle');
+                circle.hide();
+                lib_obj.hide();
+                tooltip.hide();
+                                var container_width = parseFloat(map_container.css('width'));
+
+                var map_width = parseFloat(map.css('width'));
+                var zoom_ratio = container_width / map_width;
+
+                //zoom map
+                zoomMap(zoom_ratio);
+
+                //fix the container height
+                var window_height = parseFloat($(window).height()) - 36;
+                var window_width = parseFloat($(window).width());
+                map_container.css('height', window_height);
+
+                //move the map fit the container to view better
+                var map_left = parseFloat(map.css('left')) * (-1);
+                var map_top = parseFloat(map.css('top')) * (-1);
+
+                //if map height < window height, move the map to center of container
+                var map_height = parseFloat(map.css('height'));
+                if (map_height < window_height) {
+                    map_top = map_top + parseFloat(window_height / 2) - parseFloat(map_height / 2);
+                }
+                //move map and all its related elements
+                moveMap(map_left, map_top);
+
+                lib_obj.show();
+                if (place_focus.val() !== "") {
+                    $('#' + place_focus.val()).tooltip('dispose');
+                    $('#' + place_focus.val()).tooltip('show');
+                }
+                                //if there is place_focus, adjust circle
+                if (place_focus.val() !== "") {
+                    var element = $('#' + place_focus.val());
+                    var target_width = parseFloat(element.css('width'));
+                    var target_height = parseFloat(element.css('height'));
+                    var target_left = parseFloat(element.css('left'));
+                    var target_top = parseFloat(element.css('top'));
+                    var width_offset = target_width * circle_width_amplify_ratio;
+                    var height_offset = target_height * circle_height_amplify_ratio;
+                    target_width = target_width + width_offset;
+                    target_height = target_height + height_offset;
+                    target_left = target_left - (width_offset / 2);
+                    target_top = target_top - (height_offset / 2);
+                    circle.css({
+                        'left': target_left,
+                        'top': target_top,
+                        'width': target_width,
+                        'height': target_height,
+                        'max-width': target_width,
+                        'max-height': target_height
+                    });
+                    if (place_focus.val() !== "item_locator") {
+                        circle.show();
+                    }
+                }
+
+            }
+
+            /**
+             * Zoom map
+             * @zoom_ratio: the ratio to zoom in or out (e.g. 1.1 for zoom in, 0.9 for zoom out)
+             */
+            function zoomMap(zoom_ratio) {
+                var width = 0;
+                var height = 0;
+                var top = 0;
+                var left = 0;
+
+                //resize map
+                width = parseFloat(map.css('width'));
+                height = parseFloat(map.css('height'));
+                top = parseFloat(map.css('top'));
+                left = parseFloat(map.css('left'));
+                width = width * zoom_ratio;
+                height = height * zoom_ratio;
+                top = top * zoom_ratio;
+                left = left * zoom_ratio;
+
+                map.css({
+                    'min-width': width,
+                    'min-height': height,
+                    'max-width': width,
+                    'max-height': height,
+                    'top': top,
+                    'left': left
+                });
+
+                //calculate the relative zoom ratio from origin, to solve the data loss due to consecutive zoom action
+                relative_zoom_ratio = width / map_origin_width;
+
+                //caculate shift of top and left
+                moved_left = parseFloat(left / relative_zoom_ratio);
+                moved_top = parseFloat(top / relative_zoom_ratio);
+
+                //resize all place div
+                for (var i = 0; i < lib_obj_array.length; i++) {
+                    var temp = lib_obj_array[i];
+                    if (isNaN(lib_obj_origin_array[i]['width']) !== false) {
+                        width = parseFloat(lib_obj_origin_array[i]['width']);
+                        height = parseFloat(lib_obj_origin_array[i]['height']);
+                        top = parseFloat(lib_obj_origin_array[i]['top']);
+                        left = parseFloat(lib_obj_origin_array[i]['left']);
+                        width = width * relative_zoom_ratio;
+                        height = height * relative_zoom_ratio;
+                        top = (top + moved_top) * relative_zoom_ratio;
+                        left = (left + moved_left) * relative_zoom_ratio;
+                        temp.css({
+                            'width': width,
+                            'height': height,
+                            'top': top,
+                            'left': left
+                        });
+                    }
+                }
+
+
+
+                //resize all item locator div
+                
+            }
+            /**
+             *move map center to center of viewport
+             */
+            function centerMap(element_left, element_top) {
+                var center_left = 0;
+                var center_top = 0;
+
+                //calculate center point of map in view port
+                var menu_width = menu_cell.width();
+                var banner_height = banner.height();
+                var view_height = map_container.height() + banner_height;
+                var view_width = map_container.width() + menu_width;
+                if ($(window).width() < view_width) {
+                    center_left = ($(window).width() - menu_width) / 2;
+                } else {
+                    center_left = map_container.width() / 2;
+                }
+                if ($(window).height() < view_height) {
+                    center_top = ($(window).height() - banner_height) / 2;
+                } else {
+                    center_top = map_container.height() / 2;
+                }
+
+                //calculate distance between center point and the element
+                var moved_left = center_left - element_left;
+                var moved_top = center_top - element_top;
+
+                //move map
+                moveMap(moved_left, moved_top);
+            }
+
+
+            /**
+             * Move map
+             */
+            function moveMap(moved_left, moved_top) {
+                //move map
+                var map_final_left = parseFloat(map.css('left')) + moved_left;
+                var map_final_top = parseFloat(map.css('top')) + moved_top;
+                map.css({
+                    'left': map_final_left,
+                    'top': map_final_top
+                });
+
+                //move element
+                for (var i = 0; i < lib_obj_array.length; i++) {
+                    var temp = lib_obj_array[i];
+                    //get element position
+                    var element_left = parseFloat(temp.css('left'));
+                    var element_top = parseFloat(temp.css('top'));
+
+                    //calculate new position of element
+                    var final_left = element_left + moved_left;
+                    var final_top = element_top + moved_top;
+
+                    //move the element
+                    temp.css({
+                        'left': final_left,
+                        'top': final_top
+                    });
+                }
+
+                //move circle
+                if ((place_focus.val() != "item_locator") && (place_focus.val() != "")) {
+                    var circle = $('#circle');
+                    var element = $('#' + place_focus.val());
+                    var target_width = parseFloat(element.css('width'));
+                    var target_height = parseFloat(element.css('height'));
+                    var target_left = parseFloat(element.css('left'));
+                    var target_top = parseFloat(element.css('top'));
+                    var width_offset = target_width * circle_width_amplify_ratio;
+                    var height_offset = target_height * circle_height_amplify_ratio;
+                    target_width = target_width + width_offset;
+                    target_height = target_height + height_offset;
+                    target_left = target_left - (width_offset / 2);
+                    target_top = target_top - (height_offset / 2);
+                    circle.css({
+                        'left': target_left,
+                        'top': target_top,
+                        'width': target_width,
+                        'height': target_height,
+                        'max-width': target_width,
+                        'max-height': target_height
+                    });
+                    circle.show();
+                }
+
+                //move item
+                            }
+
+            /**
+             * Center the element and show tooltip
+             */
+            function focusPlace(id) {
+                var center_left = 0;
+                var center_top = 0;
+                //calculate center point of map in view port
+                var menu_width = menu_cell.width();
+                var banner_height = banner.height();
+                var view_height = map_container.height() + banner_height;
+                var view_width = map_container.width() + menu_width;
+                if ($(window).width() < view_width) {
+                    center_left = ($(window).width() - menu_width) / 2;
+                } else {
+                    center_left = map_container.width() / 2;
+                }
+                if ($(window).height() < view_height) {
+                    center_top = ($(window).height() - banner_height) / 2;
+                } else {
+                    center_top = map_container.height() / 2;
+                }
+                //calculate distance between center point and the element
+                var element = $('#' + id);
+                var element_width = parseFloat(element.css('width'));
+                var element_left = parseFloat(element.css('left'));
+                var element_top = parseFloat(element.css('top'));
+                var moved_left = center_left - element_left - (element_width / 2);
+                var moved_top = center_top - element_top;
+                //move map
+                moveMap(moved_left, moved_top);
+
+                                    var element_left = parseFloat(element.css('left'));
+                    var element_top = parseFloat(element.css('top'));
+                    var element_height = parseFloat(element.css('height'));
+                    var width_offset = element_width * circle_width_amplify_ratio;
+                    //var height_offset = element_height * 0.5;
+                    var height_offset = element_height * circle_height_amplify_ratio;
+                    element_width = element_width + width_offset;
+                    element_height = element_height + height_offset;
+                    element_left = element_left - (width_offset / 2);
+                    element_top = element_top - (height_offset / 2);
+                    var circle = $('#circle');
+                    if (place_focus.val() != 'item_locator') {
+                        circle.show();
+                    }
+                    circle.css({
+                        'left': element_left,
+                        'top': element_top,
+                        'width': element_width,
+                        'height': element_height,
+                        'max-width': element_width,
+                        'max-height': element_height
+                    });
+                
+                //mark down the place focus
+                place_focus.val(id);
+
+                //if no place focus, initiate tooltip for all lib_obj
+                // if (place_focus.val() != "") {
+                //     for (var i = 0; i < lib_obj_array.length; i++) {
+                //         if (lib_obj_array[i].attr('id') != place_focus.val()) {
+                //             lib_obj_array[i].tooltip('disable');
+                //         }
+                //     }
+                // }
+            }
+
+            //mouse move event
+            $(document).mousemove(function(e) {
+                var mouse_x = $('#mouse_x');
+                var mouse_y = $('#mouse_y');
+                var mouse_moved = $('#mouse_moved');
+                if (mouse_moved.val() == "false") {
+                    if ((mouse_x.val() == 0) && (mouse_y.val() == 0)) {
+                        $('#mouse_x').val(e.pageX);
+                        $('#mouse_y').val(e.pageY);
+                    }
+                    // if ((mouse_x.val() != e.pageX) || (mouse_y.val() != e.pageY)) {
+                    //     //mouse move and bring back all tooltip
+                    //     if (place_focus.val() != "") {
+                    //         $('#mouse_moved').val("true");
+                    //         $('.lib_obj').tooltip();
+                    //         $('.lib_obj').css('cursor', 'pointer');
+                    //     }
+                    // }
+                }
+            });
+        } //end of document ready
+    );
+</script>
+
+<!-- desktop menu -->
+<div class="desktop_menu d-none align-items-center justify-content-between bg-white border-bottom shadow-sm ps-3 pt-2 flex-wrap sticky-top">
+    <div class="d-flex align-items-center mb-2 mb-md-0 pb-2">
+        <img src="/floorplans/images/banner-logo.png" alt="" style="height:36px;width:auto;" />
+        <span class="banner-text text-primary fw-bold h3">HKUST Library Floor Plans</span>
+    </div>
+
+    <div class="text-center mt-auto">
+        <div class="btn-group btn-group-lg">
+                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/1';">1/F</button>
+                                                                <button class="btn btn-warning" onclick="location.href='/floorplans/floor/2';">G/F</button>
+                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/3';">LG1</button>
+                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/4';">LG3</button>
+                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/5';">LG4</button>
+                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/6';">LG5</button>
+                                    </div>
+    </div>
+    <div class="text-end mt-auto">
+        <div class="btn-group btn-group-sm">
+            <button class="btn btn-primary" id="back_btn" onclick='history.go(-1);'>Back</button>
+            <button class="btn btn-primary" onclick='location.href="/floorplans/home/index";'>Home</button>
+                            <button class="btn btn-primary" onclick='location.href="/floorplans/place/searchResult";'>Search</button>
+                        <button class="btn btn-primary" onclick='location.href="/floorplans/floor/place/2";'>Facilities on G/F</button>
+            <button class="btn btn-primary" onclick='location.href="https://lbapps.hkust.edu.hk/heatmap/index.html";'>Temperature</button>
+        </div>
+    </div>
+</div>
+<!-- desktop menu 2-->
+<div class="breadcrumb_custom desktop_menu_2 d-none align-items-center py-0 px-0 bg-white shadow-sm">
+    <div class="col-12">
+        <span class="header text-start d-flex align-items-center">
+            <img src="/floorplans/images/banner-logo.png" alt="" style="height:36px;" />
+            <span class="banner-text text-primary fw-bold h3">HKUST Library Floor Plans</span>
+        </span>
+        <div class="d-flex w-100 align-items-center justify-content-between">
+            <div class="">
+                <div class="btn-group">
+                                                                        <button class="btn btn-primary" onclick="location.href='/floorplans/floor/1';">1/F</button>
+                                                                                                <button class="btn btn-warning" onclick="location.href='/floorplans/floor/2';">G/F</button>
+                                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/3';">LG1</button>
+                                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/4';">LG3</button>
+                                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/5';">LG4</button>
+                                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/6';">LG5</button>
+                                                            </div>
+            </div>
+            <div class="text-end mt-md-0">
+                <div class="btn-group btn-group-sm">
+                    <button class="btn btn-primary" onclick='history.go(-1);'>Back</button>
+                    <button class="btn btn-primary" onclick='location.href="/floorplans/home/index";'>Home</button>
+                    <button class="btn btn-primary" onclick='location.href="/floorplans/place/searchResult";'>Search</button>
+                    <button class="btn btn-primary" onclick='location.href="/floorplans/floor/place/2";'>Facilities on G/F</button>
+                    <button class="btn btn-primary" onclick='location.href="https://lbapps.hkust.edu.hk/heatmap/index.html";'>Temperature</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- mobile menu -->
+<div class="breadcrumb_custom mobile_menu d-none align-items-center py-0 ps-0 bg-white shadow-sm px-0" style="min-width:330px;">
+    <div class="">
+        <span class="header text-start d-flex align-items-center">
+            <img src="/floorplans/images/banner-logo.png" alt="" style="height:36px;" />
+            <span class="banner-text text-primary fw-bold h3">HKUST Library Floor Plans</span>
+        </span>
+        <div class="text-end">
+            <div class="btn-group">
+                                                            <button class="btn btn-primary" onclick="location.href='/floorplans/floor/1';">1/F</button>
+                                                                                <button class="btn btn-warning" onclick="location.href='/floorplans/floor/2';">G/F</button>
+                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/3';">LG1</button>
+                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/4';">LG3</button>
+                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/5';">LG4</button>
+                                                                                <button class="btn btn-primary" onclick="location.href='/floorplans/floor/6';">LG5</button>
+                                                </div>
+        </div>
+        <div class="d-flex justify-content-end w-100">
+            <div class="btn-group btn-group-sm text-end ">
+                <button class="btn btn-primary" onclick='history.go(-1);'>Back</button>
+                <button class="btn btn-primary" onclick='location.href="/floorplans/home/index";'>Home</button>
+                <button class="btn btn-primary" onclick='location.href="/floorplans/place/searchResult";'>Search</button>
+                <button class="btn btn-primary" onclick='location.href="/floorplans/floor/place/2";'>Facilities</button>
+                <button class="btn btn-primary" onclick='location.href="https://lbapps.hkust.edu.hk/heatmap/index.html";'>Temperature</button>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- floor label -->
+<div id="floor-label-div">
+    <button class="btn btn-warning shadow-sm btn-lg">Library Ground Floor</button>
+</div>
+<!-- <div style="height:38px" id="space_before_container"></div> -->
+
+<!-- map on right -->
+<div id="map_container" style="border: 0px;">
+    <div id="draggable_div">
+                <img id="map" src="/floorplans/images/gf.png?dummy=20261029105012" style="position: relative;">
+
+        <!-- tooltips lib_obj -->
+                    <div id="place_1" class="lib_obj" title="User Services Office"></div>
+                    <div id="place_2" class="lib_obj" title="Service Counter"></div>
+                    <div id="place_6" class="lib_obj" title="Entrance"></div>
+                    <div id="place_7" class="lib_obj" title="Campus Phone (G/F)"></div>
+                    <div id="place_8" class="lib_obj" title="ITSO printer"></div>
+                    <div id="place_9" class="lib_obj" title="Hot and Cold Water Fountain (G/F)"></div>
+                    <div id="place_10" class="lib_obj" title="Restrooms (G/F)"></div>
+                    <div id="place_11" class="lib_obj" title="Information Commons"></div>
+                    <div id="place_13" class="lib_obj" title="Information Commons Learning Space (room G335)"></div>
+                    <div id="place_17" class="lib_obj" title="G/F printer A"></div>
+                    <div id="place_18" class="lib_obj" title="Library Gallery"></div>
+                    <div id="place_19" class="lib_obj" title="Library Garden"></div>
+                    <div id="place_20" class="lib_obj" title="Lift A (G/F)"></div>
+                    <div id="place_21" class="lib_obj" title="Lift B (G/F)"></div>
+                    <div id="place_22" class="lib_obj" title="Lift C (G/F)"></div>
+                    <div id="place_23" class="lib_obj" title="New Arrivals"></div>
+                    <div id="place_24" class="lib_obj" title="On Call Collection"></div>
+                    <div id="place_27" class="lib_obj" title="Reserve Collection"></div>
+                    <div id="place_28" class="lib_obj" title="Leisure Reading Zone"></div>
+                    <div id="place_55" class="lib_obj" title="Current Periodicals"></div>
+                    <div id="place_108" class="lib_obj" title="Current Newspapers"></div>
+                    <div id="place_181" class="lib_obj" title="ITSO printer"></div>
+                    <div id="place_182" class="lib_obj" title="ITSO printer"></div>
+                    <div id="place_183" class="lib_obj" title="iMac"></div>
+                    <div id="place_188" class="lib_obj" title="Scanner"></div>
+                    <div id="place_196" class="lib_obj" title="Campus Model"></div>
+                    <div id="place_202" class="lib_obj" title="Collection Highlights"></div>
+                    <div id="place_203" class="lib_obj" title="Newspaper Backfiles"></div>
+                    <div id="place_210" class="lib_obj" title="Reference Standalone"></div>
+                    <div id="place_211" class="lib_obj" title="Bloomberg"></div>
+                    <div id="place_216" class="lib_obj" title="Book Display / Media Display"></div>
+                    <div id="place_218" class="lib_obj" title="Adobe Creative Cloud Workstations"></div>
+                    <div id="place_221" class="lib_obj" title="Smart Desktop Scanner"></div>
+                    <div id="place_227" class="lib_obj" title="Research & Learning Support"></div>
+                    <div id="place_242" class="lib_obj" title="Charging Bicycles"></div>
+                    <div id="place_248" class="lib_obj" title="3D Printing Station"></div>
+        
+        <!-- tooltips of itemlocator -->
+            </div>
+
+    <!-- red circle-->
+    <img id="circle" src="/floorplans/images/circle.png" style="position: absolute;display:none;z-index:888;">
+</div>
+<style type="text/css">
+    #control-btn-group {
+        position: fixed;
+        top: 0;
+        z-index: 999;
+    }
+</style>
+<div class="btn-group" id="control-btn-group" role="group" aria-label="Control button group">
+    <button class="btn btn-dark" id="zoom_in_btn" type="button" title="zoom in"><i class="bi bi-plus-lg"></i></button>
+    <button class="btn btn-dark" id="zoom_out_btn" type="button" title="zoom out"><i class="bi bi-dash-lg"></i></button>
+    <button class="btn btn-dark" id="max_size_btn" type="button" title="restore the map to 100%">100%</button>
+    <button class="btn btn-dark" id="min_size_btn" type="button" title="fit screen"><i class="bi bi-arrows-fullscreen"></i></button>
+</div>
+
+<!-- store the focus point of place -->
+<input type="hidden" id="place_focus" value="">
+<!-- initial position of mouse cursor -->
+<input type="hidden" id="mouse_x" value="0">
+<input type="hidden" id="mouse_y" value="0">
+<input type="hidden" id="mouse_moved" value="false">	
+	<div class="clear"></div>
+	
+	<!-- footer -->
+		<hr/>
+	<footer style='text-align: center'>		
+		<p>			
+			<small>HKUST Library Floor Plans, &copy;&nbsp;<a target="_blank" href="https://library.hkust.edu.hk">HKUST Library</a>,
+			<a target="_blank" href="https://hkust.edu.hk">The Hong Kong University of Science and Technology</a>
+			</small>
+		</p>
+        </footer>
+	</div>
+</body>   
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+	<noscript>
+	    <!-- <meta http-equiv="refresh" content="0; url='https://sen.hkust.edu.hk/warning/js_disabled.html'"/> -->
+	    <style type="text/css">
+	    	body{
+	    		display:none;
+	    	}
+	    </style>
+	</noscript>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta property="og:url" content="http://sen.hkust.edu.hk" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Supporting Students with SEN" />
+	<meta property="og:site_name" content="Supporting Students with SEN" />
+	<meta property="og:description" content="Supporting Students with SEN" />
+	<meta property="og:image" content="http://sen.hkust.edu.hk/images/logo.png?t=1453798792" />
+	<title>SEN | Support & Service | Useful Tools</title>
+	<link rel="icon" href="images/logo.ico" type="image/x-icon" />
+	<link rel="shortcut icon" href="images/logo.ico" type="image/x-icon" />
+	<script src="https://sen.hkust.edu.hk/js/jquery/jquery-c.min.js"></script>
+
+    <!--[if gte IE 9]>
+    <script src="https://sen.hkust.edu.hk/js/jquery/jquery-b.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/jquery/jquery-migrate-d.min.js"></script>
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <script src="https://sen.hkust.edu.hk/js/jquery/jquery-a.min.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/jquery/jquery-migrate-d.min.js"></script>
+	<![endif]-->
+	
+	<!-- Swiper -->
+	<link rel="stylesheet" href="https://sen.hkust.edu.hk/plugins/swiper-3.4.2/dist/css/swiper.min.css?t=1797528792">
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/plugins/swiper-3.4.2/dist/js/swiper.min.js?t=1797528792"></script>
+
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/js/pikaday/css/pikaday.css" />
+    <link href="https://sen.hkust.edu.hk/js/slick-1.5.7/slick/slick.css" rel='stylesheet' type='text/css' />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/css/style.css?t=1797528792" />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/css/contents.css" />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/css/event.css" />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/css/sitemap.css" />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk/css/style_high_contrast.css" />
+    <link rel="stylesheet" type="text/css" href="https://sen.hkust.edu.hk//js/FlexSlider/flexslider.css" />
+	<script type="text/javascript" src="https://sen.hkust.edu.hk/js/main.js"></script>
+	<script type="text/javascript" src="https://sen.hkust.edu.hk/js/jquery.cycle2.min.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/validator.min.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/moment.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/pikaday/pikaday.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/jquery-ui/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/jquery.blockUI.min.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/function.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/jslb_ajax.js"></script>
+    <script type="text/javascript" src="https://sen.hkust.edu.hk/js/slick-1.5.7/slick/slick.min.js"></script>
+	<script type="text/javascript" src="https://sen.hkust.edu.hk/js/FlexSlider/jquery.flexslider-min.js"></script>
+</head>
+<body>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-73918502-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<script type="text/javascript">
+	$(window).load(function(){
+		changeWebAccLiExFontSize('2');	})
+</script>
+<div class="sen-body-wrapper">
+	<a href="#sen-main-content" class="sr-only-focusable">Skip to Content</a>
+	<div class="sen-content-wrapper" id="sen-top-content-wrapper">
+		<div class="sen-content-container top-nav-wrapper-container">
+			<div class="sen-logo clearfix"><a href="index.php"><img src="images/sen_logo2.png" alt="Support Students with SEN Desktop"/></a></div>
+			<div class="sen-logo-small clearfix"><a href="index.php"><img src="images/logo.png" alt="Support Students with SEN Mobile"/></a></div>
+			<div class="top-nav-wrapper">
+				<div class="top-nav-option-menu">
+					<div class="top-nav-option-menu-item" style="opacity: 0;"></div>
+					<div class="top-nav-option-menu-item desktop-highcontract-ctr medium-ctr" style="padding-top: 3px;"><a class="top-nav-option-menu-item-link" id="setcontrast" href="javascript:void(0)" onkeypress="javascript: changeContrast();" onclick="javascript: changeContrast();">High Contrast</a></div>
+					<div class="top-nav-option-menu-item desktop-sitemap-ctr medium-ctr" style="padding-top: 3px;"><a class="top-nav-option-menu-item-link" href="sitemap.php">Site Map</a></div>
+					<div class="top-nav-option-menu-item" style="padding-top: 3px;">
+						<a title="Small font size" href="javascript:void(0)" class="sen-font-size normal" onkeypress="javascript: changeWebAccLiExFontSize('1');" onclick="javascript: changeWebAccLiExFontSize('1');" >A</a>
+						<a title="Normal font size" href="javascript:void(0)" class="sen-font-size large" onkeypress="javascript: changeWebAccLiExFontSize('2');" onclick="javascript: changeWebAccLiExFontSize('2');" >A</a>
+						<a title="Large font size" href="javascript:void(0)" class="sen-font-size largest" onkeypress="javascript: changeWebAccLiExFontSize('3');" onclick="javascript: changeWebAccLiExFontSize('3');" >A</a>
+					</div>
+					<div class="top-nav-option-menu-item mobile-highcontract-ctr"><a class="small-top-nav-option-menu-item-link sen-mobile-highcontrast-style" href="javascript:void(0)" onkeypress="javascript: changeContrast();" onclick="javascript: changeContrast();">C</a></div>
+					<div class="top-nav-option-menu-item" id="desktop-search">
+						<form action="search_results.php" id="cse-search-box" onsubmit="return sensearch('cse-search-box','searchInput');">
+					    <input type="hidden" name="cx" value="015814131399710364569:dhyb4opxdky">
+					   
+					   						<input type=hidden name=token_post value="21ac2d549351b8ac4a282f0520476b15">
+
+						<label class="sen-hidden" for="searchInput" id="search-input-label">Search Keyword</label><input type="text" value="" id="searchInput" name="keyword" placeholder="Search" aria-labelledby="search-input-label"/><label class="sen-hidden" for="searchBtn-2" id="search-button-2-label">Submit</label><input type="image" id="searchBtn-2" src="images/searchBtn.jpg" style="position:relative; vertical-align: top;border:0" alt="Submit" title="Search" aria-labelledby="search-button-2-label"/>
+						</form>
+					</div>
+										<div class="top-nav-option-menu-item" id="menu-toggle"><span></span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="sen-content-wrapper" id="sen-menu-content-wrapper">
+		<div class="sen-content-container">
+			<div id="small-menu-title">Supporting Student with SEN</div>
+			<div id="sen-menu-outter-wrapper">
+				<div id="sen-menu-mobile-ctr-wrapper">
+					<div id="close-menu">&#x2715;</div>
+					<div id="small-top-nav-option-menu">
+						<div class="small-top-nav-option-menu-item" style="width:50px"><a class="small-top-nav-option-menu-item-link" href="index.php">Home</a></div>
+						<div class="small-top-nav-option-menu-item" style="width:80px"><a class="small-top-nav-option-menu-item-link" href="sitemap.php">Site Map</a></div>
+												<br/>
+						<div class="small-top-nav-option-menu-item" style="width:80px;padding-top:0px">
+							<a href="javascript:void(0)" class="sen-font-size-mobile normal" onclick="javascript: changeWebAccLiExFontSize('1');" onkeypress="javascript: changeWebAccLiExFontSize('1');">A</a>
+							<a href="javascript:void(0)" class="sen-font-size-mobile large" onclick="javascript: changeWebAccLiExFontSize('2');" onkeypress="javascript: changeWebAccLiExFontSize('2');" >A</a>
+							<a href="javascript:void(0)" onkeypress="javascript: changeWebAccLiExFontSize('3');" class="sen-font-size-mobile largest" onclick="javascript: changeWebAccLiExFontSize('3');" >A</a>
+						</div>
+						<div class="small-top-nav-option-menu-item" style="padding: 0 5px 0 5px;"><a class="small-top-nav-option-menu-item-link sen-mobile-highcontrast-style" id="setcontrast-m" href="javascript:void(0)" onkeypress="javascript: changeContrast();" onclick="javascript: changeContrast();">C</a></div>
+						<div class="small-top-nav-option-menu-item" style="width:35px;text-align: center;padding: 0;"><a class="small-top-nav-option-menu-item-link sen-mobile-search-m" id="search-m" href="javascript:void(0)"><img src="images/search_btn_m2.png" alt="search Button" /></a></div>
+					</div>
+					<div id="search-m-input-wrapper" class="">
+						<form action="search_results.php" id="cse-search-box-m">
+						    <input type="hidden" name="cx" value="015814131399710364569:dhyb4opxdky">
+						    
+						    						<input type=hidden name=token_post value="bd30daf5a5194eb77eb2c62d60ce9713">
+						
+							<label class="sen-hidden" for="search-m-input" id="search-m-input-label">Search Keyword</label><input type="text" value="" id="search-m-input" name="keyword" placeholder="Search" aria-labelledby="search-m-input-label"/><label class="sen-hidden" for="searchBtn-1" id="search-btn-1-label">Submit</label><input type="image" id="searchBtn-1" src="images/searchBtn.jpg" style="position:relative; vertical-align: top;border:0" alt="Submit" aria-labelledby="search-btn-1-label" />
+						</form>
+					</div>
+				</div>
+				<div class="sen-menu-wrapper">
+					<div class="sen-menu-item about">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./page.php?s=about">About SEN</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=2" >FAQ</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=1" >Types of SEN</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=1" >Attention-Deficit / Hyperactivity Disorder</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=2" >Autism Spectrum Disorder</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=3" >Hearing Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=4" >Mental Illness</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=5" >Physical Disability</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=6" >Specific Learning Difficulties / Dyslexia</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=7" >Speech and Language Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=8" >Visual Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=9" >Visceral Disability and Chronic Illness</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=19" >What is SEN?</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=56" >Introduction</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=58" >University Life Support</a></div></div></div></div>					</div>
+					<div class="sen-menu-item mission">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./page.php?s=mission">Mission</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=9" >Mission</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=17" >Mission Statement</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=18" >Definitions of SEN</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=19" >Declaration and Confidentiality</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=35" >Statement on Supporting Students with Special Educational Needs (for Program Websites)</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=36" >Statement on Supporting Students with Special Educational Needs (for University webpage)</a></div></div></div></div>					</div>
+					<div class="sen-menu-item service">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./page.php?s=service">Support &amp; Services</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=3" >Flow Chart</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=5" >SEN Support Initiatives</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=4" >Support Areas</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=10" >Academic Supports</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=11" >Campus Life</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=12" >Financial Assistance</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=13" >Wellness and Advising</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=50" >Assistive Technology</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=6" >Useful Tools</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=33" >Reading Resources</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=34" >Campus Access Map</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=41" >Need-A-Pause Campaign</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=47" >Accessible course materials</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=48" >Loop System</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=49" >O365 Accessibility Tools</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=53" >Live Transcription</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=61" >CityGeni</a></div></div></div></div>					</div>
+					<div class="sen-menu-item event">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./event.php">Acts for All</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=31">From Diversity to Infinity Festival</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=32">Season's Greetings for ALL (2026)</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=33">SENtastic Staff Award 26/27 - Nomination</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=29">Greetings of Chinese New Year for ALL (2026)</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=2">Funding Scheme for Student Activities on SEN</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=6">SEN opportunities</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=26">SENtastic Staff Award 2025 - Ceremony</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=12">SENtastic Staff Award 2023</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=8">SENtastic Leader Program</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=13">Uni-Minds (Theatre in Education)</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=20">VR Career Path Training Program for Students with SEN</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./event.php?cate=3">Workshops</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="event_archive.php">Archive</a></div></div></div>					</div>
+					<div class="sen-menu-item resources">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./page.php?s=resources">Resources</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=37" >SEN Educational Animations</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=67" >Special Educational Needs (SEN)</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=69" >Effective Learning and Study Strategies </a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=70" >Eustress</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=71" >Psychosis</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=22" >A Guide on Barrier-free Travel</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=17" >AD in Brief</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=39" >Barrier-Free Discovery Tour to Tokyo 2026</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=80" >Student Reflections &amp; Barrier-Free Tokyo Videos </a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=34" >Barrier-Free Discovery Tour to the United Kingdom 2025</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=29" >Barrier-Free Discovery Tour to Singapore 2024</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=54" >Guided Barrier-Free Travel Video</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=55" >Reflection Video</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=23" >Emergency Evacuation</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=8" >External Resources</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=14" >Guidelines, Policies and Ordinance in Hong Kong</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=15" >General SEN Information</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=16" >Attention-Deficit/Hyperactivity Disorder</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=22" >Autism Spectrum Disorder</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=23" >Hearing Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=24" >Mental Health</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=25" >Physical Disability</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=26" >Special Learning Difficulties / Dyslexia</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=27" >Speech and Language Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=28" >Visual Impairment</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=29" >Visceral Disability and Chronic Health</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=30" >Videos / TV Programs</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=52" >Career Advising</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=21" >Inclusive Stretching</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=42" >Mind Relaxation</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=43" >Shoulders, Neck &amp; Back</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=44" >Face &amp; Eyes</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=45" >Seated Stretches</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=46" >About this project</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=31" >SEN E-Learning Training Modules</a></div><div class="sen-menu-item-child sen-menu-item-toggle"></div><div class="sen-menu-item-third-wrapper"><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=59" >Module One: Integrated Education and Related Ordinances in Hong Kong</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=60" >Module Two: Understanding Special Educational Needs (SEN) and Academic Adjustments</a></div><div class="sen-menu-item-third-item"><a class="sen-menu-item-third-link" href="./page.php?tid=65" >Module Three: Inclusive Environments and Workplace</a></div></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=20" >SEN Quiz</a></div></div><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=18" >Web Accessibility</a></div></div></div>					</div>
+					<div class="sen-menu-item contact">
+						<div class="sen-menu-item-child"><a class="sen-menu-item-first-link" href="./page.php?s=contact">Contact Us</a></div>
+						<div class="sen-menu-item-child sen-menu-item-toggle"></div>
+						<div class="sen-menu-item-second-wrapper"><div class="sen-menu-item-second-item"><div class="sen-menu-item-child"><a class="sen-menu-item-second-link" href="./page.php?sid=10" >Contact Us</a></div></div></div>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+<div id="sen-main-content" class="sen-main-content">
+	<div class="sen-content-container" style="position:relative">
+		<script type="text/javascript">
+			$('.sen-menu-item.service').addClass('active');
+		</script>
+		<div class="sen-left-bar"></div>
+		<div class="sen-page-item sen-page-left-menu-wrapper">
+<div class="sen-page-left-menu-second-level-wrapper"><div class="sen-page-left-menu-second-level"><a class="sen-page-left-menu-second-level-link" href="./page.php?sid=3" >Flow Chart</a></div><div class="sen-page-left-menu-second-level"><a class="sen-page-left-menu-second-level-link" href="./page.php?sid=5" >SEN Support Initiatives</a></div><div class="sen-page-left-menu-second-level"><a class="sen-page-left-menu-second-level-link" href="./page.php?sid=4" >Support Areas</a></div><div class="sen-page-left-menu-second-level active"><a class="sen-page-left-menu-second-level-link" href="./page.php?sid=6" >Useful Tools</a></div><div class="sen-page-left-menu-third-level-wrapper"><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=33" >Reading Resources</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=34" >Campus Access Map</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=41" >Need-A-Pause Campaign</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=47" >Accessible course materials</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=48" >Loop System</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=49" >O365 Accessibility Tools</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=53" >Live Transcription</a></div><div class="sen-page-left-menu-third-level"><a class="sen-page-left-menu-third-level-link" href="./page.php?tid=61" >CityGeni</a></div></div></div>		</div>
+		<div class="sen-page-item sen-page-content-wrapper">
+
+
+			<h1 class="sen-page-title">Useful Tools</h1>
+
+
+<div class="sen-page-list-item-wrapper"><div class="sen-page-list-item photo"><div class="sen-page-list-item-photo-wrapper"><img src="./uploads/page/1457410796XrQIrURC.jpg" alt="A wheelchair user in the library"></div><h2 class="sen-page-sub-title">Campus Map</h2>
+
+<p class="sen-page-content"><a href="https://hkust.edu.hk/visit" target="_blank">Click here</a> for the Campus Map.<br />
+&nbsp;</p>
+
+<h2 class="sen-page-sub-title">HKUST Path Advisor</h2>
+
+<p class="sen-page-content">The <a href="http://pathadvisor.ust.hk/" target="_blank">application</a> provides a 2D map of the HKUST campus and suggests the shortest path between two selected places on the map.<br />
+&nbsp;</p>
+
+<h2 class="sen-page-sub-title">Live View of Bus&nbsp;Stations</h2>
+
+<p class="sen-page-content">The <a href="http://itsc.ust.hk/liveview/bus-station/" target="_blank">live view</a> images are to provide staff and students of HKUST with an easy, convenient &amp; immediate access from smartphone or computers to know about the queuing status in North &amp; South Bus Stations on the campus.<br />
+&nbsp;</p>
+
+<h2 class="sen-page-sub-title">Seating Availability Snapshots of Computer Barns A - D</h2>
+
+<p class="sen-page-content">The still images of computer barns show the occupancy situation to facilitate users to select the available equipment or seats in a computer barn. Snapshots are refreshed every five minutes. &nbsp;<a href="https://itsc.ust.hk/services/academic-teaching-support/facilities/computer-barn/snapshots-in-computer-barns/" target="_blank">Check it now!</a></p>
+
+<p class="sen-page-content">&nbsp;</p>
+</div></div><div class="sen-page-doyouknow-wrapper"><div class="sen-page-doyouknow-container"><img src="./images/dyk-page.png" alt="Do you know"><p> Eligible students with SEN can request for the use of technological aids during classes, such as, audio-taping, FM system, magnifier, etc.</p></div></div>
+		</div>
+	</div>
+</div>
+		<div class="sen-content-wrapper" id="sen-footer-content-wrapper">
+			<div class="sen-content-container sen-footer-container">
+				<a href="javascript:void(0)" id="scrolltotop"><img src="./images/gototop.png" height="40" width="40" alt="Scroll to top"/></a>
+				<div class="sen-footer-ust-logo">
+					<a href="http://hkust.edu.hk" target="_blank"><img class="left" src="./images/sen_footer_ust_logo_left.jpg" alt="HKUST"/></a><a href="index.php"><img class="right" src="./images/sen_footer_ust_logo_right.jpg" alt="SEN"/></a>
+				</div>
+				<div class="sen-footer-soical">
+					<div>SHARE WITH</div>
+					<div><a href="javascript:void(0)" id="fb_share"><img src="images/facebookBtn.png" style="padding-top:5px" alt="facebook Button"/></a></div>
+					<div><a href="javascript:void(0)" id="twitter_share"><img src="images/birdBtn.png" style="padding-top:5px" alt="Twitter Button" /></a></div>
+				</div>
+				<div class="sen-footer-others-wrapper">
+					<div class="others-item"><a href="page.php?sid=11">Disclaimer</a></div>
+					<div class="others-item"><a href="page.php?sid=12">Privacy Policy</a></div>
+					<div class="others-item"><a href="page.php?sid=13">Web Accessibility</a></div>
+				</div>
+				<div class="sen-footer-copyright">Copyright &copy; HKUST. All Rights Reserved. Designed by <a href="https://mtpc.hkust.edu.hk" target="_blank">MTPC</a></div>
+				<div class="sen-footer-web-accessibility"><a href=" https://www.web-accessibility.hk/" target="_blank"><img src="./images/wars2024.png" alt="Web Accessibility Recognition Scheme 202425"/></a></div>
+				<div class="clearfix"></div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

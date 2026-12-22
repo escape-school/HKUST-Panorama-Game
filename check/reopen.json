@@ -1,0 +1,294 @@
+{
+  "HKUST_室内_v4.blend": {
+    "bytes": 165757681,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 38,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      }
+    },
+    "files": 108,
+    "packed": 108,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_室内_v5.blend": {
+    "bytes": 165773828,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 38,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      }
+    },
+    "files": 108,
+    "packed": 108,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_室内漫游.blend": {
+    "bytes": 19002713,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 35,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      }
+    },
+    "files": 0,
+    "packed": 0,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_室内精细版.blend": {
+    "bytes": 40683870,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 35,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      }
+    },
+    "files": 0,
+    "packed": 0,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_室外精细版.blend": {
+    "bytes": 557817834,
+    "scenes": {
+      "清水湾 | 香港科技大学": {
+        "meshes": 276,
+        "cameras": 10,
+        "frames": [
+          1,
+          288
+        ],
+        "markers": []
+      }
+    },
+    "files": 272,
+    "packed": 272,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_校园.blend": {
+    "bytes": 568764739,
+    "scenes": {
+      "清水湾 | 香港科技大学": {
+        "meshes": 282,
+        "cameras": 10,
+        "frames": [
+          1,
+          288
+        ],
+        "markers": []
+      }
+    },
+    "files": 272,
+    "packed": 272,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_清水湾.blend": {
+    "bytes": 278404017,
+    "scenes": {
+      "清水湾 | 香港科技大学": {
+        "meshes": 270,
+        "cameras": 10,
+        "frames": [
+          1,
+          288
+        ],
+        "markers": []
+      }
+    },
+    "files": 272,
+    "packed": 272,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_清水湾_室内外.blend": {
+    "bytes": 680149283,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 38,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      },
+      "清水湾 | 香港科技大学": {
+        "meshes": 282,
+        "cameras": 10,
+        "frames": [
+          1,
+          288
+        ],
+        "markers": []
+      }
+    },
+    "files": 272,
+    "packed": 272,
+    "unavailable": [],
+    "libraries": []
+  },
+  "HKUST_清水湾校园_v3.blend": {
+    "bytes": 610354998,
+    "scenes": {
+      "室内 | 清水湾公共空间研究": {
+        "meshes": 35,
+        "cameras": 12,
+        "frames": [
+          1,
+          660
+        ],
+        "markers": []
+      },
+      "清水湾 | 香港科技大学": {
+        "meshes": 282,
+        "cameras": 10,
+        "frames": [
+          1,
+          288
+        ],
+        "markers": []
+      }
+    },
+    "files": 272,
+    "packed": 272,
+    "unavailable": [],
+    "libraries": []
+  },
+  "教学楼_SLABIM_分层巡检.blend": {
+    "bytes": 599258867,
+    "scenes": {
+      "教学楼 | SLABIM · 独立研究核对": {
+        "meshes": 20,
+        "cameras": 16,
+        "frames": [
+          1,
+          240
+        ],
+        "markers": [
+          [
+            1,
+            "1F | 平面",
+            true
+          ],
+          [
+            17,
+            "1F | 俯视 · 构件连接",
+            true
+          ],
+          [
+            33,
+            "1F | 人视 · 走廊净空检查",
+            true
+          ],
+          [
+            49,
+            "2F | 平面",
+            true
+          ],
+          [
+            65,
+            "2F | 俯视 · 构件连接",
+            true
+          ],
+          [
+            81,
+            "2F | 人视 · 走廊净空检查",
+            true
+          ],
+          [
+            97,
+            "3F | 平面",
+            true
+          ],
+          [
+            113,
+            "3F | 俯视 · 构件连接",
+            true
+          ],
+          [
+            129,
+            "3F | 人视 · 走廊净空检查",
+            true
+          ],
+          [
+            145,
+            "4F | 平面",
+            true
+          ],
+          [
+            161,
+            "4F | 俯视 · 构件连接",
+            true
+          ],
+          [
+            177,
+            "4F | 人视 · 走廊净空检查",
+            true
+          ],
+          [
+            193,
+            "5F | 平面",
+            true
+          ],
+          [
+            209,
+            "5F | 俯视 · 构件连接",
+            true
+          ],
+          [
+            225,
+            "5F | 人视 · 走廊净空检查",
+            true
+          ]
+        ]
+      }
+    },
+    "files": 0,
+    "packed": 0,
+    "unavailable": [],
+    "libraries": []
+  },
+  "教学楼_SLABIM_核对.blend": {
+    "bytes": 599174420,
+    "scenes": {
+      "教学楼 | SLABIM · 独立研究核对": {
+        "meshes": 20,
+        "cameras": 1,
+        "frames": [
+          1,
+          250
+        ],
+        "markers": []
+      }
+    },
+    "files": 0,
+    "packed": 0,
+    "unavailable": [],
+    "libraries": []
+  }
+}

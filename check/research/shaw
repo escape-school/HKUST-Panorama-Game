@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+<head>
+    <meta charset="utf-8" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link rel="icon" href="/sites/default/files/sa-favicon.png" type="image/png" />
+<link rel="alternate" hreflang="en" href="https://shaw-auditorium.hkust.edu.hk/floor-plans" />
+<link rel="canonical" href="https://shaw-auditorium.hkust.edu.hk/floor-plans" />
+<link rel="shortlink" href="https://shaw-auditorium.hkust.edu.hk/node/110" />
+<link href="https://shaw-auditorium.hkust.edu.hk/sites/default/files/hkust_theme_configs/css/styles.css?1797528789" rel="stylesheet" />
+<script src="https://shaw-auditorium.hkust.edu.hk/sites/default/files/hkust_theme_configs/js/script.js?1797528789"></script>
+
+    <title>Floor Plans | HKUST Shaw Auditorium</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css_p26dEgglPfEFMbZl3DiheqG2ZvowWpv5ve4vMCbEn0k.css?delta=0&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUtFuwyAM_CEI0n4IOeAQGoMZBrX5-6XtukZKqr1g--58WAZHILKazB4VduuYl4hbSIUiZIfmDLQeJ-jU1ESxyEZUNCMIqnnp0napFTCO8xSDnpgbVj0Su-VAzgj-I1kgoGjduHwwKVAhVCiz1hMxV10I8j-0DpV7ORUl9pozasfUU9aCrkU-97tLG96ahorwVgjS1vQ1tBnTbhPSVoo57IBrLFjV5btjXW2P1kPDEt2C1bxTlVpxBlieyTYWV7unXr73YuyRvA3EI5B93G-ehfobW4yvvQANb2ToufSRoszolcTtndEWLr3Yx6rFnGBKVmmYnq99xXHimsxvHOACtwO4bSVhboPHBpFkaBwCHXtfsonwNvJnm4Qi29c48PfjB69TGiQ" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_VNMS6A73Ci61DHAvTobldZtAffX5Z6Lh3zevlnj8tzo.css?delta=1&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUtFuwyAM_CEI0n4IOeAQGoMZBrX5-6XtukZKqr1g--58WAZHILKazB4VduuYl4hbSIUiZIfmDLQeJ-jU1ESxyEZUNCMIqnnp0napFTCO8xSDnpgbVj0Su-VAzgj-I1kgoGjduHwwKVAhVCiz1hMxV10I8j-0DpV7ORUl9pozasfUU9aCrkU-97tLG96ahorwVgjS1vQ1tBnTbhPSVoo57IBrLFjV5btjXW2P1kPDEt2C1bxTlVpxBlieyTYWV7unXr73YuyRvA3EI5B93G-ehfobW4yvvQANb2ToufSRoszolcTtndEWLr3Yx6rFnGBKVmmYnq99xXHimsxvHOACtwO4bSVhboPHBpFkaBwCHXtfsonwNvJnm4Qi29c48PfjB69TGiQ" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_8uQGMGe9GH6zVedslG3rXv7u38hNxxhmfvTTkFQt_do.css?delta=2&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUtFuwyAM_CEI0n4IOeAQGoMZBrX5-6XtukZKqr1g--58WAZHILKazB4VduuYl4hbSIUiZIfmDLQeJ-jU1ESxyEZUNCMIqnnp0napFTCO8xSDnpgbVj0Su-VAzgj-I1kgoGjduHwwKVAhVCiz1hMxV10I8j-0DpV7ORUl9pozasfUU9aCrkU-97tLG96ahorwVgjS1vQ1tBnTbhPSVoo57IBrLFjV5btjXW2P1kPDEt2C1bxTlVpxBlieyTYWV7unXr73YuyRvA3EI5B93G-ehfobW4yvvQANb2ToufSRoszolcTtndEWLr3Yx6rFnGBKVmmYnq99xXHimsxvHOACtwO4bSVhboPHBpFkaBwCHXtfsonwNvJnm4Qi29c48PfjB69TGiQ" />
+
+    
+        <style>
+                        body.mtpc-page-id-110 { background-image: url("https://shaw-auditorium.hkust.edu.hk/sites/default/files/2024-03/bg-1.png"); }                         @media only screen and (max-width: 767px) { body.mtpc-page-id-110 { background-image: url("https://shaw-auditorium.hkust.edu.hk/sites/default/files/2024-03/bg-1a.png"); } }         </style>
+</head>
+<body class="floor-plans mtpc_layout_standard mtpc-page-id-110 path-node page-node-type-custom-page">
+<a href="#main-content" class="visually-hidden focusable skip-link">
+    Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div  class="layout-container standard shadow sticky whole">
+    <header role="banner"  class="standard shadow sticky whole">
+        <div class="branding">
+            <div class="wrapper">
+                  <div class="region region-header">
+    <div id="block-hkust-sa-config-pages" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+                                                                                                      
+                                                                                    <div class="config_pages config_pages--type--header-block config_pages--view-mode--full config_pages--header-block--full">
+
+        <!-- Drawer -->
+        <div class="drawer">
+            <div class="wrapper">
+                <div class="drawer-title">MORE ABOUT HKUST</div>
+                                <ul class="menu">
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/news" target="_blank" title="University News" data-drupal-link-system-path="https://www.ust.hk/news">University News</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/academics/list" target="_blank" title="Academic Departments A-Z" data-drupal-link-system-path="https://www.ust.hk/academics/list">Academic Departments A-Z</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/lifehkust" target="_blank" title="Life@HKUST" data-drupal-link-system-path="https://www.ust.hk/lifehkust">Life@HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://library.ust.hk/" target="_blank" title="Library" data-drupal-link-system-path="https://library.ust.hk/">Library</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/map-directions" target="_blank" title="Map &amp; Directions" data-drupal-link-system-path="https://www.ust.hk/map-directions">Map &amp; Directions</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://hkustcareers.ust.hk" target="_blank" title="Careers at HKUST" data-drupal-link-system-path="https://hkustcareers.ust.hk">Careers at HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://facultyprofiles.ust.hk" target="_blank" title="Faculty Profiles" data-drupal-link-system-path="https://facultyprofiles.ust.hk">Faculty Profiles</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/about" target="_blank" title="About HKUST" data-drupal-link-system-path="https://www.ust.hk/about">About HKUST</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+        <div class="search-layer">
+            <div class="search-layer-wrapper">
+                <form class="simpleform" data-drupal-selector="simpleform" action="/floor-plans" method="post" id="simpleform" accept-charset="UTF-8">
+  <div class="search_btn_wrapper"> <a href="#" class="search"> <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span> </a></div><div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keywords form-item-keywords form-no-label">
+        <input required="required" aria-label="Search keywords" data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="60" maxlength="128" placeholder="Keyword" class="form-text" />
+
+        </div>
+<input autocomplete="off" data-drupal-selector="form-aq6htdzhwsxrdm5bddbdqbnpijytutkeiqsuztpxphg" type="hidden" name="form_build_id" value="form-Aq6HtdzhWSxrdM5bDdBDQBnPiJyTUtkeiQSuztPxPHg" />
+<input data-drupal-selector="edit-simpleform" type="hidden" name="form_id" value="SimpleForm" />
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="" class="button js-form-submit form-submit" />
+</div>
+
+</form>
+
+            </div>
+        </div>
+        <div class="menu-layer">
+            <div class="menu-layer-wrapper">
+                <div class="logos">
+                    <div class="logos_container">
+                        <div class="logos_left">
+                                                                                                <div class="logo_one show_vertical_line">
+                                        <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">  <img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20Bilingual%20Traditional%20Chinese.png" width="2291" height="531" alt="35A logo" title="35A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                    </div>
+                                                                                                                        <div class="logo_two image_logo one_exists desktop_exists">
+                                                                            <a href="/" class="field-group-link" target="">  <img src="/sites/default/files/2026-08/SAU%205A%20logo.png" width="2522" height="698" alt="5A logo" title="5A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                                                    </div>
+                                                    </div>
+                        <div class="logos_right">
+                            <div class="menu_btn_wrapper">
+                                <a href="#" class="menu_btn">
+                                    <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="navigation navigation_bottom">
+                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <span>EVENTS</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-233 menu-item no-submenu-items">
+                <a href="/event-calendar" data-drupal-link-system-path="node/130">Event Calendar</a>
+                            </li>
+                                <li class="menu-icon menu-icon-232 menu-item no-submenu-items">
+                <a href="https://samusical.hkust.edu.hk/" target="_blank">HKUST Musical</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-225 menu-item menu-item--expanded">
+                <span>NEWS &amp; MEDIA</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/120">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-253 menu-item no-submenu-items">
+                <a href="/photo-gallery" data-drupal-link-system-path="node/255">Photo Gallery</a>
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/videos" data-drupal-link-system-path="node/256">Videos</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded menu-item--active-trail">
+                <span>FACILITIES</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/main-hall" data-drupal-link-system-path="node/246">Main Hall</a>
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/floor-plans" data-drupal-link-system-path="node/110" class="is-active" aria-current="page">Floor Plans</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item no-submenu-items">
+                <a href="/rooms-facilities" data-drupal-link-system-path="node/112">Rooms &amp; Facilities</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/food-beverage" data-drupal-link-system-path="node/107">Food &amp; Beverage</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-227 menu-item menu-item--expanded">
+                <span>JOIN &amp; SUPPORT US</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/friends-hkust-shaw-auditorium" data-drupal-link-system-path="node/113">Friends of HKUST SA</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/donation" data-drupal-link-system-path="node/109">Donation</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-228 menu-item menu-item--expanded">
+                <span>ABOUT</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/mission-vision" data-drupal-link-system-path="node/117">Mission &amp; Vision</a>
+                            </li>
+                                <li class="menu-icon menu-icon-256 menu-item no-submenu-items">
+                <a href="/advisors" data-drupal-link-system-path="node/273">Advisors</a>
+                            </li>
+                                <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/location-transport" data-drupal-link-system-path="node/118">Location &amp; Transport</a>
+                            </li>
+                                <li class="menu-icon menu-icon-229 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/108">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+                </div>
+                <form action="/search/content" method="get">
+                    <div class="form-item-keywords">
+                        <input required="required" type="text" name="keyword" value="" size="60" maxlength="128" placeholder="Keyword" class="form-text">
+                    </div>
+                    <div class="form-actions">
+                        <input type="submit" value="" class="js-form-submit form-submit">
+                    </div>
+                </form>
+                <div class="social_container">
+                    <div class="social_caption ">FOLLOW US ON</div>
+                    <div class="header_social">
+                                                                                                                                                                    <a href="https://www.facebook.com/hkustshawauditorium/" class="no_class " target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                    <a href="https://www.instagram.com/hkust_sa/" class="no_class " target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class " target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class " target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                    <a href="https://hkust.edu.hk/sites/default/files/2025-02/mainsite_Wechat_Eng_new.jpg" class="no_class " target="_blank"><i class="fab fa-weixin"></i></a>
+                                            </div>
+                </div>
+            </div>
+        </div>
+        <div class="mobile_menu_wrapper">
+            <div class="mobile_navigation">
+                <div class="logos">
+                    <div class="logos_container">
+                        <div class="logos_left">
+                        </div>
+                        <div class="logos_right">
+                            <div class="menu_btn_wrapper">
+                                <a href="#" class="menu_btn cnt_close_menu_button">
+                                    <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form action="/search/content" method="get">
+                    <div class="form-item-keywords">
+                        <input required="required" type="text" name="keyword" value="" size="60" maxlength="128" placeholder="Keyword" class="form-text">
+                    </div>
+                    <div class="form-actions">
+                        <input type="submit" value="" class="button js-form-submit form-submit">
+                    </div>
+                </form>
+                <div class="navigation navigation_bottom">
+                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <span>EVENTS</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-233 menu-item no-submenu-items">
+                <a href="/event-calendar" data-drupal-link-system-path="node/130">Event Calendar</a>
+                            </li>
+                                <li class="menu-icon menu-icon-232 menu-item no-submenu-items">
+                <a href="https://samusical.hkust.edu.hk/" target="_blank">HKUST Musical</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-225 menu-item menu-item--expanded">
+                <span>NEWS &amp; MEDIA</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/120">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-253 menu-item no-submenu-items">
+                <a href="/photo-gallery" data-drupal-link-system-path="node/255">Photo Gallery</a>
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/videos" data-drupal-link-system-path="node/256">Videos</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded menu-item--active-trail">
+                <span>FACILITIES</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/main-hall" data-drupal-link-system-path="node/246">Main Hall</a>
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/floor-plans" data-drupal-link-system-path="node/110" class="is-active" aria-current="page">Floor Plans</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item no-submenu-items">
+                <a href="/rooms-facilities" data-drupal-link-system-path="node/112">Rooms &amp; Facilities</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/food-beverage" data-drupal-link-system-path="node/107">Food &amp; Beverage</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-227 menu-item menu-item--expanded">
+                <span>JOIN &amp; SUPPORT US</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/friends-hkust-shaw-auditorium" data-drupal-link-system-path="node/113">Friends of HKUST SA</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/donation" data-drupal-link-system-path="node/109">Donation</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-228 menu-item menu-item--expanded">
+                <span>ABOUT</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/mission-vision" data-drupal-link-system-path="node/117">Mission &amp; Vision</a>
+                            </li>
+                                <li class="menu-icon menu-icon-256 menu-item no-submenu-items">
+                <a href="/advisors" data-drupal-link-system-path="node/273">Advisors</a>
+                            </li>
+                                <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/location-transport" data-drupal-link-system-path="node/118">Location &amp; Transport</a>
+                            </li>
+                                <li class="menu-icon menu-icon-229 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/108">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+                </div>
+                <div class="social_container">
+                    <div class="social_caption ">FOLLOW US ON</div>
+                    <div class="header_social">
+                                                                                                                                                                    <a href="https://www.facebook.com/hkustshawauditorium/" class="no_class " target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                    <a href="https://www.instagram.com/hkust_sa/" class="no_class " target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class " target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class " target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                    <a href="https://hkust.edu.hk/sites/default/files/2025-02/mainsite_Wechat_Eng_new.jpg" class="no_class " target="_blank"><i class="fab fa-weixin"></i></a>
+                                            </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mtpc_header mtpc_base sticky whole">
+            <!-- Top header -->
+                            <div class="top-header">
+                    <div class="wrapper">
+                        <div class="top_head_left">
+                                                    </div>
+                        <div class="top_head_right">
+                                                                                    <!-- Drawer toggle -->
+                            <div class="drawer-toggle ">
+                                <i class="fa fa-chevron-up"></i>
+                            </div>
+                                                        <div class="mtpc_icons search_icon">
+                                <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            <!-- Header Desktop -->
+            <div class="header sticky whole desktop ">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container lang_not_exists ">
+                            <div class="logos_left">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">  <img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20Bilingual%20Traditional%20Chinese.png" width="2291" height="531" alt="35A logo" title="35A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two image_logo one_exists desktop_exists">
+                                                                                    <a href="/" class="field-group-link" target="">  <img src="/sites/default/files/2026-08/SAU%205A%20logo.png" width="2522" height="698" alt="5A logo" title="5A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                                                            </div>
+                                                            </div>
+                            <div class="logos_right">
+                                                                                                    <div class="logo_three">
+                                          <img width="" height="" src="/sites/default/files/2024-03/menu-icon_2.svg" alt="menu" title="menu" loading="lazy" typeof="foaf:Image" />
+
+
+
+                                    </div>
+                                                            </div>
+                        </div>
+                                                    <div class="second_layer lang_not_exists ">
+                                <div class="navigation navigation_bottom">
+                                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <span>EVENTS</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-233 menu-item no-submenu-items">
+                <a href="/event-calendar" data-drupal-link-system-path="node/130">Event Calendar</a>
+                            </li>
+                                <li class="menu-icon menu-icon-232 menu-item no-submenu-items">
+                <a href="https://samusical.hkust.edu.hk/" target="_blank">HKUST Musical</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-225 menu-item menu-item--expanded">
+                <span>NEWS &amp; MEDIA</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/120">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-253 menu-item no-submenu-items">
+                <a href="/photo-gallery" data-drupal-link-system-path="node/255">Photo Gallery</a>
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/videos" data-drupal-link-system-path="node/256">Videos</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded menu-item--active-trail">
+                <span>FACILITIES</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/main-hall" data-drupal-link-system-path="node/246">Main Hall</a>
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/floor-plans" data-drupal-link-system-path="node/110" class="is-active" aria-current="page">Floor Plans</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item no-submenu-items">
+                <a href="/rooms-facilities" data-drupal-link-system-path="node/112">Rooms &amp; Facilities</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/food-beverage" data-drupal-link-system-path="node/107">Food &amp; Beverage</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-227 menu-item menu-item--expanded">
+                <span>JOIN &amp; SUPPORT US</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/friends-hkust-shaw-auditorium" data-drupal-link-system-path="node/113">Friends of HKUST SA</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/donation" data-drupal-link-system-path="node/109">Donation</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-228 menu-item menu-item--expanded">
+                <span>ABOUT</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/mission-vision" data-drupal-link-system-path="node/117">Mission &amp; Vision</a>
+                            </li>
+                                <li class="menu-icon menu-icon-256 menu-item no-submenu-items">
+                <a href="/advisors" data-drupal-link-system-path="node/273">Advisors</a>
+                            </li>
+                                <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/location-transport" data-drupal-link-system-path="node/118">Location &amp; Transport</a>
+                            </li>
+                                <li class="menu-icon menu-icon-229 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/108">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+                                </div>
+                                <div class="mtpc_icons search_icon">
+                                    <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+
+            <!-- Header Mobile -->
+            <div class="header sticky whole mobile">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container">
+                            <div class="logos_left ">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">  <img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20Bilingual%20Traditional%20Chinese.png" width="2291" height="531" alt="35A logo" title="35A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two image_logo one_exists mobile_exists">
+                                                                                    <a href="/" class="field-group-link" target="">  <img src="/sites/default/files/2026-08/SAU%205A%20logo.png" width="2522" height="698" alt="5A logo" title="5A logo" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                                                            </div>
+                                                                                            </div>
+                            <div class="logos_right">
+                                <div class="responsive-menu-toggle">
+                                    <a aria-label="menu" class="mtpc_icons hamburger_menu menus-bar" href="#"><i class="fa fa-bars" aria-hidden="true"></i><span class="visually-hidden">Menu</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+                <div class="region-split region-header page-container">
+                    <div class="col">
+                        
+                    </div>
+                    <div class="col">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            </header>
+
+    
+
+    
+
+    
+
+    <main role="main">
+        <a id="main-content" tabindex="-1"></a>
+        
+        <div class="layout-content">
+            
+          
+  <div class="region region-content fixed-width">
+    <div data-drupal-messages-fallback class="hidden"></div>
+<article data-history-node-id="110" about="/floor-plans" class="node node--type-custom-page node--id-110 node--promoted node--view-mode-full">
+
+    
+        
+    <div class="node__content nid-110 mtpc_build_standard node-issue-">
+        
+
+    <div class="field field--name-field-mod-sections field--type-entity-reference-revisions field--label-visually_hidden">
+        <div class="field__label visually-hidden">Sections</div>
+                <div class="field__items mtpc-section ">
+                                        <div class="field__item mtpc-section-item mtpc-section-item--1">    
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9183 {
+                                                                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9183"
+                                                 class="mtpc-1col-section mtpc_standard full-width paragraph-id-9183"
+                >
+                    <div class='mtpc-1col-section-wrapper full-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9182"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block mtpc_pagetitle"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><h1><strong>Floor Plans</strong></h1>
+</div>
+                            </div>
+
+      </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--2">    
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9443 {
+                                                                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9443"
+                                                 class="mtpc-1col-section floor-plan-paragraph mtpc_standard full-width paragraph-id-9443"
+                >
+                    <div class='mtpc-1col-section-wrapper full-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">                                <div
+                 class="paragraph paragraph--type--floor-plan-group paragraph--view-mode--default paragraph-id-9442"
+>
+                    <div class="floor-plan-group__file">
+            <a class="button solid-button circular-button" href="/sites/default/files/2025-06/floor_plans_simple_one_20250609.pdf" target="_blank">VIEW PDF</a>
+        </div>
+        <div class="floor-plan-group column-number-3">
+        
+      <div class="field field--name-field-ustsa-floor-plan-items field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">                                <div
+                 class="paragraph paragraph--type--floor-plan paragraph--view-mode--default paragraph-id-9439"
+>
+                <div class="floor-plan-container inside-image">
+        <div class="wrapper">
+            <div class="title">
+                <h3>G / F</h3>
+            </div>
+            <div class="image" data-target="image-layer-9439">
+                <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250609_page_1.jpg" alt="">
+                                    <div class="display-button inside-button" data-target="image-layer-9439"><i class="fa-sharp fa-regular fa-magnifying-glass-plus"></i></div>
+                            </div>
+            <div class="button-group">
+                                            </div>
+        </div>
+    </div>
+    <div id="image-layer-9439" class="image-layer">
+        <div class="wrapper">
+            <div class="logos">
+                <div class="logos_container">
+                    <div class="logos_left">
+                    </div>
+                    <div class="logos_right">
+                        <div class="menu_btn_wrapper">
+                            <a href="#" class="menu_btn cnt_close_menu_button">
+                                <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="title">
+                    <h3>G / F</h3>
+                </div>
+                        <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250609_page_1.jpg" alt="">
+        </div>
+    </div>
+</div>
+</div>
+              <div class="field__item">                                <div
+                 class="paragraph paragraph--type--floor-plan paragraph--view-mode--default paragraph-id-9440"
+>
+                <div class="floor-plan-container inside-image">
+        <div class="wrapper">
+            <div class="title">
+                <h3>1 / F</h3>
+            </div>
+            <div class="image" data-target="image-layer-9440">
+                <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250605_page_2.png" alt="">
+                                    <div class="display-button inside-button" data-target="image-layer-9440"><i class="fa-sharp fa-regular fa-magnifying-glass-plus"></i></div>
+                            </div>
+            <div class="button-group">
+                                            </div>
+        </div>
+    </div>
+    <div id="image-layer-9440" class="image-layer">
+        <div class="wrapper">
+            <div class="logos">
+                <div class="logos_container">
+                    <div class="logos_left">
+                    </div>
+                    <div class="logos_right">
+                        <div class="menu_btn_wrapper">
+                            <a href="#" class="menu_btn cnt_close_menu_button">
+                                <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="title">
+                    <h3>1 / F</h3>
+                </div>
+                        <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250605_page_2.png" alt="">
+        </div>
+    </div>
+</div>
+</div>
+              <div class="field__item">                                <div
+                 class="paragraph paragraph--type--floor-plan paragraph--view-mode--default paragraph-id-9441"
+>
+                <div class="floor-plan-container inside-image">
+        <div class="wrapper">
+            <div class="title">
+                <h3>2 / F</h3>
+            </div>
+            <div class="image" data-target="image-layer-9441">
+                <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250605_page_3.png" alt="">
+                                    <div class="display-button inside-button" data-target="image-layer-9441"><i class="fa-sharp fa-regular fa-magnifying-glass-plus"></i></div>
+                            </div>
+            <div class="button-group">
+                                            </div>
+        </div>
+    </div>
+    <div id="image-layer-9441" class="image-layer">
+        <div class="wrapper">
+            <div class="logos">
+                <div class="logos_container">
+                    <div class="logos_left">
+                    </div>
+                    <div class="logos_right">
+                        <div class="menu_btn_wrapper">
+                            <a href="#" class="menu_btn cnt_close_menu_button">
+                                <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="title">
+                    <h3>2 / F</h3>
+                </div>
+                        <img src="/sites/default/files/2025-06/floor_plans_simple_one_20250605_page_3.png" alt="">
+        </div>
+    </div>
+</div>
+</div>
+          </div>
+  
+    </div>
+</div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                                </div>
+            </div>
+
+    </div>
+
+</article>
+
+  </div>
+
+        </div>
+        
+        
+        
+    </main>
+
+    
+    <footer role="contentinfo">
+        <div class="wrapper">
+            
+
+  <div class="region region-footer">
+    <div id="block-hkust-sa-config-pages-3" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+<div class="config_pages config_pages--type--top-footer-block config_pages--view-mode--full config_pages--top-footer-block--full">
+    <div class="top-footer-container" style="background-image: url('/sites/default/files/2024-07/top_footer_bg.png')">
+        <div class="wrapper">
+            
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <span>EVENTS</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-233 menu-item no-submenu-items">
+                <a href="/event-calendar" data-drupal-link-system-path="node/130">Event Calendar</a>
+                            </li>
+                                <li class="menu-icon menu-icon-232 menu-item no-submenu-items">
+                <a href="https://samusical.hkust.edu.hk/" target="_blank">HKUST Musical</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-225 menu-item menu-item--expanded">
+                <span>NEWS &amp; MEDIA</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/120">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-253 menu-item no-submenu-items">
+                <a href="/photo-gallery" data-drupal-link-system-path="node/255">Photo Gallery</a>
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/videos" data-drupal-link-system-path="node/256">Videos</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded menu-item--active-trail">
+                <span>FACILITIES</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/main-hall" data-drupal-link-system-path="node/246">Main Hall</a>
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/floor-plans" data-drupal-link-system-path="node/110" class="is-active" aria-current="page">Floor Plans</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item no-submenu-items">
+                <a href="/rooms-facilities" data-drupal-link-system-path="node/112">Rooms &amp; Facilities</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/food-beverage" data-drupal-link-system-path="node/107">Food &amp; Beverage</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-227 menu-item menu-item--expanded">
+                <span>JOIN &amp; SUPPORT US</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/friends-hkust-shaw-auditorium" data-drupal-link-system-path="node/113">Friends of HKUST SA</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/donation" data-drupal-link-system-path="node/109">Donation</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-228 menu-item menu-item--expanded">
+                <span>ABOUT</span>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/mission-vision" data-drupal-link-system-path="node/117">Mission &amp; Vision</a>
+                            </li>
+                                <li class="menu-icon menu-icon-256 menu-item no-submenu-items">
+                <a href="/advisors" data-drupal-link-system-path="node/273">Advisors</a>
+                            </li>
+                                <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/location-transport" data-drupal-link-system-path="node/118">Location &amp; Transport</a>
+                            </li>
+                                <li class="menu-icon menu-icon-229 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/108">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+            <div class="subscribe-container">
+                
+            <div class="field field--name-field-submit-email-form field--type-webform field--label-hidden field__item"><span id="webform-submission-subscribe-to-enews-config-pages-14-form-ajax-content"></span><div id="webform-submission-subscribe-to-enews-config-pages-14-form-ajax" class="webform-ajax-form-wrapper" data-effect="none" data-progress-type="fullscreen"><form class="webform-submission-form webform-submission-add-form webform-submission-subscribe-to-enews-form webform-submission-subscribe-to-enews-add-form webform-submission-subscribe-to-enews-config_pages-14-form webform-submission-subscribe-to-enews-config_pages-14-add-form webform-submission-subscribe-to-enews-config-pages-14-add-form js-webform-details-toggle webform-details-toggle" data-drupal-selector="webform-submission-subscribe-to-enews-config-pages-14-add-form" action="/floor-plans" method="post" id="webform-submission-subscribe-to-enews-config-pages-14-add-form" accept-charset="UTF-8">
+  
+  <div id="edit-subscribe-title" class="js-form-item form-item js-form-type-webform-markup form-type-webform-markup js-form-item-subscribe-title form-item-subscribe-title form-no-label">
+        <p class="subscribe-title">Subscribe to <strong>eNews</strong></p>
+        </div>
+<div class="input-submit-group webform-flexbox js-webform-flexbox js-form-wrapper form-wrapper" data-drupal-selector="edit-flexbox" id="edit-flexbox"><div class="webform-flex webform-flex--1"><div class="webform-flex--container"><div class="js-form-item form-item js-form-type-email form-type-email js-form-item-email form-item-email form-no-label">
+        <input data-drupal-selector="edit-email" type="email" id="edit-email" name="email" value="" size="60" maxlength="254" placeholder="Email" class="form-email required" required="required" aria-required="true" />
+
+        </div>
+</div></div><div class="webform-flex webform-flex--1"><div class="webform-flex--container"><div data-drupal-selector="edit-actions-01" class="form-actions webform-actions js-form-wrapper form-wrapper" id="edit-actions-01"><input class="webform-button--submit button button--primary js-form-submit form-submit" data-drupal-selector="edit-actions-01-submit" data-disable-refocus="true" type="submit" id="edit-actions-01-submit" name="op" value="&amp;#xf0aa; " />
+
+</div>
+</div></div></div>
+<div id="edit-subscribe-description" class="js-form-item form-item js-form-type-webform-markup form-type-webform-markup js-form-item-subscribe-description form-item-subscribe-description form-no-label">
+        <p class="subscribe-description">Keep informed about events and activities at HKUST Shaw Auditorium</p>
+        </div>
+<input autocomplete="off" data-drupal-selector="form-9bllnsqzggdnxjde5k1eoskimkwqv0w-9tiwizut-zq" type="hidden" name="form_build_id" value="form-9blLNsQzgGDnXJDE5K1EOskImKWQv0W_9tIWIZUT_zQ" />
+<input data-drupal-selector="edit-webform-submission-subscribe-to-enews-config-pages-14-add-form" type="hidden" name="form_id" value="webform_submission_subscribe_to_enews_config_pages_14_add_form" />
+
+
+  
+</form>
+</div></div>
+      
+            </div>
+        </div>
+    </div>
+    <div class="top-footer-promotion-container" style="background-image: url('/sites/default/files/2024-01/footer_promotion_banner.png')">
+        <div class="wrapper">
+            <div class="promotion-text">
+                <p>Become <strong>Friends of HKUST Shaw Auditorium</strong> Today!</p>
+
+            </div>
+            <a  class="button solid-button circular-button black" href="/friends-hkust-shaw-auditorium">
+                Join Now
+            </a>
+        </div>
+    </div>
+</div>
+
+      </div>
+  </div>
+</div>
+<div id="block-hkust-sa-config-pages-2" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+
+
+    <a href="#" id="back-to-top" title="Back to top" aria-label="back to top"><i class="far fa-angle-up"></i></a>
+<div class="config_pages config_pages--type--footer-block config_pages--view-mode--full config_pages--footer-block--full">
+    <div class="mtpc_footer mtpc_build_standard">
+        <div class="wrapper">
+            <div class="footer_desktop">
+                <div class="footer_left">
+                                            <div class="footer_logo">
+                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">  <img width="" height="" src="/sites/default/files/2024-01/in_UST_Eng_white.svg" alt="HKUST" title="HKUST" loading="lazy" typeof="foaf:Image" />
+
+</div>
+      </a>
+                        </div>
+                                        <div class="footer_menu_text">
+                                                                                    <div class="footer_menu">
+                                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-162 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+            </ul>
+        
+
+
+                                </div>
+                                                                                        <div class="footer_text">
+                                    
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © The Hong Kong University of Science and Technology. All rights reserved. Powered by <a href="https://mtpc.hkust.edu.hk" target="_blank">MTPC</a>.</p>
+</div>
+      
+                                </div>
+                                                                        </div>
+                </div>
+                <div class="footer_right">
+                                          <div class="footer_right_logo">
+                        <a href="https://hkust.edu.hk/zh-hant" target="_blank">
+                          <img src="https://shaw-auditorium.hkust.edu.hk/themes/custom/hkust_sa/assets/images/ust.hk_white.svg">
+                        </a>
+                      </div>
+                                                                <div class="social_container">
+                            <div class="social_caption standard">
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow Us on</div>
+      </div>
+                            <div class="footer_social">
+                                                                                                                                                                                                                    <a href="https://www.facebook.com/hkustshawauditorium/" class="no_class standard" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.instagram.com/hkust_sa/" class="no_class standard" target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                                                                    <a href="https://hkust.edu.hk/sites/default/files/2025-02/mainsite_Wechat_Eng_new.jpg" class="no_class standard" target="_blank"><i class="fab fa-weixin"></i></a>
+                                                            </div>
+                        </div>
+                                                        </div>
+            </div>
+            <div class="footer_mobile">
+                                                            <div class="footer_menu">
+                            
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-162 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+            </ul>
+        
+
+
+                        </div>
+                                    
+                                    <div class="social_caption standard">
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow Us on</div>
+      </div>
+                    <div class="footer_social standard">
+                                                                                                                                                                    <a href="https://www.facebook.com/hkustshawauditorium/" class="no_class standard" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                    <a href="https://www.instagram.com/hkust_sa/" class="no_class standard" target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                    <a href="https://hkust.edu.hk/sites/default/files/2025-02/mainsite_Wechat_Eng_new.jpg" class="no_class standard" target="_blank"><i class="fab fa-weixin"></i></a>
+                                            </div>
+                
+                                    <div class="footer_logo">
+                        <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">  <img width="" height="" src="/sites/default/files/2024-01/in_UST_Eng_white.svg" alt="HKUST" title="HKUST" loading="lazy" typeof="foaf:Image" />
+
+</div>
+      </a>
+                    </div>
+                
+                                  <div class="footer_mobile_logo">
+                    <a href="https://hkust.edu.hk/zh-hant" target="_blank">
+                      <img src="https://shaw-auditorium.hkust.edu.hk/themes/custom/hkust_sa/assets/images/ust.hk_white.svg">
+                    </a>
+                  </div>
+                                                    <div class="footer_text standard">
+                        
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © The Hong Kong University of Science and Technology. All rights reserved. Powered by <a href="https://mtpc.hkust.edu.hk" target="_blank">MTPC</a>.</p>
+</div>
+      
+                    </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+            <div class="region-split region-footer page-container">
+                <div class="col">
+                    
+                </div>
+                <div class="col">
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/110","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyFUtFuwyAM_KEQpP0QcsBJWAxmGNZmXz_Sdmu1JNoLmLuzjeEsgciqIzvsLGfUPhbMEah__6iY137kHDqsxjIvHtsWEnmIFvURaByOUKl0I_kk5lZxAMFuXqqUl9BEvIh-hk3aGsfyYAV0A0Y_qZG5XUgNxHbZkTOCOyUTTChKFU4nRe4TKgcFk7cL5h1F8LU-wQDCMb8ACTJMGdKs1EjMWSWC-A-tpsw1HYoCO8URlWWqISpBWzwf19ukBa9FQUZ4KgSpJb31ZcaAL3BZycfpBbj41MYNJVkNLPegteVsHi9xQ37ytsNQPTkzEQ9A5lZf3w_d77VEu1xTs84T6WtMdSAvM7pOfLMJmsSpJnP7C9EHWCerFAx3s1xw2ByoH3sP73DdgW3q0LzTOyzgSXqBz33mX1HhaaJz2Uh4Hfi8V0CRZrAdvy3fEt5Lrw","theme":"hkust_sa","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true,"\/floor-plans?ajax_form=1":true},"jquery":{"ui":{"datepicker":{"isRTL":null,"firstDay":null,"langCode":"drupal-locale"}}},"simple_popup_blocks":{"settings":[]},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/node\/2322","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":null,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true},"field_group":{"Custom Link":{"mode":"default","context":"view","settings":{"target":"field_link","custom_uri":"","target_attribute":"default","id":"","classes":""}}},"ajax":{"edit-actions-01-submit":{"callback":"::submitAjaxForm","event":"click","effect":"none","speed":500,"progress":{"type":"fullscreen","message":""},"disable-refocus":true,"url":"\/floor-plans?ajax_form=1","httpMethod":"POST","dialogType":"ajax","submit":{"_triggering_element_name":"op","_triggering_element_value":"\u0026#xf0aa; "}}},"user":{"uid":0,"permissionsHash":"c492bf962333517891cd7218088de553cfe48f35264c79fd908343f829dde102"}}</script>
+<script src="/sites/default/files/js/js_mYWUlL6F4w5BToL-qIwoR6tvz6vlJMFXp335Xn992OQ.js?scope=footer&amp;delta=0&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUNFuhDAM-6GWSvuhKpRQerRN1oTduK8fN04CiZv2kli2pTgO1NClqtgq5O72uWBbu5FaMbj4QDQn3FbhnKAGdO9IM82LqOtBXtALuEB1TNFOCAM222cK80VkiCjWKrEdifTq2-PYDI_1IAsI1XYiGBrEBjxZO2aiZjlDPWTBjEE_Op2wnALKPTE2s5_wS_IDKHIKMzZ3QFOUgwOSHQTK1PxZEl1zqtFI2upAz8QL-983xL3hzB37Z7vutTu4wfeF3BIXrNoNqJCydAJf-K9JKcb8t62gyNb3RX-OH2_KyUM"></script>
+<script src="/profiles/ust/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.6.20" defer></script>
+<script src="/sites/default/files/js/js_k0gtlLE_LDJAZt2v5Ok_qxYHLB6YuZstvF1zfIt3K9w.js?scope=footer&amp;delta=2&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUNFuhDAM-6GWSvuhKpRQerRN1oTduK8fN04CiZv2kli2pTgO1NClqtgq5O72uWBbu5FaMbj4QDQn3FbhnKAGdO9IM82LqOtBXtALuEB1TNFOCAM222cK80VkiCjWKrEdifTq2-PYDI_1IAsI1XYiGBrEBjxZO2aiZjlDPWTBjEE_Op2wnALKPTE2s5_wS_IDKHIKMzZ3QFOUgwOSHQTK1PxZEl1zqtFI2upAz8QL-983xL3hzB37Z7vutTu4wfeF3BIXrNoNqJCydAJf-K9JKcb8t62gyNb3RX-OH2_KyUM"></script>
+<script src="https://platform-api.sharethis.com/js/sharethis.js#property=5e05ebd3b2e5170012119bfa&amp;product=inline-share-buttons&amp;cms=sop"></script>
+<script src="/sites/default/files/js/js_jGSLlmJokl4MblYG3Qq8Kx-IcNUkoMP5wteEQlvR3qc.js?scope=footer&amp;delta=4&amp;language=en&amp;theme=hkust_sa&amp;include=eJyFUNFuhDAM-6GWSvuhKpRQerRN1oTduK8fN04CiZv2kli2pTgO1NClqtgq5O72uWBbu5FaMbj4QDQn3FbhnKAGdO9IM82LqOtBXtALuEB1TNFOCAM222cK80VkiCjWKrEdifTq2-PYDI_1IAsI1XYiGBrEBjxZO2aiZjlDPWTBjEE_Op2wnALKPTE2s5_wS_IDKHIKMzZ3QFOUgwOSHQTK1PxZEl1zqtFI2upAz8QL-983xL3hzB37Z7vutTu4wfeF3BIXrNoNqJCydAJf-K9JKcb8t62gyNb3RX-OH2_KyUM"></script>
+
+</body>
+</html>

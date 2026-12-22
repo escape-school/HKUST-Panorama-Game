@@ -1,0 +1,1497 @@
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'html' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ html--node--2351.html.twig
+   ▪️ html--node--%.html.twig
+   ▪️ html--node.html.twig
+   ✅ html.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/layout/html.html.twig' -->
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+<head>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://cdo.hkust.edu.hk/downloads" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link rel="icon" href="/profiles/ust/themes/custom/mtpc/favicon.png" type="image/png" />
+<link rel="alternate" hreflang="en" href="https://cdo.hkust.edu.hk/downloads" />
+<link href="https://cdo.hkust.edu.hk/sites/default/files/hkust_theme_configs/css/styles.css?1797528794" rel="stylesheet" />
+
+    <title>DOWNLOADS | HKUST Campus Development Office</title>
+    <link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/components/progress.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/components/ajax-progress.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/align.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/fieldgroup.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/container-inline.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/clearfix.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/details.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/hidden.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/item-list.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/js.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/nowrap.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/position-container.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/reset-appearance.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/resize.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-counter.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-counters.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-general-info.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/tablesort.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/jquery-ui/jquery-ui.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick-theme.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/css/hkust_blocks.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/css/tablesaw.stackonly.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/views/views.module.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/assets/vendor/normalize-css/normalize.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/normalize-fixes.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/contrib/classy/css/components/node.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/progress.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/action-links.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/breadcrumb.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/button.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/collapse-processed.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/container-inline.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/details.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/exposed-filters.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/field.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/form.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/icons.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/inline-form.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/item-list.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/link.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/links.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/menu.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/more-link.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/pager.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabledrag.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tableselect.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tablesort.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabs.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/textarea.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/ui-dialog.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.css?tq775f" />
+<link rel="stylesheet" media="all" href="/libraries/jquery.select2/dist/css/select2.min.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/aos/aos.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/bgrins-spectrum/spectrum.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/slick/slick-theme.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/slick/slick.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/fontawesome/css/all.min.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/fonts/muli/muli.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/legacy/styles.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/mtpc.min.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/defaults.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/desktop.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/tablet.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/mobile.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/ColorScheme/blue.css?tq775f" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/CKstyle.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/templates/config/config-footer-block/config-footer-block.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/templates/config/config-header-block/config-header-block.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/templates/component/mod-one-column-section/paragraph--mod-one-column-section.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/assets/css/global.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/assets/css/custom-class.css?tq775f" />
+<link rel="stylesheet" media="all" href="/themes/custom/ustcdo/templates/views/views-view--ustcdo-document/views-view--ustcdo-document.css?tq775f" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/global_css/defaults.css?tq775f" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/desktop/styles.css?tq775f" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/tablet/styles.css?tq775f" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/mobile/styles.css?tq775f" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/color_scheme/blue.css?tq775f" />
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/2351","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"gtag":{"tagId":"","consentMode":false,"otherIds":[],"events":[],"additionalConfigInfo":[]},"ajaxPageState":{"libraries":"eJxtUFtuxCAMvBAEqRdCDjiExmCEoe3evmxIt2rUHzMPC4_tCEQeJrNHhd065iPieFKhCNmh-U-0Hjfo1FRgDoS2QTBhlDtf4B2-_opJ7UeXZlYQnNCuxO4QcxI9yeVk_Lz0E44EuWFuKrXiDLBM4Ji42hLdgXUqQoNcsD0o5nCStUfyNhCvQLbtmNBMogpUCBXKLsbXXoCWX2XpufSVouzolTykYZrpRyzneYzPWwx6Y25YZ_6btSP4u_X6X-vEXnNGPfboKWtB1yLnn0ZBGsLbcuZ9iddWF_2I4zr6WbWekvbsenre6vRmxzImdcJvGczB0g","theme":"ustcdo","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"gtm":{"tagId":null,"settings":{"data_layer":"dataLayer","include_environment":false},"tagIds":["GTM-NJ9WKXD"]},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/test-image-grid-template","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":null,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true},"field_group":{"Custom Link":{"mode":"default","context":"view","settings":{"target":"field_link","custom_uri":"","target_attribute":"default","id":"","classes":""}}},"user":{"uid":0,"permissionsHash":"196a7ee9fac913fbbfd040658b1ef2114374799adaf547ed0acadcd94478b668"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/profiles/ust/modules/contrib/google_tag/js/gtag.js?tq775f"></script>
+<script src="/core/misc/progress.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/debounce.js?v=10.6.20"></script>
+<script src="/core/misc/announce.js?v=10.6.20"></script>
+<script src="/core/misc/message.js?v=10.6.20"></script>
+<script src="/core/misc/ajax.js?v=10.6.20"></script>
+<script src="/themes/contrib/stable/js/ajax.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/contrib/google_tag/js/gtag.ajax.js?tq775f"></script>
+<script src="/profiles/ust/modules/contrib/google_tag/js/gtm.js?tq775f"></script>
+
+        <style>
+            body.mtpc-page-id-2351 { background-color: rgb(255, 255, 255); }                                             </style>
+</head>
+<body class="mtpc_layout_standard mtpc-page-id-2351 path-node page-node-type-custom-page">
+<a href="#main-content" class="visually-hidden focusable skip-link">
+    Skip to main content
+</a>
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'google_tag_gtm_iframe' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/modules/contrib/google_tag/templates/google-tag-gtm-iframe.html.twig' -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ9WKXD"
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- END OUTPUT from 'profiles/ust/modules/contrib/google_tag/templates/google-tag-gtm-iframe.html.twig' -->
+
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'off_canvas_page_wrapper' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/content/off-canvas-page-wrapper.html.twig' -->
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'page' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ page--node--2351.html.twig
+   ▪️ page--node--%.html.twig
+   ▪️ page--node.html.twig
+   ✅ page.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/layout/page.html.twig' -->
+<div  class="layout-container standard shadow sticky whole">
+    <header role="banner"  class="standard shadow sticky whole">
+        <div class="branding">
+            <div class="wrapper">
+                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ region--header.html.twig
+   ▪️ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region--header.html.twig' -->
+  <div class="region region-header">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--config-pages--header-block--full.html.twig
+   ▪️ block--config-pages--header-block.html.twig
+   ▪️ block--ustcdo-config-pages.html.twig
+   ▪️ block--config-pages-block.html.twig
+   ▪️ block--config-pages.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+<div id="block-ustcdo-config-pages" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'config_pages' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ config-pages--header-block--full.html.twig
+   ▪️ config-pages--header-block.html.twig
+   ▪️ config-pages--full.html.twig
+   ▪️ config-pages.html.twig
+-->
+<!-- INVALID FILE NAME SUGGESTIONS:
+   See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+   config_header_block
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/config/config-header-block/config-header-block.html.twig' -->
+                                                                                            
+                                                                                <div class="config_pages config_pages--type--header-block config_pages--view-mode--full config_pages--header-block--full">
+        <!-- Drawer -->
+        <div class="drawer">
+            <div class="wrapper">
+                <div class="drawer-title">MORE ABOUT HKUST</div>
+                                <ul class="menu">
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/news" target="_blank" title="University News" data-drupal-link-system-path="https://www.ust.hk/news">University News</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/academics/list" target="_blank" title="Academic Departments A-Z" data-drupal-link-system-path="https://www.ust.hk/academics/list">Academic Departments A-Z</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/lifehkust" target="_blank" title="Life@HKUST" data-drupal-link-system-path="https://www.ust.hk/lifehkust">Life@HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://library.ust.hk/" target="_blank" title="Library" data-drupal-link-system-path="https://library.ust.hk/">Library</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/map-directions" target="_blank" title="Map &amp; Directions" data-drupal-link-system-path="https://www.ust.hk/map-directions">Map &amp; Directions</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://hkustcareers.ust.hk" target="_blank" title="Careers at HKUST" data-drupal-link-system-path="https://hkustcareers.ust.hk">Careers at HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://facultyprofiles.ust.hk" target="_blank" title="Faculty Profiles" data-drupal-link-system-path="https://facultyprofiles.ust.hk">Faculty Profiles</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/about" target="_blank" title="About HKUST" data-drupal-link-system-path="https://www.ust.hk/about">About HKUST</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+        <div class="search-layer">
+            <div class="search-layer-wrapper">
+              <h2>Search</h2>
+                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/form.html.twig' -->
+<form class="simpleform" data-drupal-selector="simpleform" action="/downloads" method="post" id="simpleform" accept-charset="UTF-8">
+  <div class="search_btn_wrapper"> <a href="#" class="search"> <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span> </a></div>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'form_element' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/form-element.html.twig' -->
+<div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keywords form-item-keywords form-no-label">
+        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__textfield' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--textfield.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+<input required="required" aria-label="Search keywords" data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="60" maxlength="128" placeholder="Keyword" class="form-text" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+
+
+        </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/form-element.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__hidden' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--hidden.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+<input autocomplete="off" data-drupal-selector="form-rs8-fpg3-vs-mpgmyqcfdig1vlbhxulp8qq4umvmz3s" type="hidden" name="form_build_id" value="form-rs8-fpg3_vs-MPgmYqcFDig1vLBHXULP8QQ4umVmz3s" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__hidden' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--hidden.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+<input data-drupal-selector="edit-simpleform" type="hidden" name="form_id" value="SimpleForm" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'container' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/container.html.twig' -->
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'input__submit' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ input--submit.html.twig
+   ✅ input.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+<input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="" class="button js-form-submit form-submit" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/input.html.twig' -->
+
+</div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/container.html.twig' -->
+
+
+</form>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/form.html.twig' -->
+
+
+            </div>
+        </div>
+        <div class="mobile_menu_wrapper">
+            <div class="mobile_navigation">
+                <div class="cnt_close_menu_button">
+                    <div class="mtpc_icons search_icon">
+                        <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                    </div>
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                    <span class="visually-hidden">Menu</span>
+                </div>
+                                
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__main' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ menu--main.html.twig
+   ✅ menu--main.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu--main.html.twig' -->
+
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-186 menu-item menu-item--expanded">
+                <a href="/about-cdo" data-drupal-link-system-path="node/2337">About Us</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-300 menu-item no-submenu-items">
+                <a href="/about-cdo" data-drupal-link-system-path="node/2337">About CDO</a>
+                            </li>
+                                <li class="menu-icon menu-icon-299 menu-item no-submenu-items">
+                <a href="/milestones" data-drupal-link-system-path="node/2345">Milestones</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-234 menu-item menu-item--expanded">
+                <a href="/projects" data-drupal-link-system-path="node/2330">Our Projects</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/projects#major-capital-works" data-drupal-link-system-path="node/2330">Major Capital Works</a>
+                            </li>
+                                <li class="menu-icon menu-icon-240 menu-item no-submenu-items">
+                <a href="/projects#campus-enhancement" data-drupal-link-system-path="node/2330">Campus Enhancement</a>
+                            </li>
+                                <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/projects#minor-works" data-drupal-link-system-path="node/2330">Minor Works</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/2338">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/awards" data-drupal-link-system-path="node/2344">Awards</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item menu-item--expanded menu-item--active-trail">
+                <a href="/space-allocation-committee" data-drupal-link-system-path="node/2336">Information</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/space-allocation-committee" data-drupal-link-system-path="node/2336">Space Allocation Committee</a>
+                            </li>
+                                <li class="menu-icon menu-icon-243 menu-item no-submenu-items">
+                <a href="/minor-works-committee" data-drupal-link-system-path="node/2347">Minor Works Committee</a>
+                            </li>
+                                <li class="menu-icon menu-icon-298 menu-item no-submenu-items">
+                <a href="/furniture-and-signage" data-drupal-link-system-path="node/2349">Furniture and Signage</a>
+                            </li>
+                                <li class="menu-icon menu-icon-304 menu-item no-submenu-items">
+                <a href="https://cdo.hkust.edu.hk/tseung-kwan-o-innopark-0">Tseung Kwan O InnoPark</a>
+                            </li>
+                                <li class="menu-icon menu-icon-244 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/downloads" data-drupal-link-system-path="node/2351" class="is-active" aria-current="page">Downloads</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/2350">Contact Us</a>
+                            </li>
+            </ul>
+        
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu--main.html.twig' -->
+
+
+                                            </div>
+        </div>
+
+        <div class="mtpc_header mtpc_base sticky whole">
+            <!-- Top header -->
+                            <div class="top-header">
+                    <div class="wrapper">
+                        <div class="top_head_left">
+                                                    </div>
+                        <div class="top_head_right">
+                                                                                    <!-- Drawer toggle -->
+                            <div class="drawer-toggle ">
+                                <i class="fa fa-chevron-up"></i>
+                            </div>
+                                                        <div class="mtpc_icons search_icon">
+                                <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            <!-- Header Desktop -->
+            <div class="header sticky whole desktop ">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container lang_not_exists ">
+                            <div class="logos_left">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo--header-block.html.twig
+   ▪️ field--config-pages--field-logo.html.twig
+   ✅ field--config-pages--header-block.html.twig
+   ▪️ field--field-logo.html.twig
+   ▪️ field--image.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image_formatter' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+<img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20English.png" width="2811" height="531" alt="" loading="lazy" typeof="foaf:Image" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two text_logo one_exists desktop_exists">
+                                                                                    <a href="/" class="field-group-link" target="">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo-text--header-block.html.twig
+   ▪️ field--config-pages--field-logo-text.html.twig
+   ✅ field--config-pages--header-block.html.twig
+   ▪️ field--field-logo-text.html.twig
+   ▪️ field--string-long.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+CAMPUS DEVELOPMENT OFFICE
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+</a>
+                                                                            </div>
+                                                            </div>
+                            <div class="logos_right">
+                                                                    <div class="navigation navigation_right">
+                                        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__main' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ menu--main.html.twig
+   ✅ menu--main.html.twig
+   ▪️ menu.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu--main.html.twig' -->
+
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-186 menu-item menu-item--expanded">
+                <a href="/about-cdo" data-drupal-link-system-path="node/2337">About Us</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-300 menu-item no-submenu-items">
+                <a href="/about-cdo" data-drupal-link-system-path="node/2337">About CDO</a>
+                            </li>
+                                <li class="menu-icon menu-icon-299 menu-item no-submenu-items">
+                <a href="/milestones" data-drupal-link-system-path="node/2345">Milestones</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-234 menu-item menu-item--expanded">
+                <a href="/projects" data-drupal-link-system-path="node/2330">Our Projects</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-239 menu-item no-submenu-items">
+                <a href="/projects#major-capital-works" data-drupal-link-system-path="node/2330">Major Capital Works</a>
+                            </li>
+                                <li class="menu-icon menu-icon-240 menu-item no-submenu-items">
+                <a href="/projects#campus-enhancement" data-drupal-link-system-path="node/2330">Campus Enhancement</a>
+                            </li>
+                                <li class="menu-icon menu-icon-241 menu-item no-submenu-items">
+                <a href="/projects#minor-works" data-drupal-link-system-path="node/2330">Minor Works</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-235 menu-item no-submenu-items">
+                <a href="/news" data-drupal-link-system-path="node/2338">News</a>
+                            </li>
+                                <li class="menu-icon menu-icon-236 menu-item no-submenu-items">
+                <a href="/awards" data-drupal-link-system-path="node/2344">Awards</a>
+                            </li>
+                                <li class="menu-icon menu-icon-237 menu-item menu-item--expanded menu-item--active-trail">
+                <a href="/space-allocation-committee" data-drupal-link-system-path="node/2336">Information</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="/space-allocation-committee" data-drupal-link-system-path="node/2336">Space Allocation Committee</a>
+                            </li>
+                                <li class="menu-icon menu-icon-243 menu-item no-submenu-items">
+                <a href="/minor-works-committee" data-drupal-link-system-path="node/2347">Minor Works Committee</a>
+                            </li>
+                                <li class="menu-icon menu-icon-298 menu-item no-submenu-items">
+                <a href="/furniture-and-signage" data-drupal-link-system-path="node/2349">Furniture and Signage</a>
+                            </li>
+                                <li class="menu-icon menu-icon-304 menu-item no-submenu-items">
+                <a href="https://cdo.hkust.edu.hk/tseung-kwan-o-innopark-0">Tseung Kwan O InnoPark</a>
+                            </li>
+                                <li class="menu-icon menu-icon-244 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/downloads" data-drupal-link-system-path="node/2351" class="is-active" aria-current="page">Downloads</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-238 menu-item no-submenu-items">
+                <a href="/contact-us" data-drupal-link-system-path="node/2350">Contact Us</a>
+                            </li>
+            </ul>
+        
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu--main.html.twig' -->
+
+
+                                    </div>
+                                                                                                                                </div>
+                        </div>
+                                            </div>
+                </div>
+            </div>
+
+            <!-- Header Mobile -->
+            <div class="header sticky whole mobile">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container">
+                            <div class="logos_left ">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo--header-block.html.twig
+   ▪️ field--config-pages--field-logo.html.twig
+   ✅ field--config-pages--header-block.html.twig
+   ▪️ field--field-logo.html.twig
+   ▪️ field--image.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image_formatter' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+<img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20English.png" width="2811" height="531" alt="" loading="lazy" typeof="foaf:Image" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two text_logo one_exists mobile_exists">
+                                                                                    <a href="/" class="field-group-link" target="">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo-text--header-block.html.twig
+   ▪️ field--config-pages--field-logo-text.html.twig
+   ✅ field--config-pages--header-block.html.twig
+   ▪️ field--field-logo-text.html.twig
+   ▪️ field--string-long.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+CAMPUS DEVELOPMENT OFFICE
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--config-pages--header-block.html.twig' -->
+
+</a>
+                                                                            </div>
+                                                                                            </div>
+                            <div class="logos_right">
+                                <div class="responsive-menu-toggle">
+                                    <a aria-label="menu" class="mtpc_icons hamburger_menu menus-bar" href="#"><i class="fa fa-bars" aria-hidden="true"></i><span class="visually-hidden">Menu</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/config/config-header-block/config-header-block.html.twig' -->
+
+
+      </div>
+  </div>
+</div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region--header.html.twig' -->
+
+
+                <div class="region-split region-header page-container">
+                    <div class="col">
+                        
+                    </div>
+                    <div class="col">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            </header>
+
+    
+
+    
+
+    
+
+    <main role="main">
+        <a id="main-content" tabindex="-1"></a>
+        
+        <div class="layout-content">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--content.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region.html.twig' -->
+
+          
+  <div class="region region-content fixed-width">
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'node' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ node--2351--full.html.twig
+   ▪️ node--2351.html.twig
+   ▪️ node--custom-page--full.html.twig
+   ▪️ node--custom-page.html.twig
+   ▪️ node--full.html.twig
+   ✅ node.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/content/node.html.twig' -->
+
+<article data-history-node-id="2351" about="/downloads" class="node node--type-custom-page node--id-2351 node--promoted node--view-mode-full">
+
+    
+        
+    <div class="node__content nid-2351 mtpc_build_standard node-issue-">
+        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--node--field-mod-sections--custom-page.html.twig
+   ▪️ field--node--field-mod-sections.html.twig
+   ▪️ field--node--custom-page.html.twig
+   ✅ field--field-mod-sections.html.twig
+   ▪️ field--entity-reference-revisions.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--field-mod-sections.html.twig' -->
+
+
+    <div class="field field--name-field-mod-sections field--type-entity-reference-revisions field--label-visually_hidden">
+        <div class="field__label visually-hidden">Sections</div>
+                <div class="field__items mtpc-section ">
+                                        <div class="field__item mtpc-section-item mtpc-section-item--1">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--mod-one-column-section--default.html.twig
+   ✅ paragraph--mod-one-column-section.html.twig
+   ▪️ paragraph--default.html.twig
+   ▪️ paragraph.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/paragraph/paragraph--mod-one-column-section.html.twig' -->
+    
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-11327 {
+                                                 background-color: rgb(255, 255, 255);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-11327"
+                                                 class="mtpc-1col-section mtpc_standard full-width paragraph-id-11327"
+                >
+                    <div class='mtpc-1col-section-wrapper full-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--field-mod-1-col-container--mod-one-column-section.html.twig
+   ▪️ field--paragraph--field-mod-1-col-container.html.twig
+   ▪️ field--paragraph--mod-one-column-section.html.twig
+   ▪️ field--field-mod-1-col-container.html.twig
+   ▪️ field--entity-reference-revisions.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'paragraph' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ paragraph--mod-views-block--default.html.twig
+   ▪️ paragraph--mod-views-block.html.twig
+   ▪️ paragraph--default.html.twig
+   ✅ paragraph.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/paragraph/paragraph.html.twig' -->
+                                    <div
+            id="paragraph-id-11326"
+                         class="paragraph paragraph--type--mod-views-block paragraph--view-mode--default paragraph-id-11326"
+    >
+                    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--paragraph--field-mtpc-views-block--mod-views-block.html.twig
+   ▪️ field--paragraph--field-mtpc-views-block.html.twig
+   ▪️ field--paragraph--mod-views-block.html.twig
+   ▪️ field--field-mtpc-views-block.html.twig
+   ▪️ field--viewsreference.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-mtpc-views-block field--type-viewsreference field--label-hidden field__item">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'container' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/container.html.twig' -->
+<div class="views-element-container">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'viewsreference__view_title' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ viewsreference--view-title.html.twig
+   ✅ viewsreference--view-title.html.twig
+   ▪️ viewsreference--view-title--ustcdo-document.html.twig
+   ▪️ viewsreference--view-title--block.html.twig
+   ▪️ viewsreference--view-title--ustcdo-document--block.html.twig
+   ▪️ viewsreference--view-title--download-form.html.twig
+   ▪️ viewsreference--view-title--ustcdo-document--download-form.html.twig
+   ▪️ viewsreference.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/viewsreference/viewsreference--view-title.html.twig' -->
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/viewsreference/viewsreference--view-title.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view__ustcdo_document' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ views-view--ustcdo-document.html.twig
+   ✅ views-view--ustcdo-document.html.twig
+   ▪️ views-view.html.twig
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/views/views-view--ustcdo-document/views-view--ustcdo-document.html.twig' -->
+<div class="view view-ustcdo-document view-id-ustcdo_document view-display-id-download_form js-view-dom-id-2a72989e48f1167a6e6ffb16bf30e78f410808c15556d189283d4697ace81064">
+  <h2 class="heading">
+    Download Forms
+  </h2>
+      
+      <div class="view-content">
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_unformatted' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/views/views-view-unformatted.html.twig' -->
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form private">
+<div class="download-form__name">
+Furniture List for Classrooms
+</div>
+<div class="download-form__link">
+      <a href="/system/files/internal/CCDOWeb%20updateFurniture%20List%20for%20Classrooms_20260203.pdf"></a>
+      </div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form private">
+<div class="download-form__name">
+Form SAC 001 – Application of Sac Approval for Additional Space/ Change of Use/ Renovation
+</div>
+<div class="download-form__link">
+      <a href="/system/files/internal/SAC001%282021-10%29_0_0.docx"></a>
+      </div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form private">
+<div class="download-form__name">
+Lecture Theatre Seating Plan
+</div>
+<div class="download-form__link">
+      <a href="/system/files/internal/LT%20Seating%20Plan_0.zip"></a>
+      </div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form private">
+<div class="download-form__name">
+Form of Signage application
+</div>
+<div class="download-form__link">
+      <a href="/system/files/internal/Signage%20Application%20form%202026.pdf"></a>
+      </div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form public">
+<div class="download-form__name">
+CDO - Minor Work Project - User Manual - submission only
+</div>
+<div class="download-form__link">
+    <a href="/sites/default/files/2025-01/CDO%20-%20Minor%20Work%20Project%20-%20User%20Manual%20-%20submission%20only.pdf"></a>
+        </div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+    <div class="views-row">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_fields' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+<div class="views-field views-field-nothing"><span class="field-content">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'views_view_field' -->
+<!-- BEGIN OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+<div class="download-form public">
+<div class="download-form__name">
+Latest Campus Map
+</div>
+<div class="download-form__link">
+  <a href="https://mtpc.hkust.edu.hk/resources/maps" target="_blank"></a>
+</div>
+</div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-field.html.twig' -->
+
+</span></div>
+<!-- END OUTPUT from 'themes/contrib/stable/templates/views/views-view-fields.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/views/views-view-unformatted.html.twig' -->
+
+
+    </div>
+  
+      
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'pager' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/navigation/pager.html.twig' -->
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/navigation/pager.html.twig' -->
+
+
+          </div>
+
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/views/views-view--ustcdo-document/views-view--ustcdo-document.html.twig' -->
+
+</div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/form/container.html.twig' -->
+
+</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+
+            </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/paragraph/paragraph.html.twig' -->
+
+</div>
+          </div>
+  
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+</div>
+                    </div>
+                </div>
+                    </div>
+    
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/paragraph/paragraph--mod-one-column-section.html.twig' -->
+
+</div>
+                                </div>
+            </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/field/field--field-mod-sections.html.twig' -->
+
+
+    </div>
+
+</article>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/content/node.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region.html.twig' -->
+
+
+        </div>
+        
+        
+        
+    </main>
+
+    
+    <footer role="contentinfo">
+        <div class="wrapper">
+            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'region' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ region--footer.html.twig
+   ✅ region.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region.html.twig' -->
+
+
+  <div class="region region-footer">
+    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--config-pages--footer-block--full.html.twig
+   ▪️ block--config-pages--footer-block.html.twig
+   ▪️ block--ustcdo-config-pages-2.html.twig
+   ▪️ block--config-pages-block.html.twig
+   ▪️ block--config-pages.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+<div id="block-ustcdo-config-pages-2" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'config_pages' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ config-pages--footer-block--full.html.twig
+   ▪️ config-pages--footer-block.html.twig
+   ▪️ config-pages--full.html.twig
+   ▪️ config-pages.html.twig
+-->
+<!-- INVALID FILE NAME SUGGESTIONS:
+   See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+   config_footer_block
+-->
+<!-- 💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/config/config-footer-block/config-footer-block.html.twig' -->
+
+
+
+    <a href="#" id="back-to-top" title="Back to top" aria-label="back to top"><i class="far fa-angle-up"></i></a>
+<div class="config_pages config_pages--type--footer-block config_pages--view-mode--full config_pages--footer-block--full">
+    <div class="mtpc_footer mtpc_build_standard">
+        <div class="wrapper">
+            <div class="footer_desktop">
+                <div class="footer_left">
+                                            <div class="footer_logo">
+                            <a href="https://www.ust.hk" class="field-group-link" target="_blank">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo--footer-block.html.twig
+   ▪️ field--config-pages--field-logo.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-logo.html.twig
+   ▪️ field--image.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image_formatter' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+<img width="" height="" src="/sites/default/files/logo/logo_footer.svg" alt="logo_footer" title="logo_footer" loading="lazy" typeof="foaf:Image" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+
+</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+</a>
+                        </div>
+                                        <div class="footer_menu_text">
+                                                                                    <div class="footer_menu">
+                                    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__footer_links' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ menu--footer-links.html.twig
+   ✅ menu.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu.html.twig' -->
+
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-179 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+            </ul>
+        
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu.html.twig' -->
+
+
+                                </div>
+                                                                                        <div class="footer_text">
+                                    
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-copyright--footer-block.html.twig
+   ▪️ field--config-pages--field-copyright.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-copyright.html.twig
+   ✅ field--text-long.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field--text-long.html.twig' -->
+
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © The Hong Kong University of Science and Technology. All rights reserved. Designed by <a href="https://mtpc.ust.hk/" rel="noopener noreferrer" style="text-decoration:none" target="_blank">MTPC.</a></p>
+</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field--text-long.html.twig' -->
+
+
+                                </div>
+                                                                        </div>
+                </div>
+                <div class="footer_right">
+                                            <div class="social_container">
+                            <div class="social_caption standard">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-mtpc-follow-us-text--footer-block.html.twig
+   ▪️ field--config-pages--field-mtpc-follow-us-text.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-mtpc-follow-us-text.html.twig
+   ▪️ field--string.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow us on</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+</div>
+                            <div class="footer_social">
+                                                                                                                                                                                                                    <a href="https://www.facebook.com/hkust/" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-fb_0_0.svg ">	</a>
+                                                                                                                                                                                                                    <a href="https://www.instagram.com/hkust" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-ig_0.svg">	</a>
+                                                                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-in_0.svg">	</a>
+                                                                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-youtube_0.svg">	</a>
+                                                            </div>
+                        </div>
+                                                        </div>
+            </div>
+            <div class="footer_mobile">
+                                                            <div class="footer_menu">
+                            
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'menu__footer_links' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ menu--footer-links.html.twig
+   ✅ menu.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu.html.twig' -->
+
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-179 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+            </ul>
+        
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/navigation/menu.html.twig' -->
+
+
+                        </div>
+                                                                        <div class="social_caption standard">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-mtpc-follow-us-text--footer-block.html.twig
+   ▪️ field--config-pages--field-mtpc-follow-us-text.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-mtpc-follow-us-text.html.twig
+   ▪️ field--string.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow us on</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+</div>
+                    <div class="footer_social standard">
+                                                                                                                                                                    <a href="https://www.facebook.com/hkust/" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-fb_0_0.svg ">	</a>
+                                                                                                                                                                    <a href="https://www.instagram.com/hkust" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-ig_0.svg">	</a>
+                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-in_0.svg">	</a>
+                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><img src="/sites/default/files/menu_icons/s-icon-youtube_0.svg">	</a>
+                                            </div>
+                                                    <div class="footer_logo">
+                        <a href="https://www.ust.hk" class="field-group-link" target="_blank">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-logo--footer-block.html.twig
+   ▪️ field--config-pages--field-logo.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-logo.html.twig
+   ▪️ field--image.html.twig
+   ✅ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image_formatter' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+  
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'image' -->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+<img width="" height="" src="/sites/default/files/logo/logo_footer.svg" alt="logo_footer" title="logo_footer" loading="lazy" typeof="foaf:Image" />
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image.html.twig' -->
+
+
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/image-formatter.html.twig' -->
+
+</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field.html.twig' -->
+
+</a>
+                    </div>
+                                                    <div class="footer_text standard">
+                        
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'field' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ field--config-pages--field-copyright--footer-block.html.twig
+   ▪️ field--config-pages--field-copyright.html.twig
+   ▪️ field--config-pages--footer-block.html.twig
+   ▪️ field--field-copyright.html.twig
+   ✅ field--text-long.html.twig
+   ▪️ field.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field--text-long.html.twig' -->
+
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © The Hong Kong University of Science and Technology. All rights reserved. Designed by <a href="https://mtpc.ust.hk/" rel="noopener noreferrer" style="text-decoration:none" target="_blank">MTPC.</a></p>
+</div>
+      
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/field/field--text-long.html.twig' -->
+
+
+                    </div>
+                            </div>
+        </div>
+    </div>
+</div>
+    
+<!-- END CUSTOM TEMPLATE OUTPUT from 'themes/custom/ustcdo/templates/config/config-footer-block/config-footer-block.html.twig' -->
+
+
+      </div>
+  </div>
+</div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+
+
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'block' -->
+<!-- FILE NAME SUGGESTIONS:
+   ▪️ block--ustcdo-style.html.twig
+   ▪️ block--hkust-simple-text.html.twig
+   ▪️ block--hkust-blocks.html.twig
+   ✅ block.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+<div id="block-ustcdo-style" class="block block-hkust-blocks block-hkust-simple-text">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+
+<!-- THEME DEBUG -->
+<!-- THEME HOOK: 'hkust_blocks__simple_text' -->
+<!-- FILE NAME SUGGESTIONS:
+   ✅ hkust-blocks--simple-text.html.twig
+   ▪️ hkust-blocks.html.twig
+-->
+<!-- BEGIN OUTPUT from 'profiles/ust/modules/custom/hkust_blocks/templates/hkust-blocks--simple-text.html.twig' -->
+
+<div class="hkust-simple-text">
+  <p>
+<style type="text/css">@media only screen and (max-width: 767px) {
+  header .config_pages--type--header-block .mobile_menu_wrapper .mobile_navigation>ul.menu>li.menu-item--expanded>ul {
+    padding: 0 20px;
+  }
+}
+
+#block-ustcdo-style .block-body{
+display: none;
+}
+#block-ustcdo-style button{
+display: none;
+}
+</style>
+</p>
+
+</div>
+<!-- END OUTPUT from 'profiles/ust/modules/custom/hkust_blocks/templates/hkust-blocks--simple-text.html.twig' -->
+
+
+      </div>
+  </div>
+</div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/block/block.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/hkust/templates/layout/region.html.twig' -->
+
+
+            <div class="region-split region-footer page-container">
+                <div class="col">
+                    
+                </div>
+                <div class="col">
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/layout/page.html.twig' -->
+
+
+  </div>
+
+<!-- END OUTPUT from 'themes/contrib/stable/templates/content/off-canvas-page-wrapper.html.twig' -->
+
+
+
+<script src="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/js-cookie/js.cookie.min.js?v=3.0.5"></script>
+<script src="/profiles/ust/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.6.20" defer></script>
+<script src="/profiles/ust/themes/custom/hkust/js/min/plugins.min.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/libraries/jquery-ui/jquery-ui.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick.min.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/js/tablesaw.stackonly.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/js/tablesaw-init.js?v=1.x"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/aos/aos.js?v=3.0.0-b6"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/bgrins-spectrum/spectrum.js?v=ersion"></script>
+<script src="/profiles/ust/themes/custom/mtpc/js/initColorPicker.js?v=ersion"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/slick/slick.min.js?v=1.8.1"></script>
+<script src="https://platform-api.sharethis.com/js/sharethis.js#property=5e05ebd3b2e5170012119bfa&amp;product=inline-share-buttons&amp;cms=sop"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/masonry/masonry.pkgd.min.js?v=1.x"></script>
+<script src="/themes/custom/ustcdo/assets/js/mtpc.js?v=1.x"></script>
+<script src="/themes/custom/ustcdo/templates/config/config-header-block/config-header-block.js?tq775f"></script>
+<script src="/libraries/jquery.select2/dist/js/select2.min.js?tq775f"></script>
+<script src="/themes/custom/ustcdo/libraries/gsap/dist/gsap.js?tq775f"></script>
+<script src="/themes/custom/ustcdo/libraries/gsap/dist/all.js?tq775f"></script>
+<script src="/themes/custom/ustcdo/assets/js/theme.js?tq775f"></script>
+
+</body>
+</html>
+
+<!-- END OUTPUT from 'profiles/ust/themes/custom/mtpc/templates/layout/html.html.twig' -->
+

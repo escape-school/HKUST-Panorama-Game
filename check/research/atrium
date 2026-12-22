@@ -1,0 +1,1813 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-197023819-26"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "UA-197023819-26", {"groups":"default","anonymize_ip":true,"page_placeholder":"PLACEHOLDER_page_path","allow_ad_personalization_signals":false});gtag("config", "G-Y8D2F4F2N4", {"groups":"default","page_placeholder":"PLACEHOLDER_page_location","allow_ad_personalization_signals":false});</script>
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link rel="icon" href="/themes/custom/hkust_style_shss/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://shss.hkust.edu.hk/" />
+<link rel="canonical" href="https://shss.hkust.edu.hk/home" />
+<link rel="shortlink" href="https://shss.hkust.edu.hk/node/1" />
+<link href="https://shss.hkust.edu.hk/sites/default/files/hkust_theme_configs/css/styles.css?1797494933" rel="stylesheet" />
+
+    <title>Home | School of Humanities and Social Science : HKUST</title>
+    <link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_layouts/css/hkust_layouts.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/progress.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/ajax-progress.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/align.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/fieldgroup.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/container-inline.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/clearfix.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/details.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/hidden.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/item-list.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/js.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/nowrap.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/position-container.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/reset-appearance.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/resize.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-counter.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-counters.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-general-info.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/tablesort.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/jquery-ui/jquery-ui.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick-theme.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/css/tablesaw.stackonly.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_blocks/css/hkust_blocks.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/filter/filter.caption.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/media/filter.caption.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/views/views.module.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/colorbox/hkust/colorbox_style.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_layouts/layouts/contents/hkust_333333/hkust_333333.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_layouts/layouts/contents/hkust_container/hkust_container.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/hkust_layouts/layouts/contents/hkust_fullwidth/hkust_fullwidth.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/modules/custom/hkust_signature_affiliate/assets/css/index.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/modules/custom/hkust_signature_affiliate/assets/css/footer.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/core/modules/layout_discovery/layouts/onecol/onecol.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/assets/vendor/normalize-css/normalize.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/normalize-fixes.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/contrib/classy/css/components/node.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/progress.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/action-links.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/breadcrumb.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/button.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/collapse-processed.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/container-inline.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/details.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/exposed-filters.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/field.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/form.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/icons.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/inline-form.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/item-list.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/link.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/links.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/menu.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/more-link.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/pager.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabledrag.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tableselect.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tablesort.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabs.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/textarea.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/ui-dialog.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/styles.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/libraries/slick/slick.min.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/libraries/slick/slick-theme.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/css/styles.css?tq6jx7" />
+<link rel="stylesheet" media="print" href="/themes/custom/hkust_style_shss/css/print.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/css/shss_carousel.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/css/styles-shss.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/css/styles-shss-footer.css?tq6jx7" />
+<link rel="stylesheet" media="all" href="/themes/custom/hkust_style_shss/css/left-menu.css?tq6jx7" />
+
+    
+  </head>
+  <body class="path-frontpage page-node-type-landing-page">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="layout-container">
+
+  <header role="banner">
+    <div class="branding">
+      <div class="wrapper">
+          <div class="region region-header">
+    <div id="block-hkustheaderblockaffiliate-2" class="block block-hkust-signature-affiliate block-header-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          <div class="drawer">
+    <div class="drawer-wrapper">
+        <div class="content-wrapper">
+            <div class="content">
+                <div class="more-about">More about HKUST</div>
+                                <div class="row">
+                                            <a href="https://www.ust.hk/news" class="page" target="_blank" rel="noreferrer">University News</a>
+                                            <a href="https://www.ust.hk/academics/list" class="page" target="_blank" rel="noreferrer">Academic Departments A-Z</a>
+                                            <a href="https://www.ust.hk/lifehkust" class="page" target="_blank" rel="noreferrer">Life@HKUST</a>
+                                            <a href="http://library.ust.hk/" class="page" target="_blank" rel="noreferrer">Library</a>
+                        
+                </div>
+                                <div class="row">
+                                            <a href="https://www.ust.hk/map-directions" class="page" target="_blank" rel="noreferrer">Map & Directions</a>
+                                            <a href="https://hkustcareers.ust.hk" class="page" target="_blank" rel="noreferrer">Jobs@HKUST</a>
+                                            <a href="https://facultyprofiles.ust.hk/" class="page" target="_blank" rel="noreferrer">Faculty Profiles</a>
+                                            <a href="https://www.ust.hk/about" class="page" target="_blank" rel="noreferrer">About HKUST</a>
+                        
+                </div>
+                                <!--<div class="row">
+                    <a class="page" href="#" target="_blank">University News</a>
+                    <a class="page" href="#" target="_blank">Academic Departments A-Z</a>
+                    <a class="page" href="#" target="_blank">Life@HKUST</a>
+                    <a class="page" href="#" target="_blank">Library</a>
+                </div>
+                <div class="row">
+                    <a class="page" href="#" target="_blank">Map & Directions</a>
+                    <a class="page" href="#" target="_blank">Jobs@HKUST</a>
+                    <a class="page" href="#" target="_blank">Faculty Profile</a>
+                    <a class="page" href="#" target="_blank">About HKUST</a>
+                </div>-->
+            </div>
+        </div>
+    </div>
+</div>
+<div class="header-data-pc fade-bg  ">
+        <div id="header-desktop">
+        <div class="site-header-content clearfix">
+                        <div class="right">
+                                <div class="drawer-toggle">
+                    <i class="fa fa-chevron-up"></i>
+                </div>
+                <div class="search-font accessibility">
+                    <a class="small-size size-small">A</a>
+                    <a class="normal-size size-normal">A</a>
+                    <a class="large-size size-large">A</a>
+                </div>
+                            </div>
+        </div>
+    </div>
+
+    
+    <div id="main-menu">
+        <div class="main-menu clearfix">
+            <div class="site-profile">
+                <div class="nav-right">
+                                        <ul class="menu-lists"><li class="parent-item"><a href="#" class="has-sub-menu"> About </a><ul class="sub-menu"><li class="sub-item"><a  href="/school/deans-welcome"> Dean’s Welcome </a></li><li class="sub-item"><a  href="/research/index"> Rankings </a></li><li class="sub-item"><a  href="/research/awards_honors"> Awards and Honors </a></li><li class="parent-item"><a href="#" class="has-sub-menu"> People </a><ul class="sub-menu"><li class="sub-item"><a  href="/school/admin"> School Administration </a></li><li class="sub-item"><a  href="/school/honorary_advisor"> Honorary Advisor </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Teaching & Learning </a><ul class="sub-menu"><li class="sub-item"><a  href="/teaching_learning/index"> Teaching Mission Statement </a></li><li class="sub-item"><a  href="/teaching_learning/teaching_award"> Teaching Awards </a></li><li class="sub-item"><a  href="/teaching_learning/scholar"> Y.K. Pao Scholars </a></li></ul></li><li class="sub-item"><a  href="/school/school_advisory-committee"> School Advisory Committee </a></li><li class="sub-item"><a  href="/general/contact"> Contact Us </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Programs </a><ul class="sub-menu"><li class="parent-item"><a href="/ug" class="has-sub-menu"> Undergraduate </a><ul class="sub-menu"><li class="sub-item"><a  href="/ug/major/gcs"> BSc in Global China Studies </a></li><li class="sub-item"><a  href="/ug/major/qsa"> BSc in Quantitative Social Analysis </a></li><li class="sub-item"><a  href="http://uce.ust.hk/"> Common Core Curriculum </a></li><li class="sub-item"><a  href="/ug"> Minor Programs </a></li><li class="sub-item"><a  href="/global_experience/index"> Exchange </a></li><li class="sub-item"><a  href="/ug/internship"> Internship </a></li><li class="sub-item"><a  href="/career_development/home"> Career Development </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Research Postgraduate </a><ul class="sub-menu"><li class="sub-item"><a  href="https://huma.hkust.edu.hk/teaching/pg/mphil"> MPhil in Humanities </a></li><li class="sub-item"><a  href="https://sosc.hkust.edu.hk/teaching_learning/mphil_social_science/"> MPhil in Social Science </a></li><li class="sub-item"><a  href="https://huma.hkust.edu.hk/teaching/pg/phd"> PhD in Humanities </a></li><li class="sub-item"><a  href="https://sosc.hkust.edu.hk/teaching_learning/phd_social_science/"> PhD in Social Science </a></li></ul></li><li class="parent-item"><a href="/tpg" class="has-sub-menu"> Taught Postgraduate </a><ul class="sub-menu"><li class="sub-item"><a  href="/tpg/ccma/index"> Master of Arts in Chinese Culture </a></li><li class="sub-item"><a  href="/tpg/maile/index"> Master of Arts in International Language Education </a></li><li class="sub-item"><a  href="/tpg/mass/index"> Master of Arts in Social Science </a></li><li class="sub-item"><a  href="/tpg/mgcs/index"> Master of Science in Global China Studies </a></li></ul></li><li class="parent-item"><a href="/global_experience/exchange_in" class="has-sub-menu"> Global Experience </a><ul class="sub-menu"><li class="sub-item"><a  href="/global_experience/index"> Global Partners </a></li><li class="sub-item"><a  href="/global_experience/exchange_in_overview"> Inbound Exchange </a></li><li class="sub-item"><a  href="/global_experience/exchange_out"> Outbound Exchange </a></li><li class="sub-item"><a  href="/global_experience/faculty_program"> Faculty Program at National Humanities Center  </a></li><li class="sub-item"><a  href="/global_experience/faculty_visiting_scholar_program"> Faculty H.Y.I Visiting Scholar Program </a></li><li class="sub-item"><a  href="/global_experience/dual-bachelors-degree"> Dual Bachelors Degree </a></li><li class="sub-item"><a  href="/global_experience/international_alliance"> International Alliance </a></li></ul></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Divisions & Centers </a><ul class="sub-menu"><li class="parent-item"><a href="#" class="has-sub-menu"> Divisions </a><ul class="sub-menu"><li class="sub-item"><a  href="/divisions/index"> Division of Humanities </a></li><li class="sub-item"><a  href="/divisions/social_science"> Division of Social Science </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Center </a><ul class="sub-menu"><li class="sub-item"><a  href="https://cle.hkust.edu.hk"> Center for Language Education </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Research Centers </a><ul class="sub-menu"><li class="sub-item"><a  href="https://clct.hkust.edu.hk"> Center for Language, Cognition, and Technology </a></li><li class="sub-item"><a  href="https://schina.hkust.edu.hk"> The South China Research Center </a></li><li class="sub-item"><a  href="https://globalchinacenter.hkust.edu.hk/"> The Global China Center </a></li></ul></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Research </a><ul class="sub-menu"><li class="sub-item"><a  href="/research/awards_grants"> Research Grants </a></li><li class="sub-item"><a  href="/research/awards_student_awards"> HKPFS Awardees </a></li><li class="sub-item"><a  href="/publications"> Publications </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> Creative Arts </a><ul class="sub-menu"><li class="sub-item"><a  href="/music_arts/index"> Introduction </a></li><li class="sub-item"><a  href="/music_arts/people"> People </a></li><li class="sub-item"><a  href="https://cosmopolisfestival.hkust.edu.hk/">  Cosmopolis Festival </a></li><li class="sub-item"><a  href="https://samusical.hkust.edu.hk/"> Community Musical </a></li><li class="sub-item"><a  href="https://creativewriting.hkust.edu.hk/"> Literature Events </a></li></ul></li><li class="parent-item"><a href="#" class="has-sub-menu"> News & Events </a><ul class="sub-menu"><li class="sub-item"><a  href="/news"> News </a></li><li class="sub-item"><a  href="/events"> Events & Seminars </a></li><li class="sub-item"><a  href="/school/newsletters"> Newsletters </a></li><li class="sub-item"><a  href="/public_media/index"> Media Releases </a></li><li class="sub-item"><a  href="/video_gallery"> Video Gallery </a></li></ul></li></ul>
+                                                                                <a href="#" class="search" name="search"><i class="fa fa-search" aria-hidden="true"></i><i class="fa fa-times" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                                    </div>
+                <div class="site-info">
+                    <div class="site-logo">
+                        <a href="https://www.ust.hk" target="_blank" rel="noreferrer">
+                            <span class="visually-hidden">HKUST</span>
+                            <span class="logo-normal">HKUST</span>
+                            <span class="logo-white">HKUST</span>
+                        </a>
+                    </div>
+                                        <div class="school-name">
+                                                    <a class="with-dept-logo" href="https://shss.hkust.edu.hk/">
+                                <img src="https://shss.hkust.edu.hk/sites/default/files/images/SHSS_1.png" alt="School of Humanities and Social Science" width="0" height="0"> 
+                            </a>
+                                            </div>
+                        
+                </div>
+            </div>
+                        <div class="menu">
+                            </div>
+                    </div>
+    </div>
+</div>
+
+<div class="header-data-mobile fade-bg clearfix">
+    <div class="content clearfix">
+        <div class="site-profile-wrapper">
+            <div class="site-profile-content">
+                <div id="header-mobile">
+                    <div class="site-header-content clearfix">
+                        <div class="search">
+                                                        <div class="drawer-toggle">
+                                <i class="fa fa-chevron-up"></i>
+                            </div>
+                            <div class="search-font accessibility">
+                                                                                                                                                                <a href="#" class="search" name="search"><i class="fa fa-search" aria-hidden="true"></i><i class="fa fa-times" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="site-profile">
+                    <div class="site-info">
+                        <div class="site-logo">
+                            <a href="https://www.ust.hk" rel="noreferrer">
+                                <span class="visually-hidden">HKUST</span>
+                                <span class="logo-normal">HKUST</span>
+                                <span class="logo-white">HKUST</span>
+                            </a>
+                        </div>
+                                                <div class="school-name">
+                                                            <a class="with-dept-logo" href="https://shss.hkust.edu.hk/">
+                                    <img src="https://shss.hkust.edu.hk/sites/default/files/images/SHSS_1.png" alt="School of Humanities and Social Science" width="0" height="0"> 
+                                </a>
+                                                    </div>
+                                            </div>
+                    <div class="responsive-menu-toggle">
+                        <a class="menus-bar" href="#" name="menus-bar">
+                            <i class="fa fa-bars" aria-hidden="true"></i>
+                            <span class="visually-hidden">Menu</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="responsive-menu-wrapper">
+            <div class="responsive-menu">
+                <div class="scrollable-wrapper mCustomScrollbar">
+                    <ul class="menu-lists">
+                        <li><a class="parent-item has-sub-menu" href="#"> About<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/school/deans-welcome"> Dean’s Welcome </a></li><li><a class="sub-item" href="/research/index"> Rankings </a></li><li><a class="sub-item" href="/research/awards_honors"> Awards and Honors </a></li><li><a class="parent-item has-sub-menu" href="#"> People<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/school/admin"> School Administration </a></li><li><a class="sub-item" href="/school/honorary_advisor"> Honorary Advisor </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Teaching & Learning<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/teaching_learning/index"> Teaching Mission Statement </a></li><li><a class="sub-item" href="/teaching_learning/teaching_award"> Teaching Awards </a></li><li><a class="sub-item" href="/teaching_learning/scholar"> Y.K. Pao Scholars </a></li></ul></li><li><a class="sub-item" href="/school/school_advisory-committee"> School Advisory Committee </a></li><li><a class="sub-item" href="/general/contact"> Contact Us </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Programs<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="parent-item has-sub-menu" href="/ug"> Undergraduate<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/ug/major/gcs"> BSc in Global China Studies </a></li><li><a class="sub-item" href="/ug/major/qsa"> BSc in Quantitative Social Analysis </a></li><li><a class="sub-item" href="http://uce.ust.hk/"> Common Core Curriculum </a></li><li><a class="sub-item" href="/ug"> Minor Programs </a></li><li><a class="sub-item" href="/global_experience/index"> Exchange </a></li><li><a class="sub-item" href="/ug/internship"> Internship </a></li><li><a class="sub-item" href="/career_development/home"> Career Development </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Research Postgraduate<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="https://huma.hkust.edu.hk/teaching/pg/mphil"> MPhil in Humanities </a></li><li><a class="sub-item" href="https://sosc.hkust.edu.hk/teaching_learning/mphil_social_science/"> MPhil in Social Science </a></li><li><a class="sub-item" href="https://huma.hkust.edu.hk/teaching/pg/phd"> PhD in Humanities </a></li><li><a class="sub-item" href="https://sosc.hkust.edu.hk/teaching_learning/phd_social_science/"> PhD in Social Science </a></li></ul></li><li><a class="parent-item has-sub-menu" href="/tpg"> Taught Postgraduate<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/tpg/ccma/index"> Master of Arts in Chinese Culture </a></li><li><a class="sub-item" href="/tpg/maile/index"> Master of Arts in International Language Education </a></li><li><a class="sub-item" href="/tpg/mass/index"> Master of Arts in Social Science </a></li><li><a class="sub-item" href="/tpg/mgcs/index"> Master of Science in Global China Studies </a></li></ul></li><li><a class="parent-item has-sub-menu" href="/global_experience/exchange_in"> Global Experience<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/global_experience/index"> Global Partners </a></li><li><a class="sub-item" href="/global_experience/exchange_in_overview"> Inbound Exchange </a></li><li><a class="sub-item" href="/global_experience/exchange_out"> Outbound Exchange </a></li><li><a class="sub-item" href="/global_experience/faculty_program"> Faculty Program at National Humanities Center  </a></li><li><a class="sub-item" href="/global_experience/faculty_visiting_scholar_program"> Faculty H.Y.I Visiting Scholar Program </a></li><li><a class="sub-item" href="/global_experience/dual-bachelors-degree"> Dual Bachelors Degree </a></li><li><a class="sub-item" href="/global_experience/international_alliance"> International Alliance </a></li></ul></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Divisions & Centers<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="parent-item has-sub-menu" href="#"> Divisions<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/divisions/index"> Division of Humanities </a></li><li><a class="sub-item" href="/divisions/social_science"> Division of Social Science </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Center<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="https://cle.hkust.edu.hk"> Center for Language Education </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Research Centers<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="https://clct.hkust.edu.hk"> Center for Language, Cognition, and Technology </a></li><li><a class="sub-item" href="https://schina.hkust.edu.hk"> The South China Research Center </a></li><li><a class="sub-item" href="https://globalchinacenter.hkust.edu.hk/"> The Global China Center </a></li></ul></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Research<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/research/awards_grants"> Research Grants </a></li><li><a class="sub-item" href="/research/awards_student_awards"> HKPFS Awardees </a></li><li><a class="sub-item" href="/publications"> Publications </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> Creative Arts<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/music_arts/index"> Introduction </a></li><li><a class="sub-item" href="/music_arts/people"> People </a></li><li><a class="sub-item" href="https://cosmopolisfestival.hkust.edu.hk/">  Cosmopolis Festival </a></li><li><a class="sub-item" href="https://samusical.hkust.edu.hk/"> Community Musical </a></li><li><a class="sub-item" href="https://creativewriting.hkust.edu.hk/"> Literature Events </a></li></ul></li><li><a class="parent-item has-sub-menu" href="#"> News & Events<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/news"> News </a></li><li><a class="sub-item" href="/events"> Events & Seminars </a></li><li><a class="sub-item" href="/school/newsletters"> Newsletters </a></li><li><a class="sub-item" href="/public_media/index"> Media Releases </a></li><li><a class="sub-item" href="/video_gallery"> Video Gallery </a></li></ul></li>
+                        <li class="top-menu-normal">&nbsp;</li>
+                        
+                        
+                                                <!--<li class="top-menu-normal">
+                            <a href="#">Visit</a>
+                            <a href="#">Giving</a>
+                            <a href="#">Alumni</a>
+                            <a href="#">Events</a>
+                        </li>-->
+
+                                                                        <div class="tools clearfix">
+                                                    </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="search-layer">
+    <div class="search-layer-wrapper">
+        <form class="hkust-signature-affiliate-search-form" data-drupal-selector="hkust-signature-affiliate-search-form" action="/" method="post" id="hkust-signature-affiliate-search-form" accept-charset="UTF-8">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keywords form-item-keywords form-no-label">
+        <input data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="60" maxlength="128" placeholder="Enter your search terms" class="form-text" />
+
+        </div>
+<input autocomplete="off" data-drupal-selector="form-b6bmf-dbwr5f9bfzorcgbxg6kz-v01-8wj-ii-hz3yy" type="hidden" name="form_build_id" value="form-b6BmF-dBWr5F9BfZoRcGbXg6kz-v01-8WJ-II-hZ3YY" />
+<input data-drupal-selector="edit-hkust-signature-affiliate-search-form" type="hidden" name="form_id" value="hkust_signature_affiliate_search_form" />
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Search" class="button js-form-submit form-submit" />
+</div>
+
+</form>
+
+    </div>
+    <div class="search-layer-overlay"></div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+        <div class="region-split region-header page-container">
+          <div class="col">
+          
+          </div>
+          <div class="col">
+          
+          </div>
+        </div>
+      </div>
+    </div>
+    
+      </header>
+
+  
+
+  
+
+  
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>
+    
+    <div class="layout-content">
+      
+          
+  <div class="region region-content fixed-width">
+    <div data-drupal-messages-fallback class="hidden"></div>
+<article data-history-node-id="1" class="node node--type-landing-page node--promoted node--view-mode-full">
+
+  
+    
+
+  
+  <div class="node__content">
+      <div class="layout layout--hkust-onecol layout--hkust-fullwidth">
+          <div >
+      <div  class="layout__region layout__region--content">
+        <div class="block block-hkust-blocks block-hkust-slideshow">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+<div class="hkust-slideshow-with-description single-mode description-overlay" data-slidestoshow="1" data-slidestoscroll="1" data-autoplay="1" data-autoplayspeed="4000" data-center-slide="0" data-fade="0" data-variable-width="0" data-description-position="bottom" data-description-overlay>
+  <div class="wrapper">
+    <div class="slideshow-wrapper">
+            <div class="field__items slide-1">
+        <div class="field__item">
+                                  <div class="field--name-field-slideshow-image" style="background-image: url(https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/IMG_0213_cropped.jpg?itok=eeDLT5aB);">
+                                <img src="https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/IMG_0213_cropped.jpg?itok=eeDLT5aB">
+                            </div>
+            <div class="field--name-field-slideshow-description">
+              <h3 class="text-align-center">HKUST's Social Sciences &amp; Management ranks No.3 in Hong Kong and No.9 in Asia</h3>
+
+<h3 class="text-align-center">in QS World University Rankings by Subject 2026</h3>
+
+<p>&nbsp;</p>
+
+            </div>
+                              </div>
+      </div>
+            <div class="field__items slide-2">
+        <div class="field__item">
+                                  <div class="field--name-field-slideshow-image" style="background-image: url(https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/music_banner_for_front_page_from_facebook.jpg?itok=TCy2ILjm);">
+                                <img src="https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/music_banner_for_front_page_from_facebook.jpg?itok=TCy2ILjm">
+                            </div>
+            <div class="field--name-field-slideshow-description">
+              <h3 class="text-align-center">Creative Arts Education in Music</h3>
+
+<p>&nbsp;</p>
+
+            </div>
+                              </div>
+      </div>
+            <div class="field__items slide-3">
+        <div class="field__item">
+                                  <div class="field--name-field-slideshow-image" style="background-image: url(https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/3.jpg?itok=0t1LpWqJ);">
+                                <img src="https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/3.jpg?itok=0t1LpWqJ">
+                            </div>
+            <div class="field--name-field-slideshow-description">
+              <h2 class="text-align-center">First Asian MOOC</h2>
+
+<h3 class="text-align-center">Hong Kong MOOC Draws Students from Around the World</h3>
+
+<p>&nbsp;</p>
+
+            </div>
+                              </div>
+      </div>
+            <div class="field__items slide-4">
+        <div class="field__item">
+                                  <div class="field--name-field-slideshow-image" style="background-image: url(https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/2.jpg?itok=S5snGlVb);">
+                                <img src="https://shss.hkust.edu.hk/sites/default/files/styles/1920x830/public/slideshow_images/2.jpg?itok=S5snGlVb">
+                            </div>
+            <div class="field--name-field-slideshow-description">
+              <h2 class="text-align-center">Research Centers</h2>
+
+<h3 class="text-align-center">Our School is committed to carrying out high quality research, with a strong emphasis on China-related studies.</h3>
+
+<p>&nbsp;</p>
+
+            </div>
+                              </div>
+      </div>
+          </div>
+  </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+  </div>
+  <div class="layout layout--hkust-onecol layout--hkust-container">
+    <div class="page-container row">
+      <div class="wrapper">
+        <div  class="layout__region layout__region--content col-md-12">
+          <div class="views-element-container block block-views block-views-blocknews-block-4">
+  <div class="wrapper">
+  
+      <h3>News</h3>
+    
+  <div class="block-body " >
+          <div><div class="view view-news view-id-news view-display-id-block_4 js-view-dom-id-bcaa59a20789cd4865bda7ffedd884bda6d5c207eaa091e8732a9a6cf65b5672">
+  
+    
+      
+      <div class="view-content">
+      	<div id="shss-news-carousel-primary" class="shss-news-carousel shss-news-carousel-fade">
+		<div class="shss-news-carousel-inner">
+						  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-wenjuan-zheng-awarded-2026-editors-prize-best-scholarly-paper"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-12/Wenjuan%201.png?itok=gjAotlma" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-wenjuan-zheng-awarded-2026-editors-prize-best-scholarly-paper">Prof. Wenjuan ZHENG Awarded the 2026 Editors&#039; Prize for Best Scholarly…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-daisy-dus-chinese-animation-multiplicities-motion-wins-prestigious-book-award"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-12/Templates%20-%202026-12-03T094456.507.png?itok=PvaKkp4p" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-daisy-dus-chinese-animation-multiplicities-motion-wins-prestigious-book-award">Prof. Daisy Du’s Chinese Animation: Multiplicities in Motion Wins Prestigious…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/hkust-signs-letter-intent-tsung-dao-lee-education-and-science-foundation-and-joins-tsung-dao"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-12/Templates%20%286%29.png?itok=ZO7Y3lqC" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/hkust-signs-letter-intent-tsung-dao-lee-education-and-science-foundation-and-joins-tsung-dao">HKUST Signs Letter of Intent with Tsung-Dao Lee Education and Science…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-stuart-gietel-basten-received-recognition-hkust-faculty-recognition-ceremony-2026"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-12/Templates%20%285%29.png?itok=FI7EgGKX" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-stuart-gietel-basten-received-recognition-hkust-faculty-recognition-ceremony-2026">Prof. Stuart GIETEL BASTEN Received Recognition at HKUST Faculty Recognition…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-yifan-shen-has-received-asian-population-associations-emerging-scholar-award-2026"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-12/Templates%20-%202026-12-01T091946.412.png?itok=8oHfNrXh" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-yifan-shen-has-received-asian-population-associations-emerging-scholar-award-2026">Prof. Yifan Shen has received the Asian Population Association&#039;s Emerging…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/bringing-shss-research-public-engaging-weekend-hkust-35a-impact-fiesta"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/01_0.JPEG?itok=SJc2V4_A" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/bringing-shss-research-public-engaging-weekend-hkust-35a-impact-fiesta">Bringing SHSS Research to the Public: An Engaging Weekend at the HKUST 35A…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-stuart-gietel-basten-was-interviewed-cgtn-world"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Stuart.png?itok=1ieO5nuq" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-stuart-gietel-basten-was-interviewed-cgtn-world">Prof. Stuart Gietel-Basten was interviewed by CGTN World</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/hkust-hosts-forum-marking-30-years-putonghua-shuiping-ceshi-hong-kong"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Photo%201_6.jpg?itok=VpJwM553" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/hkust-hosts-forum-marking-30-years-putonghua-shuiping-ceshi-hong-kong">HKUST Hosts Forum Marking 30 Years of Putonghua Shuiping Ceshi in Hong Kong</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/dr-steve-ma-has-been-appointed-ministry-education-drafter-national-language-standard-ai"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Steve%20Ma_0.png?itok=Xwtuu01k" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/dr-steve-ma-has-been-appointed-ministry-education-drafter-national-language-standard-ai">Dr. Steve Ma has been appointed by the Ministry of Education as a Drafter for…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-jiaxin-shi-has-published-paper-duke-university-press-journal-demography"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Jiaxin%20Shi.png?itok=5BbVSbmj" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-jiaxin-shi-has-published-paper-duke-university-press-journal-demography">Prof. Jiaxin Shi has published a paper in the Duke University Press journal…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/prof-jenny-hung-was-interviewed-abc-radio-national"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Templates%20-%202026-11-16T143834.186.png?itok=IgnlcjhI" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/prof-jenny-hung-was-interviewed-abc-radio-national">Prof. Jenny Hung was interviewed in ABC Radio National</a>
+</div>
+</div>
+</div>
+			 </div>
+			 			  			  <div class="col-md-3 views-row">
+				<div class="details-wrapper">
+<div class="image">
+
+
+<figure role="group">
+  <a href="/news/article-ai-marking-assistants-future-assessment-or-not-fit-purpose-aditi-jhaveri-and-eunice"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Templates%20-%202026-11-12.png?itok=76qzQsN8" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+</div>
+<div class="details">
+<div class="category">
+<a href="/news/category/news" hreflang="en">News</a>
+</div>
+<div class="views-field-title">
+<a href="/news/article-ai-marking-assistants-future-assessment-or-not-fit-purpose-aditi-jhaveri-and-eunice">The article, &quot;AI Marking Assistants: The Future of Assessment or Not Fit…</a>
+</div>
+</div>
+</div>
+			 </div>
+			 	  </div>
+  </div>
+    </div>
+  
+          </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="layout layout--hkust-onecol layout--hkust-container">
+    <div class="page-container row">
+      <div class="wrapper">
+        <div  class="layout__region layout__region--content col-md-12">
+          <div class="views-element-container block block-views block-views-blockevents-block-2">
+  <div class="wrapper">
+  
+      <h3>Events</h3>
+    
+  <div class="block-body " >
+          <div><div class="event-summary event-colors view view-events view-id-events view-display-id-block_2 js-view-dom-id-1ed94ef1375e749f24584633cc0ef47735ebd501812616c0cfccb59d49d48b3c">
+  
+    
+      
+      <div class="view-content">
+      	<div id="shss-events-carousel-primary" class="shss-events-carousel shss-events-carousel-fade">
+		<div class="shss-events-carousel-inner">
+						  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/huma-seminar-buddhist-wrong-views-frustrated-preferences-and-doxastic-wronging">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Szymon%20Bogacz%27s%20seminar_v1.jpg?itok=XfzMsPmn" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Dec</div><div class="d">14</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/huma-seminar-buddhist-wrong-views-frustrated-preferences-and-doxastic-wronging">HUMA Seminar - Buddhist Wrong Views, Frustrated Preferences, and Doxastic…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-623 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/animation-thinks-story-media-entanglements-china">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Animation%20Thinks.png?itok=sjhRbIHe" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Dec</div><div class="d">1</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar, Lecture, Talk</div>
+        <div class="title"><a href="/events/animation-thinks-story-media-entanglements-china">Animation Thinks: A Story of Media Entanglements in China</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/sosc-seminar-two-person-occupations-and-gender-economic-inequality">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/20261130%20Seminar%20Poster.png?itok=OURYqVvP" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">30</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/sosc-seminar-two-person-occupations-and-gender-economic-inequality">SOSC Seminar - Two-Person Occupations and Gender Economic Inequality</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/huma-seminar-eastward-shift-economic-center-gravity-ming-and-qing-times">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Prof%20Ni%20Yuping%27s%20seminar_v3.jpg?itok=Ldh2Ext3" width="910" height="560" alt="poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">27</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/huma-seminar-eastward-shift-economic-center-gravity-ming-and-qing-times">HUMA Seminar - The Eastward Shift of the Economic Center of Gravity in Ming and…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-576 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/digital-and-interdisciplinary-humanities-workshop-vi">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-10/Public%20Lecture%202_0.png?itok=06HNhAbT" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">27</div></div></div>
+    <div class="det-right">
+        <div class="category">Public Lecture</div>
+        <div class="title"><a href="/events/digital-and-interdisciplinary-humanities-workshop-vi">Digital and Interdisciplinary Humanities Workshop VI</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/sosc-seminar-office-oversight-career-capped-elites-and-legislative-capacity">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/20261125%20Seminar%20Poster.png?itok=BOSQMthz" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">25</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/sosc-seminar-office-oversight-career-capped-elites-and-legislative-capacity">SOSC Seminar - From Office to Oversight: Career-Capped Elites and Legislative…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/huma-seminar-darwin-middle-kingdom-china-west-and-rise-ecological-consciousness">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Prof%20Christopher%20K.%20Tong%27s%20seminar_v1.jpg?itok=si8ytEQK" width="910" height="560" alt="poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">23</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/huma-seminar-darwin-middle-kingdom-china-west-and-rise-ecological-consciousness">HUMA Seminar - Darwin in the Middle Kingdom: China, the West, and the Rise of…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/huma-seminar-role-dialect-experience-processing-regionally-accented-mandarin">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Prof%20Li%20Aini%27s%20seminar_v2.jpg?itok=3s4A24YZ" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">19</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/huma-seminar-role-dialect-experience-processing-regionally-accented-mandarin">HUMA Seminar - The Role of Dialect Experience in Processing Regionally Accented…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/sosc-seminar-origins-concepts-what-infants-and-preschoolers-can-tell-us-about-cognition">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/20261116%20Seminar%20Poster.png?itok=HDh_DTwA" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">16</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/sosc-seminar-origins-concepts-what-infants-and-preschoolers-can-tell-us-about-cognition">SOSC Seminar - Origins of Concepts: What Infants and Preschoolers Can Tell Us…</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-618 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/art-movie-screening-and-sharing-kusama-infinity">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-10/Nov13.jpg?itok=vou5q-ak" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">13</div></div></div>
+    <div class="det-right">
+        <div class="category">Exhibition, Fair</div>
+        <div class="title"><a href="/events/art-movie-screening-and-sharing-kusama-infinity">Art Movie Screening and Sharing - KUSAMA-INFINITY</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/governing-memory-engine-history-ai-through-its-governance">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-10/CEFC_Seminar_School_Calendar.jpeg?itok=eIdj0z0p" width="910" height="560" alt="Poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">13</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/governing-memory-engine-history-ai-through-its-governance">Governing the Memory Engine: A History of AI through its Governance</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 			  			  <div class="col-md-3 event-category-id-572 views-row">
+				<div class="views-field views-field-nothing details-wrapper has-border"><span class="field-content"><div class="details-wrapper">
+<div class="image"><a href="/events/huma-seminar-suoweixiangnuduoqingchucizhongdexiangshenyuqinshihuangdezunshunyixiang">
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-11/Dr%20Wang%20Di%27s%20seminar_v4.jpg?itok=murDbLHD" width="910" height="560" alt="poster" class="image-style-heading-4-image" />
+
+
+</figure></a></div>
+<div class="details">
+    <div class="dates"><div class="date"><div class="m">Nov</div><div class="d">12</div></div></div>
+    <div class="det-right">
+        <div class="category">Seminar</div>
+        <div class="title"><a href="/events/huma-seminar-suoweixiangnuduoqingchucizhongdexiangshenyuqinshihuangdezunshunyixiang">HUMA Seminar - 所謂“湘女多情”：《楚辭》中的湘神與秦始皇的尊舜抑湘</a></div>
+    </div>
+</div>
+</div></span></div>
+			 </div>
+			 	  </div>
+  </div>
+
+
+    </div>
+  
+          </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="layout layout--hkust-onecol layout--hkust-container">
+    <div class="page-container row">
+      <div class="wrapper">
+        <div  class="layout__region layout__region--content col-md-12">
+          <div class="views-element-container block block-views block-views-blockshss-media-channel-shss-media-homepage-block">
+  <div class="wrapper">
+  
+      <h3>Media</h3>
+    
+  <div class="block-body " >
+          <div><div class="view view-shss-media-channel view-id-shss_media_channel view-display-id-shss_media_homepage_block js-view-dom-id-8190c972ea1815fac3f7e947b7b571ca2257b92aec61359f26493d632bd54cb4">
+  
+    
+      
+      <div class="view-content">
+      	<div id="shss-media-carousel-primary" class="shss-media-carousel shss-media-carousel-fade">
+		<div class="shss-media-carousel-inner">
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://hkustprovost.hkust.edu.hk/star-faculty-professor-jin-wang" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-07/Screenshot%202026-07-20%20121707.png?itok=bSTXoNkH" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://hkustprovost.hkust.edu.hk/star-faculty-professor-jin-wang" target="_blank">
+        Star Faculty - Professor Jin Wang
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://hkustprovost.hkust.edu.hk/star-faculty-professor-xiaolu-ma" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-07/Screenshot%202026-07-20%20121104.png?itok=wAH2fyLK" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://hkustprovost.hkust.edu.hk/star-faculty-professor-xiaolu-ma" target="_blank">
+        Star Faculty - Professor Xiaolu Ma
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://shss.hkust.edu.hk/news/psymatters-2026" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2026-07/Screenshot%202026-07-15%20145839.png?itok=B_cfaY9v" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://shss.hkust.edu.hk/news/psymatters-2026" target="_blank">
+        PsyMatters 2026
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://www.youtube.com/watch?v=JRsTpel--Wg" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2025-12/Image%204-12-2025%20at%207.43%E2%80%AFPM.jpeg?itok=fwTwr_C6" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://www.youtube.com/watch?v=JRsTpel--Wg" target="_blank">
+        HKUST Honorary Doctorate Recipient Dr. LIU Cixin Acceptance Speech
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  
+
+<figure role="group">
+  <a href="/node/1063"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2025-03/IAS%20Program%20on%20Chinese%20Creative%20Writing%20%E4%B8%AD%E5%9C%8B%E6%96%87%E5%AD%B8%E5%89%B5%E4%BD%9C%E7%A0%94%E7%A9%B6%E5%B0%88%E9%A1%8C.png?itok=0QLUyiFV" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="/node/1063" hreflang="en">IAS Program on Chinese Creative Writing 中國文學創作研究專題 花樣年華：我們在美國的歲月 李歐梵教授  許子東教授</a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://videochannel.ust.hk/watch?video=FF7FE2B08CBDF91E" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2025-03/Prof.%20Wu.jpg?itok=ap2lZiNS" width="910" height="560" alt="Prof. Wu" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://videochannel.ust.hk/watch?video=FF7FE2B08CBDF91E" target="_blank">
+        Star Faculty - Professor Shengqing Wu
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://videochannel.ust.hk/Watch?video=455AD917EC68CE8C" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2024-08/IAS%20Program%20on%20Chinese%20Creative%20Writing%20%E4%B8%AD%E5%9C%8B%E6%96%87%E5%AD%B8%E5%89%B5%E4%BD%9C%E7%A0%94%E7%A9%B6%E5%B0%88%E9%A1%8C.png?itok=RTj9ImW7" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://videochannel.ust.hk/Watch?video=455AD917EC68CE8C" target="_blank">
+        IAS Program on Chinese Creative Writing 中國文學創作研究專題 發光的房間 駱以軍
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://www.youtube.com/watch?v=VC5r4eZgfnU" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2022-04/image005.jpg?itok=1ZSQFrWd" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://www.youtube.com/watch?v=VC5r4eZgfnU" target="_blank">
+        SHSS School Video 關於科大人文社會科學學院
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  <a href="https://www.youtube.com/watch?v=63VLgM6Sgv8" target="_blank">
+    
+
+<figure role="group">
+  <img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2024-08/IMAGE%2001.jpeg?itok=cUyB5qpQ" width="910" height="560" alt="HKUST 31st Congregation– Speech by Tan Sri Dato’ Seri Michelle YEOH Choo-Kheng, Doctor of Humanities" class="image-style-heading-4-image" />
+
+
+</figure>
+  </a>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="https://www.youtube.com/watch?v=63VLgM6Sgv8" target="_blank">
+        HKUST 31st Congregation– Speech by Tan Sri Dato’ Seri Michelle YEOH Choo-Kheng, Doctor of Humanities
+      </a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  
+
+<figure role="group">
+  <a href="/blog/media/%E8%A7%80%E5%8F%A4%E8%AD%98%E4%BB%8A-%E6%AD%B7%E4%BB%A3%E5%8D%B0%E7%AB%A0%E5%8F%8A%E5%8D%B0%E8%AD%9C%E5%B1%95"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2024-08/%E6%BC%A2%E5%8D%B0%E4%B9%8B%E7%BE%8E.png?itok=x0HFpVMK" width="910" height="560" alt="" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="/blog/media/%E8%A7%80%E5%8F%A4%E8%AD%98%E4%BB%8A-%E6%AD%B7%E4%BB%A3%E5%8D%B0%E7%AB%A0%E5%8F%8A%E5%8D%B0%E8%AD%9C%E5%B1%95" hreflang="en">觀古識今 — 歷代印章及印譜展 講座: 漢印之美</a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+								<div class="col-md-3 views-row">
+				<div class="wrapper">
+					<div class="details-wrapper">
+  <div class="image">
+  
+
+<figure role="group">
+  <a href="/blog/media/%E6%8B%93%E9%82%8A%E6%AC%BE%E5%8F%8A%E9%88%90%E5%8D%B0%E7%A4%BA%E7%AF%84%E8%AC%9B%E5%BA%A7"><img loading="lazy" src="/sites/default/files/styles/heading_4_image/public/2024-08/%E6%8B%93%E9%82%8A%E6%AC%BE%E5%8F%8A%E9%88%90%E5%8D%B0%E7%A4%BA%E7%AF%84%E8%AC%9B%E5%BA%A7.png?itok=pYsMQLVL" width="910" height="560" alt="拓邊款及鈐印示範講座" class="image-style-heading-4-image" />
+
+</a>
+</figure>
+  </div>
+  <div class="details">
+    <div class="views-field-title">
+      <a href="/blog/media/%E6%8B%93%E9%82%8A%E6%AC%BE%E5%8F%8A%E9%88%90%E5%8D%B0%E7%A4%BA%E7%AF%84%E8%AC%9B%E5%BA%A7" hreflang="en">觀古識今 — 歷代印章及印譜展 拓邊款及鈐印示範講座</a>
+    </div>
+  </div>
+</div>
+
+				</div>
+			</div>
+			  </div>
+  </div>		
+    </div>
+  
+          </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+</article>
+
+  </div>
+
+    </div>	
+    
+    
+    
+  </main>
+
+    
+  <footer role="contentinfo">
+    <div class="wrapper">
+      
+
+  <div class="region region-footer">
+    <div id="block-hkust-style-shss-cssfor35a" class="block block-block-content block-block-content333855f5-251c-4777-beda-97d471072941">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+            <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      <div class="block block-layout-builder block-field-blockblock-contentbasicbody">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><div style="display:none">
+<style type="text/css">.header-data-pc .site-logo span.logo-normal,
+.header-data-mobile .site-logo span.logo-normal {
+  background-image: url(/sites/default/files/hkust_logo_35A_b.png) !important; 
+}
+
+.header-data-pc .site-logo a,
+.header-data-mobile .site-logo a,
+.header-data-pc .site-logo span.logo-normal,
+.header-data-mobile .site-logo span.logo-normal,
+.header-data-pc .site-logo span.logo-white,
+.header-data-mobile .site-logo span.logo-white {
+  background-size: 100% auto !important;
+}
+</style>
+</div>
+</div>
+      
+      </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+      </div>
+  </div>
+</div>
+<div id="block-hkust-style-shss-footermenu" class="block block-block-content block-block-content50c521e5-b40f-4db6-b882-fb87e30b5c0e">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+            <div class="layout layout--onecol">
+    <div >
+      
+    </div>
+  </div>
+  <div class="shss-footer-menu layout layout--hkust-onecol layout--hkust-333333">
+    <div class="page-container row">
+        <div class="wrapper">
+          <div  class="layout__region layout__region--first col-md-4">
+            <nav role="navigation" aria-labelledby="-menu" class="block block-menu navigation menu--footer">
+            
+  <h2 class="visually-hidden" id="-menu">Footer</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-icon menu-icon-35 menu-item menu-item--expanded">
+        <span>Divisions &amp; Centers</span>
+                                <ul class="menu">
+                    <li class="menu-icon menu-icon-42 menu-item">
+        <a href="https://huma.ust.hk/">Division of Humanities</a>
+              </li>
+                <li class="menu-icon menu-icon-43 menu-item">
+        <a href="https://sosc.hkust.edu.hk/">Division of Social Science</a>
+              </li>
+                <li class="menu-icon menu-icon-92 menu-item">
+        <a href="https://cle.hkust.edu.hk/">Center for Language Education</a>
+              </li>
+                <li class="menu-icon menu-icon-94 menu-item">
+        <a href="https://clct.hkust.edu.hk/">Center for Language, Cognition, and Technology</a>
+              </li>
+                <li class="menu-icon menu-icon-95 menu-item">
+        <a href="https://schina.hkust.edu.hk/">The South China Research Center</a>
+              </li>
+                <li class="menu-icon menu-icon-96 menu-item">
+        <a href="https://globalchinacenter.hkust.edu.hk/">The Global China Center</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+          </div>
+          <div  class="layout__region layout__region--second col-md-4">
+            <nav role="navigation" aria-labelledby="-menu" class="block block-menu navigation menu--footer">
+            
+  <h2 class="visually-hidden" id="-menu">Footer</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-icon menu-icon-36 menu-item menu-item--expanded">
+        <span>Information For</span>
+                                <ul class="menu">
+                    <li class="menu-icon menu-icon-44 menu-item">
+        <a href="/prospective_students/index" data-drupal-link-system-path="node/670">Prospective Students</a>
+              </li>
+                <li class="menu-icon menu-icon-45 menu-item">
+        <a href="/current_students/index" data-drupal-link-system-path="node/672">Current Students</a>
+              </li>
+                <li class="menu-icon menu-icon-46 menu-item">
+        <a href="/alumni/index" data-drupal-link-system-path="node/673">Alumni</a>
+              </li>
+        </ul>
+  
+              </li>
+                <li class="menu-icon menu-icon-69 menu-item menu-item--expanded">
+        <span>Job Opportunities</span>
+                                <ul class="menu">
+                    <li class="menu-icon menu-icon-177 menu-item">
+        <a href="https://hkustcareers.ust.hk/">Jobs@HKUST</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+          </div>
+          <div  class="layout__region layout__region--third col-md-4">
+            <nav role="navigation" aria-labelledby="-menu" class="block block-menu navigation menu--footer">
+            
+  <h2 class="visually-hidden" id="-menu">Footer</h2>
+  
+
+        
+              <ul class="menu">
+                    <li class="menu-icon menu-icon-75 menu-item menu-item--expanded">
+        <span>Contact Information</span>
+                                <ul class="menu">
+                    <li class="menu-icon menu-icon-76 menu-item">
+        <a href="tel:+85223586032">TEL (852) 2358-6032</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+  </nav>
+
+          </div>
+        </div>
+    </div>
+  </div>
+
+      </div>
+  </div>
+</div>
+<div id="block-hkustfooterblockaffiliate" class="block block-hkust-signature-affiliate block-footer-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          <div class="footer">
+	<div class="content-locator">
+		<div class="site-col">
+			<div class="hkust-logo desktop">
+				<a href="https://www.ust.hk" target="_blank" rel="noreferrer"><img src="/modules/custom/hkust_signature_affiliate/assets/images/hkust_logo_small.svg" alt="HKUST Logo" /></a>
+			</div>
+			<div class="site-pages">
+				<a class="page" href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement/" target="_blank" rel="noreferrer">Privacy</a><a class="page" href="/sitemap">Sitemap</a><a class="page" href="/general/contact" target="_blank" rel="noreferrer">Contact Us </a>
+				<div class="copyright desktop">Copyright © The Hong Kong University of Science and Technology. All rights reserved.</div>
+			</div>
+		</div>
+		
+				<div class="social-share-col">
+			<div class="text">Follow HKUST on</div>
+			<div class="icon-wrapper">
+				<a class="page" href="https://www.facebook.com/hkust.shss" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/s-icon-fb.svg' alt='Facebook'> <div class='visually-hidden'>Facebook</div> </a><a class="page" href="https://twitter.com/shsshkust" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/Twitter.png' alt='Twitter'> <div class='visually-hidden'>Twitter</div> </a><a class="page" href="https://www.weibo.com/shsshkust" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/Weibo.png' alt='Weibo'> <div class='visually-hidden'>Weibo</div> </a><a class="page" href="https://www.instagram.com/hkust" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/s-icon-ig.svg' alt='Instagram'> <div class='visually-hidden'>Instagram</div> </a><a class="page" href="https://www.linkedin.com/school/hkust/" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/s-icon-in.svg' alt='LinkedIn'> <div class='visually-hidden'>LinkedIn</div> </a><a class="page" href="https://www.youtube.com/user/hkust" target="_blank" rel="noreferrer"><img src='https://shss.hkust.edu.hk/sites/default/files/menu_icons/s-icon-youtube.svg' alt='Youtube'> <div class='visually-hidden'>Youtube</div> </a>
+			</div>
+		</div>
+		
+		<div class="hkust-logo mobile">
+			<a href="https://www.ust.hk" target="_blank" rel="noreferrer"><img src="/modules/custom/hkust_signature_affiliate/assets/images/hkust_logo_small.svg" alt="HKUST Logo" /></a>
+		</div>
+
+		<div class="copyright mobile">Copyright © The Hong Kong University of Science and Technology. All rights reserved.</div>
+	</div>
+</div>
+      </div>
+  </div>
+</div>
+<div id="block-hkust-style-shss-mobilemenufixestemporary" class="block block-block-content block-block-contentefa80cc6-d2cd-48a3-9b4e-9ae76c18aa9c">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+            <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      <div class="block block-layout-builder block-field-blockblock-contentbasicbody">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><div id="shss-mobile-menu-fixes" style="display: none">
+<style type="text/css">/* ============================================================
+   SHSS Mobile Menu Temporary Fixes — 2026-03-13
+   Remove this block after formal code changes are deployed.
+   ============================================================ */
+
+        /* --- FIX #1: Restore desktop menu between 1287px–1348px --- */
+        @media only screen and (min-width: 1287px) and (max-width: 1348px) {
+            .header-data-pc {
+                display: block !important;
+            }
+            .header-data-mobile {
+                display: none !important;
+            }
+        }
+
+        /* --- FIX #3: Prevent caret/arrow overflow on narrow phones --- */
+        .header-data-mobile .responsive-menu {
+            overflow-x: hidden !important;
+        }
+
+        body.mobile-menu-shown
+            .header-data-mobile
+            .responsive-menu-wrapper
+            .scrollable-wrapper {
+            overflow-x: hidden !important;
+        }
+
+        .header-data-mobile .responsive-menu ul li a {
+            box-sizing: border-box !important;
+        }
+
+        .header-data-mobile .responsive-menu ul li a > span {
+            padding-left: 15px !important;
+        }
+
+        /* --- FIX #4: Hide misplaced news-menu inside header on mobile --- */
+        @media (max-width: 767px) {
+            .header-data-mobile .content > .news-menu,
+            .header-data-mobile .news-menu.mobile {
+                display: none !important;
+            }
+        }
+
+        /* --- FIX #5: Prevent page title from extending page beyond viewport ---
+ *
+ * The .shss-page-title span.field element is positioned with large
+ * negative right values (right: -450px etc.) at narrow widths,
+ * extending the page beyond the viewport. This is a legacy CSS hack
+ * from June 2024 that never worked properly on narrow screens.
+ *
+ * Fix: Override left/right positioning to keep the title within the
+ * viewport. Uses text-align:right on the parent region to position
+ * the inline-block title to the right side of the banner.
+ *
+ * IMPORTANT: Do NOT set height:0 on .shss-page-title — that region
+ * contains BOTH the banner image AND the title field. Collapsing it
+ * hides the entire banner.
+ *
+ * NOTE: Pages using the newer BannerTitleOverlayBlock (e.g., node/1129
+ * MAILE page) are NOT affected — that block has its own proper
+ * responsive CSS. This fix only targets the old .shss-page-title
+ * span.field system used by some landing pages.
+ */
+        @media only screen and (max-width: 1350px) {
+            .shss-page-title {
+                text-align: right !important;
+            }
+            .shss-page-title span.field {
+                left: auto !important;
+                right: auto !important;
+                display: inline-block !important;
+                max-width: 60% !important;
+                box-sizing: border-box !important;
+            }
+            .shss-page-title .block-field-blocknodelanding-pagetitle {
+                height: 0;
+            }
+        }
+        @media only screen and (max-width: 850px) {
+            .shss-page-title span.field {
+                max-width: 70% !important;
+                top: -100px;
+            }
+        }
+        @media only screen and (max-width: 690px) {
+            .shss-page-title span.field {
+                max-width: 80% !important;
+                top: -80px;
+            }
+        }
+        @media only screen and (max-width: 500px) {
+            .shss-page-title span.field {
+                max-width: 90% !important;
+                font-size: 15px !important;
+                top: -80px;
+            }
+        }
+
+        .layout.layout--hkust-fullwidth {
+            overflow-x: hidden !important;
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+        }
+</style>
+<script type="text/javascript">
+        /*
+         * IMPORTANT: This script does NOT wrap in (function($){...})(jQuery)
+         * because jQuery may not be loaded yet when this inline script runs.
+         * Instead, we poll for jQuery availability, then execute fixes after
+         * DOM is ready and module handlers have been attached.
+         */
+        (function () {
+            function applyFixes() {
+                if (typeof jQuery === "undefined") {
+                    setTimeout(applyFixes, 100);
+                    return;
+                }
+                var $ = jQuery;
+
+                function onReady() {
+                    /* --- FIX #2: Prevent sub-menu parent clicks from closing mobile menu ---
+                     *
+                     * The module's index.js binds a click handler on '.sub-menu a' that
+                     * unconditionally closes the mobile menu. We wait for the module's
+                     * handlers to bind (they use .once("header") so they only bind once),
+                     * then unbind the problematic handler and rebind with proper logic.
+                     */
+                    setTimeout(function () {
+                        /* Remove ALL click handlers from menu links, carets, and
+           href="#" items so we can rebind them cleanly. */
+                        $(".sub-menu a").off("click").unbind("click");
+                        $(".responsive-menu ul li > a > span")
+                            .off("click")
+                            .unbind("click");
+                        $(".responsive-menu ul li > a.arrow")
+                            .off("click")
+                            .unbind("click");
+                        $('header ul.menu-lists a[href="#"]')
+                            .off("click")
+                            .unbind("click");
+
+                        /* 1. ONLY items that actually have children (.has-sub-menu):
+           toggle the sub-item list. Do NOT match bare .parent-item —
+           top-level leaf items (e.g. News, Events) also get
+           class="parent-item" in HeaderBlock PHP, and must navigate. */
+                        $(".responsive-menu a.has-sub-menu").on(
+                            "click",
+                            function (e) {
+                                e.preventDefault();
+                                e.stopImmediatePropagation();
+                                $(this).closest("li").toggleClass("active");
+                                return false;
+                            },
+                        );
+
+                        /* 2. Terminal links: (a) inside sub-menus, and (b) top-level
+           leaf .parent-item without .has-sub-menu. Close the mobile
+           menu and let the browser navigate. */
+                        function closeMobileMenu() {
+                            if ($("body").hasClass("mobile-menu-shown")) {
+                                var header = $(
+                                    ".header-data-mobile .responsive-menu-toggle .menus-bar",
+                                );
+                                $("body").removeClass("mobile-menu-shown");
+                                header.removeClass("is_show");
+                                header
+                                    .find("i.fa-times")
+                                    .removeClass("fa-times")
+                                    .addClass("fa-bars");
+                                $(".header-data-mobile .menu-lists").fadeOut(
+                                    250,
+                                );
+                                $("header").height("auto");
+                            }
+                        }
+
+                        $(".sub-menu a")
+                            .not(".has-sub-menu")
+                            .on("click", function () {
+                                closeMobileMenu();
+                            });
+
+                        $(".responsive-menu a.parent-item")
+                            .not(".has-sub-menu")
+                            .on("click", function () {
+                                closeMobileMenu();
+                            });
+
+                        /* 3. Caret (span) clicks — toggle sub-menu and stop propagation
+           so it doesn't also trigger the parent <a> handler. */
+                        $(
+                            ".responsive-menu ul li > a > span, .responsive-menu ul li > a.arrow",
+                        ).on("click", function (e) {
+                            e.preventDefault();
+                            e.stopImmediatePropagation();
+                            $(this).closest("li").toggleClass("active");
+                            return false;
+                        });
+
+                        /* 4. href="#" links that are NOT expandable parents: just
+           prevent default navigation. */
+                        $("header ul.menu-lists a[href='#']")
+                            .not(".has-sub-menu")
+                            .on("click", function (e) {
+                                e.stopImmediatePropagation();
+                                e.preventDefault();
+                            });
+                    }, 500);
+
+                    /* --- FIX #4 (JS part): Re-place news-menu into main content region ---
+                     *
+                     * The theme's left-menu.js uses '.content' as the target, which
+                     * matches the header's .content div first (inside .header-data-mobile).
+                     * We move it to the actual page content area.
+                     *
+                     * IMPORTANT: The page has NO element with plain class "content" in
+                     * the main content area. Drupal uses "layout-content", "region-content",
+                     * "node__content" etc. We must use these actual class names.
+                     */
+                    if (window.innerWidth < 768) {
+                        setTimeout(function () {
+                            var misplacedMenu = $(
+                                ".header-data-mobile .news-menu.mobile",
+                            );
+                            if (misplacedMenu.length) {
+                                var target = $(
+                                    "article .node__content",
+                                ).first();
+                                if (!target.length)
+                                    target = $(".region-content").first();
+                                if (!target.length) target = $("main").first();
+                                if (target.length) {
+                                    misplacedMenu.appendTo(target);
+                                }
+                            }
+                        }, 200);
+                    }
+                }
+
+                if (document.readyState === "loading") {
+                    document.addEventListener("DOMContentLoaded", onReady);
+                } else {
+                    onReady();
+                }
+            }
+
+            applyFixes();
+        })();
+    </script></div>
+</div>
+      
+      </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+      </div>
+  </div>
+</div>
+<div id="block-piwikandgoogle" class="block block-block-content block-block-contentba954654-91ea-4965-81ac-28129e3d4145">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+            <div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"><!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y8D2F4F2N4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-Y8D2F4F2N4');
+</script>
+    <!-- Piwik -->
+    <script type="text/javascript">
+      var _paq = _paq || [];
+      _paq.push(['trackPageView']);
+      _paq.push(['enableLinkTracking']);
+      (function() {
+        var u="//webanalytic.cle.ust.hk/piwik/";
+        _paq.push(['setTrackerUrl', u+'piwik.php']);
+        _paq.push(['setSiteId', '22']);
+        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+        g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+      })();
+    </script>
+    <noscript><p><img src="//webanalytic.cle.ust.hk/piwik/piwik.php?idsite=22" style="border:0;" alt></p></noscript>
+    <!-- End Piwik Code -->  </div>
+      
+      </div>
+  </div>
+</div>
+
+  </div>
+
+      <div class="region-split region-footer page-container">
+        <div class="col">
+        
+        </div>
+        <div class="col">
+        
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/1","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxtUNGSgzAI_CFtHu6DMpigUjF0hNT69xc1TuduzANZdpcECAyqm0sSsQnCsnTycRf4MhF7yGwNZh9EJsJyzS8mSAHdHemvikFkYPSQgDejoO4_0YxTVnMdKFYYSpC5fVbJdyxhUnck7Zm0rTJF1FHWamLYJFt1-Z_j3EpBkgElXG7VPjOvFG2sasL1knZ4VGOyqioNCSwvZZy-pzK5YTXP5YvH0atX2xivWY7E66jqdkhpaM4GfCQN8sZlc5KwLL6ZMRK48qzh8gjwMpLU6KaG87mtN-3NHfEBT_j8IWaJmfEX44m97g","theme":"hkust_style_shss","theme_token":null},"ajaxTrustedUrl":{"\/":true},"google_analytics":{"account":"UA-197023819-26","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":true},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"https:\/\/dataprivacy.ust.hk\/university-data-privacy-policy-statement\/","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":0,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true},"views":{"ajax_path":"\/views\/ajax","ajaxViews":{"views_dom_id:8190c972ea1815fac3f7e947b7b571ca2257b92aec61359f26493d632bd54cb4":{"view_name":"shss_media_channel","view_display_id":"shss_media_homepage_block","view_args":"","view_path":"\/node\/1","view_base_path":null,"view_dom_id":"8190c972ea1815fac3f7e947b7b571ca2257b92aec61359f26493d632bd54cb4","pager_element":0},"views_dom_id:1ed94ef1375e749f24584633cc0ef47735ebd501812616c0cfccb59d49d48b3c":{"view_name":"events","view_display_id":"block_2","view_args":"","view_path":"\/node\/1","view_base_path":null,"view_dom_id":"1ed94ef1375e749f24584633cc0ef47735ebd501812616c0cfccb59d49d48b3c","pager_element":0},"views_dom_id:bcaa59a20789cd4865bda7ffedd884bda6d5c207eaa091e8732a9a6cf65b5672":{"view_name":"news","view_display_id":"block_4","view_args":"","view_path":"\/node\/1","view_base_path":null,"view_dom_id":"bcaa59a20789cd4865bda7ffedd884bda6d5c207eaa091e8732a9a6cf65b5672","pager_element":0}}},"user":{"uid":0,"permissionsHash":"8891e7f794f5f357a2bd12d3572d08386e01b6bd98ca0bd373c35c09342c86c8"}}</script>
+<script src="/profiles/ust/modules/contrib/jquery_once/lib/jquery_3.7.1_jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/profiles/ust/modules/contrib/jquery_once/lib/jquery-once-2.2.3/jquery.once.min.js?v=2.2.3"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/profiles/ust/libraries/colorbox/jquery.colorbox-min.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/contrib/colorbox/js/colorbox.js?v=10.6.20"></script>
+<script src="/themes/custom/hkust_style_shss/colorbox/hkust/colorbox_style.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/js-cookie/js.cookie.min.js?v=3.0.5"></script>
+<script src="/profiles/ust/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.6.20" defer></script>
+<script src="/profiles/ust/modules/contrib/google_analytics/js/google_analytics.js?v=10.6.20"></script>
+<script src="/core/misc/progress.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/debounce.js?v=10.6.20"></script>
+<script src="/core/misc/announce.js?v=10.6.20"></script>
+<script src="/core/misc/message.js?v=10.6.20"></script>
+<script src="/core/misc/ajax.js?v=10.6.20"></script>
+<script src="/themes/contrib/stable/js/ajax.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/scripts.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/min/plugins.min.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/custom.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/libraries/jquery-ui/jquery-ui.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/libraries/slick/slick.min.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/js/tablesaw.stackonly.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/js/tablesaw-init.js?v=1.x"></script>
+<script src="/profiles/ust/modules/custom/hkust_blocks/js/hkust_blocks__slideshows.js?v=1.x"></script>
+<script src="/modules/custom/hkust_signature_affiliate/assets/js/index.js?v=10.6.20"></script>
+<script src="/themes/custom/hkust_style_shss/libraries/slick/slick.min.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/libraries/imagesLoaded/imagesloaded.pkgd.min.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/libraries/masonry/masonry.pkgd.min.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/libraries/clamp/clamp.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/shss_carousel.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/scripts.js?tq6jx7"></script>
+<script src="/themes/custom/hkust_style_shss/js/left-menu.js?tq6jx7"></script>
+<script src="/core/misc/jquery.form.js?v=4.3.0"></script>
+<script src="/core/modules/views/js/base.js?v=10.6.20"></script>
+<script src="/core/modules/views/js/ajax_view.js?v=10.6.20"></script>
+
+  </body>
+</html>

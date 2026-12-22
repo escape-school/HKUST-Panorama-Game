@@ -1,0 +1,5 @@
+CHECKS {'version': '4.5.17 LTS', 'tiles': 239, 'images_packed': 272, 'tile_triangles_original': 1711220, 'tile_triangles_after_trim': 1711015, 'all_mesh_triangles': 1842271, 'bad_uv_meshes': 0, 'frames': 288, 'cameras': 10, 'center_min_m': 13.079, 'five_ray_min_m': 13.079, 'clip_start_m': 0.3499999940395355}
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\HKUST_清水湾.blend"
+
+Blender quit

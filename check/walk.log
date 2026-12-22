@@ -1,0 +1,486 @@
+Aisles [['1F', [54.0, -1.0, 1.6200000047683716], 1, 48.79737781921535, 1.6200001164424525], ['2F', [174.0, -1.0, 1.6200000047683716], -1, 50, 1.6200001164424525], ['3F', [14.0, -30.0, 1.6200000047683716], -1, 17.19784578539426, 1.6199998956845096], ['4F', [118.0, -1.0, 1.6200000047683716], 1, 50, 1.619999969270494], ['5F', [46.0, -48.0, 1.6200000047683716], 1, 50, 1.619999969270494]]
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\教学楼_SLABIM_核对.blend"
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 1F | 墙
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 1F | 柱
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 2F | 板
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 2F | 柱
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 日光
+Fra:1 Mem:2404.92M (Peak 2404.92M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 5F | 门
+Fra:1 Mem:2586.20M (Peak 2587.32M) | Time:00:00.37 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 2F | 门
+Fra:1 Mem:2667.49M (Peak 2667.49M) | Time:00:00.44 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 3F | 墙
+Fra:1 Mem:2778.08M (Peak 2778.08M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 3F | 板
+Fra:1 Mem:2814.34M (Peak 2814.34M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 3F | 柱
+Fra:1 Mem:2814.07M (Peak 2820.67M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 5F | 柱
+Fra:1 Mem:2845.99M (Peak 2845.99M) | Time:00:00.59 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 3F | 门
+Fra:1 Mem:2955.82M (Peak 2958.79M) | Time:00:00.61 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 5F | 板
+Fra:1 Mem:2956.76M (Peak 2958.79M) | Time:00:00.61 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 4F | 墙
+Fra:1 Mem:2984.60M (Peak 2984.60M) | Time:00:00.61 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 4F | 板
+Fra:1 Mem:3020.08M (Peak 3020.08M) | Time:00:00.62 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 5F | 墙
+Fra:1 Mem:3064.04M (Peak 3064.04M) | Time:00:00.63 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 4F | 柱
+Fra:1 Mem:3064.04M (Peak 3064.04M) | Time:00:00.63 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Synchronizing object | 4F | 门
+Fra:1 Mem:3483.92M (Peak 3510.37M) | Time:00:01.17 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:1 Mem:3483.92M (Peak 3510.37M) | Time:00:01.17 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:1 Mem:3483.92M (Peak 3510.37M) | Time:00:01.17 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:1 Mem:3483.92M (Peak 3510.37M) | Time:00:01.17 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:1 Mem:3483.92M (Peak 3510.37M) | Time:00:01.17 | Mem:0.00M, Peak:0.00M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Procedurals
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:1 Mem:3484.00M (Peak 3511.08M) | Time:00:01.29 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:3484.01M (Peak 3511.08M) | Time:00:01.30 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:1 Mem:3484.01M (Peak 3511.08M) | Time:00:01.30 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:3484.01M (Peak 3511.08M) | Time:00:01.30 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:1 Mem:3484.01M (Peak 3511.08M) | Time:00:01.30 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:3484.01M (Peak 3511.08M) | Time:00:01.33 | Mem:0.01M, Peak:0.01M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.38 | Mem:0.02M, Peak:0.02M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH light 23/22 | Building BVH
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH light 23/22 | Building OptiX acceleration structure
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH 日光 22/22 | Building BVH
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Ffloors 3/22 | Building BVH
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Ffloors 3/22 | Building OptiX acceleration structure
+Fra:1 Mem:3573.41M (Peak 3573.41M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Ffloors 7/22 | Building BVH
+Fra:1 Mem:3573.85M (Peak 3573.85M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fcolumns 8/22 | Building BVH
+Fra:1 Mem:3573.85M (Peak 3573.85M) | Time:00:01.40 | Mem:89.41M, Peak:89.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fcolumns 8/22 | Building OptiX acceleration structure
+Fra:1 Mem:3576.07M (Peak 3576.07M) | Time:00:01.40 | Mem:89.85M, Peak:89.85M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fcolumns 4/22 | Building BVH
+Fra:1 Mem:3576.07M (Peak 3576.07M) | Time:00:01.40 | Mem:89.85M, Peak:89.85M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fcolumns 4/22 | Building OptiX acceleration structure
+Fra:1 Mem:3581.62M (Peak 3581.62M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fdoors 21/22 | Building BVH
+Fra:1 Mem:3581.62M (Peak 3581.62M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fdoors 21/22 | Building OptiX acceleration structure
+Fra:1 Mem:3588.55M (Peak 3588.55M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fwalls 2/22 | Building BVH
+Fra:1 Mem:3588.55M (Peak 3588.55M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fwalls 2/22 | Building OptiX acceleration structure
+Fra:1 Mem:3595.02M (Peak 3595.02M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fwalls 6/22 | Building BVH
+Fra:1 Mem:3595.02M (Peak 3595.02M) | Time:00:01.40 | Mem:94.23M, Peak:94.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fwalls 6/22 | Building OptiX acceleration structure
+Fra:1 Mem:3603.19M (Peak 3603.19M) | Time:00:01.40 | Mem:97.41M, Peak:97.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fdoors 5/22 | Building BVH
+Fra:1 Mem:3603.19M (Peak 3603.19M) | Time:00:01.40 | Mem:97.41M, Peak:97.41M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_1Fdoors 5/22 | Building OptiX acceleration structure
+Fra:1 Mem:3636.19M (Peak 3636.19M) | Time:00:01.41 | Mem:108.33M, Peak:108.33M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fdoors 9/22 | Building BVH
+Fra:1 Mem:3636.19M (Peak 3636.19M) | Time:00:01.41 | Mem:108.33M, Peak:108.33M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_2Fdoors 9/22 | Building OptiX acceleration structure
+Fra:1 Mem:3648.37M (Peak 3648.37M) | Time:00:01.42 | Mem:108.33M, Peak:108.33M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fwalls 10/22 | Building BVH
+Fra:1 Mem:3648.37M (Peak 3648.37M) | Time:00:01.42 | Mem:108.33M, Peak:108.33M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fwalls 10/22 | Building OptiX acceleration structure
+Fra:1 Mem:3686.38M (Peak 3688.74M) | Time:00:01.44 | Mem:203.08M, Peak:204.32M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Ffloors 11/22 | Building BVH
+Fra:1 Mem:3686.38M (Peak 3688.74M) | Time:00:01.44 | Mem:214.55M, Peak:214.55M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Ffloors 11/22 | Building OptiX acceleration structure
+Fra:1 Mem:3683.44M (Peak 3688.74M) | Time:00:01.46 | Mem:265.84M, Peak:265.84M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fcolumns 12/22 | Building BVH
+Fra:1 Mem:3683.44M (Peak 3688.74M) | Time:00:01.46 | Mem:265.84M, Peak:265.84M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fcolumns 12/22 | Building OptiX acceleration structure
+Fra:1 Mem:3666.10M (Peak 3688.74M) | Time:00:01.49 | Mem:222.59M, Peak:267.74M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fcolumns 20/22 | Building BVH
+Fra:1 Mem:3666.10M (Peak 3688.74M) | Time:00:01.49 | Mem:222.59M, Peak:267.74M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fcolumns 20/22 | Building OptiX acceleration structure
+Fra:1 Mem:3653.27M (Peak 3688.74M) | Time:00:01.52 | Mem:228.46M, Peak:291.08M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fdoors 13/22 | Building BVH
+Fra:1 Mem:3653.27M (Peak 3688.74M) | Time:00:01.52 | Mem:228.46M, Peak:291.08M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_3Fdoors 13/22 | Building OptiX acceleration structure
+Fra:1 Mem:3675.96M (Peak 3688.74M) | Time:00:01.54 | Mem:327.40M, Peak:328.11M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fwalls 14/22 | Building BVH
+Fra:1 Mem:3675.96M (Peak 3688.74M) | Time:00:01.54 | Mem:327.40M, Peak:328.11M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fwalls 14/22 | Building OptiX acceleration structure
+Fra:1 Mem:3671.35M (Peak 3693.95M) | Time:00:01.56 | Mem:359.93M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Ffloors 15/22 | Building BVH
+Fra:1 Mem:3671.35M (Peak 3693.95M) | Time:00:01.56 | Mem:359.93M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Ffloors 15/22 | Building OptiX acceleration structure
+Fra:1 Mem:3648.58M (Peak 3693.95M) | Time:00:01.57 | Mem:296.23M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fcolumns 16/22 | Building BVH
+Fra:1 Mem:3648.58M (Peak 3693.95M) | Time:00:01.57 | Mem:296.23M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fcolumns 16/22 | Building OptiX acceleration structure
+Fra:1 Mem:3632.07M (Peak 3693.95M) | Time:00:01.58 | Mem:273.83M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fwalls 18/22 | Building BVH
+Fra:1 Mem:3632.07M (Peak 3693.95M) | Time:00:01.58 | Mem:273.83M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Fwalls 18/22 | Building OptiX acceleration structure
+Fra:1 Mem:3636.48M (Peak 3693.95M) | Time:00:01.58 | Mem:273.83M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fdoors 17/22 | Building BVH
+Fra:1 Mem:3636.48M (Peak 3693.95M) | Time:00:01.58 | Mem:273.83M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_4Fdoors 17/22 | Building OptiX acceleration structure
+Fra:1 Mem:3667.95M (Peak 3693.95M) | Time:00:01.58 | Mem:269.37M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Ffloors 19/22 | Building BVH
+Fra:1 Mem:3667.95M (Peak 3693.95M) | Time:00:01.58 | Mem:269.37M, Peak:371.81M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Geometry BVH local_5Ffloors 19/22 | Building OptiX acceleration structure
+Fra:1 Mem:3573.41M (Peak 3693.95M) | Time:00:01.66 | Mem:313.37M, Peak:578.53M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:3573.41M (Peak 3693.95M) | Time:00:01.66 | Mem:313.37M, Peak:578.53M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene BVH | Building OptiX acceleration structure
+Fra:1 Mem:3573.41M (Peak 3693.95M) | Time:00:01.68 | Mem:313.37M, Peak:578.53M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:3573.41M (Peak 3693.95M) | Time:00:01.68 | Mem:313.37M, Peak:578.53M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.87 | Mem:313.37M, Peak:578.53M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.90M, Peak:657.90M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.90M, Peak:657.90M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.90M, Peak:657.90M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.90M, Peak:657.90M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.90M, Peak:657.90M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.91 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.90M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:3917.94M (Peak 3917.94M) | Time:00:01.92 | Mem:657.98M, Peak:657.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:3921.95M (Peak 3921.95M) | Time:00:01.93 | Mem:1009.98M, Peak:1009.98M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:1 Mem:4072.24M (Peak 4072.24M) | Time:00:01.96 | Remaining:00:00.25 | Mem:1160.28M, Peak:1160.28M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:1 Mem:4135.53M (Peak 4230.45M) | Time:00:02.93 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:1 Mem:4135.53M (Peak 4230.45M) | Time:00:02.93 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_1_plan.png'
+Time: 00:03.49 (Saving: 00:00.56)
+
+Fra:17 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:17 Mem:4072.24M (Peak 4072.25M) | Time:00:00.19 | Remaining:00:01.44 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:17 Mem:4135.53M (Peak 4230.45M) | Time:00:01.68 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:17 Mem:4135.53M (Peak 4230.45M) | Time:00:01.68 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_1_section.png'
+Time: 00:02.00 (Saving: 00:00.32)
+
+Fra:33 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:33 Mem:4072.24M (Peak 4072.25M) | Time:00:00.10 | Remaining:00:00.80 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:33 Mem:4135.53M (Peak 4230.45M) | Time:00:01.08 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:33 Mem:4135.53M (Peak 4230.45M) | Time:00:01.08 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_1_view.png'
+Time: 00:01.40 (Saving: 00:00.32)
+
+Fra:49 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:49 Mem:4072.24M (Peak 4072.25M) | Time:00:00.12 | Remaining:00:00.96 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:49 Mem:4135.53M (Peak 4230.45M) | Time:00:01.16 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:49 Mem:4135.53M (Peak 4230.45M) | Time:00:01.16 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_2_plan.png'
+Time: 00:01.59 (Saving: 00:00.42)
+
+Fra:65 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:65 Mem:4072.24M (Peak 4072.25M) | Time:00:00.24 | Remaining:00:01.90 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:65 Mem:4135.53M (Peak 4230.45M) | Time:00:01.12 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:65 Mem:4135.53M (Peak 4230.45M) | Time:00:01.12 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_2_section.png'
+Time: 00:01.49 (Saving: 00:00.36)
+
+Fra:81 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:81 Mem:4072.24M (Peak 4072.25M) | Time:00:00.06 | Remaining:00:00.53 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:81 Mem:4135.53M (Peak 4230.45M) | Time:00:00.67 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:81 Mem:4135.53M (Peak 4230.45M) | Time:00:00.67 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_2_view.png'
+Time: 00:01.02 (Saving: 00:00.35)
+
+Fra:97 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:97 Mem:4072.24M (Peak 4072.25M) | Time:00:00.03 | Remaining:00:00.24 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:97 Mem:4135.53M (Peak 4230.45M) | Time:00:00.37 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:97 Mem:4135.53M (Peak 4230.45M) | Time:00:00.37 | Mem:1641.22M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_3_plan.png'
+Time: 00:00.75 (Saving: 00:00.38)
+
+Fra:113 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:113 Mem:4072.24M (Peak 4072.25M) | Time:00:00.06 | Remaining:00:00.47 | Mem:1641.22M, Peak:1641.22M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:113 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:113 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_3_section.png'
+Time: 00:00.98 (Saving: 00:00.33)
+
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:129 Mem:4072.25M (Peak 4072.25M) | Time:00:00.04 | Remaining:00:00.33 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:129 Mem:4135.53M (Peak 4230.45M) | Time:00:00.47 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:129 Mem:4135.53M (Peak 4230.45M) | Time:00:00.47 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_3_view.png'
+Time: 00:00.76 (Saving: 00:00.29)
+
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:145 Mem:4072.25M (Peak 4072.25M) | Time:00:00.03 | Remaining:00:00.25 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:145 Mem:4135.53M (Peak 4230.45M) | Time:00:00.37 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:145 Mem:4135.53M (Peak 4230.45M) | Time:00:00.37 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_4_plan.png'
+Time: 00:00.53 (Saving: 00:00.16)
+
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:161 Mem:4072.25M (Peak 4072.25M) | Time:00:00.06 | Remaining:00:00.51 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:161 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:161 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_4_section.png'
+Time: 00:00.77 (Saving: 00:00.12)
+
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:177 Mem:4072.25M (Peak 4072.25M) | Time:00:00.06 | Remaining:00:00.50 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:177 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:177 Mem:4135.53M (Peak 4230.45M) | Time:00:00.64 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_4_view.png'
+Time: 00:00.76 (Saving: 00:00.12)
+
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:193 Mem:4072.25M (Peak 4072.25M) | Time:00:00.02 | Remaining:00:00.16 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:193 Mem:4135.53M (Peak 4230.45M) | Time:00:00.23 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:193 Mem:4135.53M (Peak 4230.45M) | Time:00:00.23 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_5_plan.png'
+Time: 00:00.36 (Saving: 00:00.12)
+
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:209 Mem:4072.25M (Peak 4072.25M) | Time:00:00.04 | Remaining:00:00.38 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:209 Mem:4135.53M (Peak 4230.46M) | Time:00:00.48 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:209 Mem:4135.53M (Peak 4230.46M) | Time:00:00.48 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_5_section.png'
+Time: 00:00.62 (Saving: 00:00.13)
+
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Initializing
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Waiting for render to start
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Scene
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Shaders
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Background
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Particle Systems
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Meshes
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Objects Flags
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Primitive Offsets
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Images
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Camera Volume
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lights
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Integrator
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Film
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Lookup Tables
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Baking
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Updating Device | Writing constant memory
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.00 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 0/9
+Fra:225 Mem:4072.25M (Peak 4072.25M) | Time:00:00.03 | Remaining:00:00.23 | Mem:1641.23M, Peak:1641.23M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 1/9
+Fra:225 Mem:4135.53M (Peak 4230.46M) | Time:00:00.33 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Sample 9/9
+Fra:225 Mem:4135.53M (Peak 4230.46M) | Time:00:00.33 | Mem:1641.23M, Peak:1688.69M | 教学楼 | SLABIM · 独立研究核对, ViewLayer | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\renders\BIM_5_view.png'
+Time: 00:00.46 (Saving: 00:00.12)
+
+Info: Saved as "教学楼_SLABIM_分层巡检.blend"
+
+Blender quit

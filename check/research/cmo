@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VZQQ429PBB"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-VZQQ429PBB", {"groups":"default","page_placeholder":"PLACEHOLDER_page_location","allow_ad_personalization_signals":false});</script>
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link rel="icon" href="/profiles/ust/themes/custom/hkust_style_a/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://cmo.hkust.edu.hk/venue-photos" />
+<link rel="canonical" href="https://cmo.hkust.edu.hk/venue-photos" />
+<link rel="shortlink" href="https://cmo.hkust.edu.hk/node/2723" />
+<link href="https://cmo.hkust.edu.hk/sites/default/files/hkust_theme_configs/css/styles.css?1797489614" rel="stylesheet" />
+<script src="https://cmo.hkust.edu.hk/sites/default/files/hkust_theme_configs/js/script.js?1797489614"></script>
+
+    <title>Photos of Communal Areas | Campus Management Office</title>
+    <link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_layouts/css/hkust_layouts.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/progress.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/ajax-progress.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/align.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/fieldgroup.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/container-inline.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/clearfix.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/details.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/hidden.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/item-list.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/js.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/nowrap.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/position-container.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/reset-appearance.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/resize.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/system-status-counter.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/system-status-report-counters.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/system-status-report-general-info.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/system/components/tablesort.module.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_blocks/libraries/jquery-ui/jquery-ui.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_blocks/libraries/slick/slick.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_blocks/libraries/slick/slick-theme.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_blocks/css/hkust_blocks.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_blocks/css/tablesaw.stackonly.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust_style_a/colorbox/hkust/colorbox_style.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_layouts/layouts/contents/hkust_25252525/hkust_25252525.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_layouts/layouts/contents/hkust_container/hkust_container.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_signature_affiliate/assets/css/index.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/hkust_signature_affiliate/assets/css/footer.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/core/modules/layout_discovery/layouts/onecol/onecol.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/simple_popup_blocks/css/simple_popup_blocks.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/core/assets/vendor/normalize-css/normalize.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/stable/css/core/normalize-fixes.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/sites/default/themes/contrib/classy/css/components/node.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/progress.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/action-links.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/breadcrumb.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/button.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/collapse-processed.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/container-inline.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/details.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/exposed-filters.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/field.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/form.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/icons.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/inline-form.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/item-list.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/link.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/links.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/menu.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/more-link.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/pager.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabledrag.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tableselect.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tablesort.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabs.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/textarea.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/ui-dialog.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/styles.css?tq6dx1" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust_style_a/css/styles.css?tq6dx1" />
+<link rel="stylesheet" media="print" href="/profiles/ust/themes/custom/hkust_style_a/css/print.css?tq6dx1" />
+
+    
+  </head>
+  <body class="path-node page-node-type-landing-page">
+        <a href="#main-content" class="visually-hidden focusable skip-link">
+      Skip to main content
+    </a>
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="layout-container">
+
+  <header role="banner">
+    <div class="branding">
+      <div class="wrapper">
+          <div class="region region-header">
+    <div id="block-hkustheaderblockaffiliate" class="block block-hkust-signature-affiliate block-header-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          <div class="drawer">
+    <div class="drawer-wrapper">
+        <div class="content-wrapper">
+            <div class="content">
+                <div class="more-about">More about HKUST</div>
+                                <div class="row">
+                                            <a href="https://www.ust.hk/news" class="page" target="_blank" rel="noreferrer" tabindex="-1">University News</a>
+                                            <a href="https://www.ust.hk/academics/list" class="page" target="_blank" rel="noreferrer" tabindex="-1">Academic Departments A-Z</a>
+                                            <a href="https://www.ust.hk/lifehkust" class="page" target="_blank" rel="noreferrer" tabindex="-1">Life@HKUST</a>
+                                            <a href="http://library.ust.hk/" class="page" target="_blank" rel="noreferrer" tabindex="-1">Library</a>
+                        
+                </div>
+                                <div class="row">
+                                            <a href="https://www.ust.hk/map-directions" class="page" target="_blank" rel="noreferrer" tabindex="-1">Map & Directions</a>
+                                            <a href="https://hkustcareers.ust.hk" class="page" target="_blank" rel="noreferrer" tabindex="-1">Careers at HKUST</a>
+                                            <a href="https://facultyprofiles.ust.hk/" class="page" target="_blank" rel="noreferrer" tabindex="-1">Faculty Profiles</a>
+                                            <a href="https://www.ust.hk/about" class="page" target="_blank" rel="noreferrer" tabindex="-1">About HKUST</a>
+                        
+                </div>
+                                <!--<div class="row">
+                    <a class="page" href="#" target="_blank">University News</a>
+                    <a class="page" href="#" target="_blank">Academic Departments A-Z</a>
+                    <a class="page" href="#" target="_blank">Life@HKUST</a>
+                    <a class="page" href="#" target="_blank">Library</a>
+                </div>
+                <div class="row">
+                    <a class="page" href="#" target="_blank">Map & Directions</a>
+                    <a class="page" href="#" target="_blank">Jobs@HKUST</a>
+                    <a class="page" href="#" target="_blank">Faculty Profile</a>
+                    <a class="page" href="#" target="_blank">About HKUST</a>
+                </div>-->
+            </div>
+        </div>
+    </div>
+</div>
+<div class="header-data-pc  fade-bg    ">
+        <div id="header-desktop">
+        <div class="site-header-content clearfix">
+                        <div class="right">
+                                <div class="drawer-toggle">
+                    <a href='#' title="Expand Drawer"><span class="fa fa-chevron-up"></span></a>
+                </div>
+                <div class="search-font accessibility">
+                    <a class="small-size size-small" href='#'>A</a>
+                    <a class="normal-size size-normal" href='#'>A</a>
+                    <a class="large-size size-large" href='#'>A</a>
+                </div>
+                            </div>
+        </div>
+    </div>
+
+    
+    <div id="main-menu">
+        <div class="main-menu clearfix">
+            <div class="site-profile">
+                                    <div class="nav-right style-0 has-search">
+                                                                                                <a href="#" class="search" name="search"><span class="fa fa-search" aria-hidden="true"></span><span class="fa fa-times" aria-hidden="true"></span><span class="visually-hidden">Search</span></a>
+                                            </div>
+                    <div class="site-info style-0">
+                        <div class="site-logo">
+                                                        <a href="https://www.ust.hk" target="_blank" rel="noreferrer">
+                                <span class="visually-hidden">HKUST</span>
+                                <span class="logo-normal">HKUST</span>
+                                <span class="logo-white">HKUST</span>
+                            </a>
+                                                    </div>
+                                                <div class="school-name">
+                                                            <a href="https://cmo.hkust.edu.hk/">CAMPUS MANAGEMENT OFFICE</a>
+                                                    </div>
+                            
+                    </div>
+                  
+            </div>
+            <div class="menu ">
+                                                        <ul class="menu-lists"><li class="parent-item"><a  href="/about-cmo"> About CMO </a></li><li class="parent-item"><a  href="/faq"> FAQ </a></li><li class="parent-item"><a  href="/form"> Forms </a></li><li class="parent-item"><a  href="/whats-new"> What's New </a></li><li class="parent-item"><a  href="/CMO_Policy" class="has-sub-menu"> Policy </a><ul class="sub-menu"><li class="sub-item"><a  href="/Access_Request_for_Campus_Premises"> Access Request for Campus Premises </a></li><li class="sub-item"><a  href="/CCTV_Policy"> CCTV Policy </a></li><li class="sub-item"><a  href="https://cmo.hkust.edu.hk/information-statement"> Information Statement </a></li></ul></li><li class="parent-item"><a  href="/Contact-us" class="has-sub-menu"> Contact </a><ul class="sub-menu"><li class="sub-item"><a  href="https://cmo.hkust.edu.hk/Contact-us"> Contact Us </a></li><li class="sub-item"><a  href="https://cmo.hkust.edu.hk/services_contact_point"> Services Contact Point </a></li><li class="sub-item"><a  href="/user-feedback"> User Feedback </a></li></ul></li><li class="parent-item"><a  href="https://my-ai.ust.hk" class="has-sub-menu"> ADMINISTRATIVE INTRANET </a><ul class="sub-menu"><li class="sub-item"><a  href="https://my-ai.ust.hk"> For Staff </a></li><li class="sub-item"><a  href="https://my.ust.hk"> For Student </a></li></ul></li></ul>
+                                                                </div>
+        </div>
+    </div>
+</div>
+
+<div class="header-data-mobile  fade-bg clearfix">
+    <div class="content clearfix">
+        <div class="site-profile-wrapper">
+            <div class="site-profile-content">
+                <div id="header-mobile">
+                    <div class="site-header-content clearfix">
+                        <div class="search">
+                                                        <div class="drawer-toggle">
+                                <a href='#' title="Expand Drawer"><span class="fa fa-chevron-up"></span></a>
+                            </div>
+                            <div class="search-font accessibility">
+                                                                                                                                                                <a href="#" class="search" name="search"><span class="fa fa-search" aria-hidden="true"></span><span class="fa fa-times" aria-hidden="true"></span><span class="visually-hidden">Search</span></a>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+                                    <div class="site-profile style-0">
+                        <div class="site-info">
+                            <div class="site-logo">
+                                                                <a href="https://www.ust.hk" target="_blank" rel="noreferrer">
+                                    <span class="visually-hidden">HKUST</span>
+                                    <span class="logo-normal">HKUST</span>
+                                    <span class="logo-white">HKUST</span>
+                                </a>
+                                                            </div>
+                                                        <div class="school-name">
+                                                                    <a href="https://cmo.hkust.edu.hk/">CAMPUS MANAGEMENT OFFICE</a>
+                                                            </div>
+                                                    </div>
+                        <div class="responsive-menu-toggle">
+                            <a class="menus-bar" href="#" name="menus-bar">
+                                <span class="fa fa-bars" aria-hidden="true"></span>
+                                <span class="visually-hidden">Menu</span>
+                            </a>
+                        </div>
+                    </div>
+                                            </div>
+        </div>
+        <div class="responsive-menu-wrapper">
+            <div class="responsive-menu">
+                <div class="scrollable-wrapper mCustomScrollbar">
+                    <ul class="menu-lists">
+                        <li><a class="parent-item" href="/about-cmo"> About CMO </a></li><li><a class="parent-item" href="/faq"> FAQ </a></li><li><a class="parent-item" href="/form"> Forms </a></li><li><a class="parent-item" href="/whats-new"> What's New </a></li><li><a class="parent-item has-sub-menu" href="/CMO_Policy"> Policy<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="/Access_Request_for_Campus_Premises"> Access Request for Campus Premises </a></li><li><a class="sub-item" href="/CCTV_Policy"> CCTV Policy </a></li><li><a class="sub-item" href="https://cmo.hkust.edu.hk/information-statement"> Information Statement </a></li></ul></li><li><a class="parent-item has-sub-menu" href="/Contact-us"> Contact<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="https://cmo.hkust.edu.hk/Contact-us"> Contact Us </a></li><li><a class="sub-item" href="https://cmo.hkust.edu.hk/services_contact_point"> Services Contact Point </a></li><li><a class="sub-item" href="/user-feedback"> User Feedback </a></li></ul></li><li><a class="parent-item has-sub-menu" href="https://my-ai.ust.hk"> ADMINISTRATIVE INTRANET<span><i class="fa fa-caret-down" aria-hidden="true"></i></span></a><ul class="sub-menu"><li><a class="sub-item" href="https://my-ai.ust.hk"> For Staff </a></li><li><a class="sub-item" href="https://my.ust.hk"> For Student </a></li></ul></li>
+                        
+                        
+                                                <!--<li class="top-menu-normal">
+                            <a href="#">Visit</a>
+                            <a href="#">Giving</a>
+                            <a href="#">Alumni</a>
+                            <a href="#">Events</a>
+                        </li>-->
+
+                                                                        <div class="tools clearfix">
+                                                    </div>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="search-layer">
+    <div class="search-layer-wrapper">
+        <form class="hkust-signature-affiliate-search-form" data-drupal-selector="hkust-signature-affiliate-search-form" action="/" method="post" id="hkust-signature-affiliate-search-form" accept-charset="UTF-8">
+  <div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keywords form-item-keywords form-no-label">
+      <label for="edit-keywords" class="visually-hidden">Enter your search terms</label>
+        <input data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="60" maxlength="128" placeholder="Enter your search terms" class="form-text" />
+
+        </div>
+<input autocomplete="off" data-drupal-selector="form-hkkqldnkctbfnm2nxkgmunlzb8qq6yohlralba9qhkw" type="hidden" name="form_build_id" value="form-HkKQlDnKctbFnm2NXKGmUnlZB8qQ6yOhlRAlba9QHkw" />
+<input data-drupal-selector="edit-hkust-signature-affiliate-search-form" type="hidden" name="form_id" value="hkust_signature_affiliate_search_form" />
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Search" class="button js-form-submit form-submit" />
+</div>
+
+</form>
+
+    </div>
+    <div class="search-layer-overlay"></div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+        <div class="region-split region-header page-container">
+          <div class="col">
+          
+          </div>
+          <div class="col">
+          
+          </div>
+        </div>
+      </div>
+    </div>
+    
+      </header>
+
+  
+
+  <div class="region region-breadcrumb">
+    <div class="page-container">
+      <div id="block-breadcrumbs" class="block block-system block-system-breadcrumb-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+            <nav class="breadcrumb" role="navigation" aria-labelledby="system-breadcrumb">
+    <h2 id="system-breadcrumb" class="visually-hidden">Breadcrumb</h2>
+    <ol>
+          <li>
+                  <a href="/">Home</a>
+              </li>
+          <li>
+                  Photos of Communal Areas
+              </li>
+        </ol>
+  </nav>
+
+      </div>
+  </div>
+</div>
+
+    </div>
+  </div>
+
+
+  
+
+  
+
+  <main role="main">
+    <a id="main-content" tabindex="-1"></a>
+    
+    <div class="layout-content">
+      
+          
+  <div class="region region-content fixed-width">
+    <div data-drupal-messages-fallback class="hidden"></div>
+<article data-history-node-id="2723" about="/venue-photos" class="node node--type-landing-page node--promoted node--view-mode-full">
+
+  
+    
+
+  
+  <div class="node__content">
+      <div class="header-title layout layout--hkust-onecol layout--hkust-container">
+    <div class="page-container row">
+      <div class="wrapper">
+        <div  class="layout__region layout__region--content col-md-12">
+          <div class="block block-hkust-blocks block-hkust-simple-text">
+  <div class="wrapper">
+  
+      <h3>Photos of Communal Areas</h3>
+    
+  <div class="block-body " >
+          
+<div class="hkust-simple-text">
+  
+</div>
+      </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="layout layout--hkust-onecol layout--hkust-container">
+    <div class="page-container row">
+      <div class="wrapper">
+        <div  class="layout__region layout__region--content col-md-12">
+          <div class="block block-hkust-blocks block-hkust-simple-text">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+<div class="hkust-simple-text">
+  <table border="5" class="tablesaw tablesawstack" data-tablesaw-mode="stack">
+	<tbody>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LTA-counter.jpg"><img alt="LTA" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTA-counter.jpg"></a></p>
+
+			<p>4 counters<br>
+			Area outside Lecture Theatre A</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LTB-counter.jpg"><img alt="LT-B" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTB-counter.jpg"></a></p>
+
+			<p>3 counters<br>
+			Area outside Lecture Theatre B</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LTC-counter.jpg"><img alt="LTC" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTC-counter.jpg"></a></p>
+
+			<p>2 counters<br>
+			Area outside Lecture Theatre C</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LTD-counter.jpg"><img alt="LTD" border="0" data-entity-type data-entity-uuid longdesc="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTD-counter.jpg" src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTD-counter.jpg"></a></p>
+
+			<p>2 counters<br>
+			Area outside Lecture Theatre D</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LTE-counter.jpg"><img alt="LTE" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LTE-counter.jpg"></a></p>
+
+			<p>1 counter<br>
+			Area outside Lecture Theatre E</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/Atrium-A.jpg"><img alt="AtriumA" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Atrium-A.jpg"></a></p>
+
+			<p>Atrium "A1-A4" Counters<br>
+			Area facing escalators to LG1</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/Atrium-B.jpg"><img alt="AtriumB" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Atrium-B.jpg"></a></p>
+
+			<p>Atrium "B1-B4" Counters<br>
+			Area between Library and Lift No. 3</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/Atrium-C.jpg"><img alt="Atrium-C" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Atrium-C.jpg"></a></p>
+
+			<p>Atrium "C1-C4" Counters<br>
+			Area near Lift No. 2</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Atrium-smallflags.jpg"><img alt="Atrium-flags" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Atrium-smallflags.jpg"></a></p>
+
+			<p>Flags area in Atrium "D+E+F"<br>
+			Railings near escalator to LG1</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Atrium-banner-D.jpg"><img alt="BannerD-Mid" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Atrium-banner-D.jpg"></a></p>
+
+			<p>Banner area "D" in Atrium<br>
+			Wall facing escalator to LG1</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/LG1-leftwall.jpg"><img alt="LG1-leftwall" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LG1-leftwall.jpg"></a></p>
+
+			<p>Banner area "E" in Atrium<br>
+			Left wall next to escalator to LG1</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LG1-rightwall.jpg"><img alt="LG1-rightwall" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LG1-rightwall.jpg"></a></p>
+
+			<p>Banner area "F" in Atrium<br>
+			Right wall next to escalator to LG1</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Lift2-banner.jpg"><img alt="Lift2-banner" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Lift2-banner.jpg"></a></p>
+
+			<p>Banner area "H"<br>
+			Wall over Lift No. 2</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/concourse-overhead.jpg"><img alt="overhead" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/concourse-overhead.jpg"></a></p>
+
+			<p>Banner area "Others"<br>
+			Overhead wall in Concourse</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Lift3-banner.jpg"><img alt="Lift3-banner" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Lift3-banner.jpg"></a></p>
+
+			<p>Banner area "H"<br>
+			Wall over Lift No. 3</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Yellow-Wall.jpg"><img alt border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Yellow-Wall.jpg"></a></p>
+
+			<p>Banner area "J"<br>
+			Yellow wall outside ARR</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Hall1-flags.jpg"><img alt="hall1-flags" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Hall1-flags.jpg"></a></p>
+
+			<p>Flags area "L" in Hall I<br>
+			Railings &amp; ceilings of footbridge</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Hall2-flags.jpg"><img alt="hall2-flags" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Hall2-flags.jpg"></a></p>
+
+			<p>Flags area "L" in Hall II<br>
+			Railings &amp; ceilings of footbridge</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Hallbridge-banner-M.jpg"><img alt="footbridge-banner" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Hallbridge-banner-M.jpg"></a></p>
+
+			<p>Banner area "M"<br>
+			10/F lift lobby of Hall I footbridge</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/LG5-openarea.jpg"><img alt="LG5-openarea" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/LG5-openarea.jpg"></a></p>
+
+			<p>Open area at LG5<br>
+			(For mass games only)</p>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" bgcolor="#FFEEDD">
+			<p>&nbsp;</p>
+
+			<p><a data-entity-type data-entity-uuid href="/files/Amphitheatre.jpg"><img alt="amphitheatre" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Amphitheatre.jpg"></a></p>
+
+			<p>Amphitheatre</p>
+			</td>
+			<td align="center" bgcolor="#FFEEDD">
+			<p><a data-entity-type data-entity-uuid href="/files/Hall6.jpg"><img alt="Hall6" border="0" data-entity-type data-entity-uuid src="https://www.ab.ust.hk/fmo/Commual_Areas/Photos/Hall6.jpg"></a></p>
+
+			<p>Amphitheatre near UG Hall VI</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+</div>
+      </div>
+  </div>
+</div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+</article>
+
+  </div>
+
+    </div>	
+    
+    
+    
+  </main>
+
+    
+  <footer role="contentinfo">
+    <div class="wrapper">
+      
+
+  <div class="region region-footer">
+    <div id="block-footermenu" class="block block-block-content block-block-content50c521e5-b40f-4db6-b882-fb87e30b5c0e">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+            <div class="layout layout--onecol">
+    <div >
+      
+    </div>
+  </div>
+  <div class="footer-menu layout layout--hkust-onecol layout--hkust-25252525">
+    <div class="page-container row">
+        <div class="wrapper">
+            <div  class="region__empty layout__region layout__region--first col-md-3">
+              
+            </div>
+            <div  class="region__empty layout__region layout__region--second col-md-3">
+              
+            </div>
+            <div  class="region__empty layout__region layout__region--third col-md-3">
+              
+            </div>
+            <div  class="region__empty layout__region layout__region--forth col-md-3">
+                
+            </div>
+        </div>
+    </div>
+  </div>
+
+      </div>
+  </div>
+</div>
+<div id="block-hkustfooterblockaffiliate" class="block block-hkust-signature-affiliate block-footer-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          <div class="footer ">
+	<div class="content-locator">
+		<div class="site-col">
+						<div class="hkust-logo desktop">
+								<a href="https://www.ust.hk" target="_blank" rel="noreferrer"><img src="/profiles/ust/modules/custom/hkust_signature_affiliate/assets/images/hkust_logo_small.svg" alt="HKUST Logo" /></a>
+							</div>
+						<div class="site-pages">
+				<a class="page" href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement/" target="_blank" rel="noreferrer">Privacy</a><a class="page" href="/sitemap">Sitemap</a>
+
+															<div class="copyright desktop">Copyright © The Hong Kong University of Science and Technology. All rights reserved.</div>
+																		</div>
+		</div>
+
+				<div class="social-share-col">
+											<div class="text">Follow HKUST on</div>
+										<div class="icon-wrapper">
+				<a class="page" href="https://www.facebook.com/hkust/"  rel="noreferrer"><img src='/sites/default/files/menu_icons/s-icon-fb.svg' alt='Facebook'> <div class='visually-hidden'>Facebook</div> </a><a class="page" href="https://www.linkedin.com/school/hkust/"  rel="noreferrer"><img src='/sites/default/files/menu_icons/s-icon-in.svg' alt='LinkedIn'> <div class='visually-hidden'>LinkedIn</div> </a><a class="page" href="https://www.instagram.com/hkust"  rel="noreferrer"><img src='/sites/default/files/menu_icons/s-icon-ig.svg' alt='Instagram'> <div class='visually-hidden'>Instagram</div> </a><a class="page" href="https://www.youtube.com/user/hkust"  rel="noreferrer"><img src='/sites/default/files/menu_icons/s-icon-youtube.svg' alt='Youtube'> <div class='visually-hidden'>Youtube</div> </a><a class="page colorbox" href="/profiles/ust/modules/custom/hkust_signature_affiliate/assets/images/wechat_qrcode.JPG"  rel="noreferrer"><img src='/sites/default/files/menu_icons/wechat.png' alt='Wechat'> <div class='visually-hidden'>Wechat</div> </a>
+			</div>
+		</div>
+		
+				<div class="hkust-logo mobile">
+						<a href="https://www.ust.hk" target="_blank" rel="noreferrer"><img src="/profiles/ust/modules/custom/hkust_signature_affiliate/assets/images/hkust_logo_small.svg" alt="HKUST Logo" /></a>
+					</div>
+		
+		<div class="caring">
+			<span><img src="/profiles/ust/modules/custom/hkust_signature_affiliate/assets/images/5Year_caringLogo-01.png"></span>
+		</div>
+
+								<div class="copyright mobile">Copyright © The Hong Kong University of Science and Technology. All rights reserved.
+							</div>
+						</div>
+</div>
+      </div>
+  </div>
+</div>
+
+  </div>
+
+      <div class="region-split region-footer page-container">
+        <div class="col">
+        
+        </div>
+        <div class="col">
+        
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/2723","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxtkI1qxSAMhV_IO2Gw55HUpl1Wm5QmbvPtr9cqg1EEc3I-f5LEBKrFs8zooiQ5J_n1Q_w5My6QkznMIYpshDXsRyLgiP7ODOPGKrImDMCQilFU_99wn1tW8xModhnrJvvjq6MwJYmb-pY8rqSTBEWydRTeP651C6OwATGenTL-DPSSjSNbp0org-Wz1rksVFsy7If3-shbKyKolYSjlJYE8K9IvLrr9zCTRvnGs3hhrON0SnVEGA458jE6u_GcFjXc21ieehGmzw","theme":"hkust_style_a","theme_token":null},"ajaxTrustedUrl":{"\/":true},"google_analytics":{"account":"G-VZQQ429PBB","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":true},"simple_popup_blocks":{"settings":[]},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/node\/2322","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":null,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true,"unverified_scripts":["\/"]},"user":{"uid":0,"permissionsHash":"66c3e7539805a2d42ddb1c8840bc1bcd528688268c0116b2c15ba2e94ab976bb"}}</script>
+<script src="/profiles/ust/modules/contrib/jquery_once/lib/jquery_3.7.1_jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/profiles/ust/modules/contrib/jquery_once/lib/jquery-once-2.2.3/jquery.once.min.js?v=2.2.3"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/profiles/ust/libraries/colorbox/jquery.colorbox-min.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/contrib/colorbox/js/colorbox.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust_style_a/colorbox/hkust/colorbox_style.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?tq6dx1"></script>
+<script src="/profiles/ust/modules/contrib/google_analytics/js/google_analytics.js?v=10.6.20"></script>
+<script src="/core/misc/progress.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/debounce.js?v=10.6.20"></script>
+<script src="/core/misc/announce.js?v=10.6.20"></script>
+<script src="/core/misc/message.js?v=10.6.20"></script>
+<script src="/core/misc/ajax.js?v=10.6.20"></script>
+<script src="/sites/default/themes/contrib/stable/js/ajax.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/scripts.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/min/plugins.min.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/custom.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/hkust_blocks/libraries/jquery-ui/jquery-ui.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/hkust_blocks/libraries/slick/slick.min.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/hkust_blocks/js/tablesaw.stackonly.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/hkust_blocks/js/tablesaw-init.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/hkust_signature_affiliate/assets/js/font.js?v=10.6.20"></script>
+<script src="/profiles/ust/modules/contrib/hkust_signature_affiliate/assets/js/index.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust_style_a/js/libraries/imagesLoaded/imagesloaded.pkgd.min.js?tq6dx1"></script>
+<script src="/profiles/ust/themes/custom/hkust_style_a/js/libraries/masonry/masonry.pkgd.min.js?tq6dx1"></script>
+<script src="/profiles/ust/themes/custom/hkust_style_a/js/libraries/clamp/clamp.js?tq6dx1"></script>
+<script src="/profiles/ust/themes/custom/hkust_style_a/js/scripts.js?tq6dx1"></script>
+<script src="/profiles/ust/modules/contrib/simple_popup_blocks/js/simple_popup_blocks.js?v=10.6.20"></script>
+
+  </body>
+</html>

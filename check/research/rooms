@@ -1,0 +1,1607 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+<head>
+    <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3QBVDXJ32Z"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "G-3QBVDXJ32Z", {"groups":"default","page_placeholder":"PLACEHOLDER_page_location","allow_ad_personalization_signals":false});</script>
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>div#sliding-popup, div#sliding-popup .eu-cookie-withdraw-banner, .eu-cookie-withdraw-tab {background: #0779bf} div#sliding-popup.eu-cookie-withdraw-wrapper { background: transparent; } #sliding-popup h1, #sliding-popup h2, #sliding-popup h3, #sliding-popup p, #sliding-popup label, #sliding-popup div, .eu-cookie-compliance-more-button, .eu-cookie-compliance-secondary-button, .eu-cookie-withdraw-tab { color: #ffffff;} .eu-cookie-withdraw-tab { border-color: #ffffff;}</style>
+<link rel="icon" href="/profiles/ust/themes/custom/mtpc/favicon.png" type="image/vnd.microsoft.icon" />
+<link rel="alternate" hreflang="en" href="https://shrl.hkust.edu.hk/residential-halls/ug/ughall1" />
+<link rel="canonical" href="https://shrl.hkust.edu.hk/residential-halls/ug/ughall1" />
+<link rel="shortlink" href="https://shrl.hkust.edu.hk/node/150" />
+<link href="https://shrl.hkust.edu.hk/sites/default/files/hkust_theme_configs/css/styles.css?1797479802" rel="stylesheet" />
+<script src="https://shrl.hkust.edu.hk/sites/default/files/hkust_theme_configs/js/script.js?1797479802"></script>
+
+    <title>Residential Halls &amp; Hall Life - UG Hall 1 | Student Housing and Residential Life </title>
+    <link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/progress.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/ajax-progress.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/align.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/fieldgroup.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/container-inline.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/clearfix.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/details.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/hidden.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/item-list.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/js.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/nowrap.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/position-container.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/reset-appearance.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/resize.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-counter.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-counters.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/system-status-report-general-info.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/system/components/tablesort.module.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/eu_cookie_compliance/css/eu_cookie_compliance.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/custom/flips_core/assets/css/footer.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/modules/contrib/simple_popup_blocks/css/simple_popup_blocks.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/assets/vendor/normalize-css/normalize.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/stable/css/core/normalize-fixes.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/themes/contrib/classy/css/components/node.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/progress.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/action-links.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/breadcrumb.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/button.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/collapse-processed.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/container-inline.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/details.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/exposed-filters.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/field.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/form.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/icons.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/inline-form.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/item-list.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/link.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/links.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/menu.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/more-link.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/pager.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabledrag.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tableselect.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tablesort.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/tabs.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/textarea.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/css/components/ui-dialog.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/aos/aos.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/bgrins-spectrum/spectrum.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/slick/slick-theme.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/slick/slick.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/libs/fontawesome/css/all.min.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/fonts/muli/muli.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/legacy/styles.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/mtpc.min.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/defaults.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/desktop.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/tablet.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/mobile.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/ColorScheme/blue.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/profiles/ust/themes/custom/mtpc/css/Globals/CKstyle.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/global_css/defaults.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/desktop/styles.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/tablet/styles.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/mobile/styles.css?tq2sz3" />
+<link rel="stylesheet" media="all" href="/sites/default/files/mtpcbuild_global_theme/css/color_scheme/blue.css?tq2sz3" />
+
+    
+        <style>
+                                                        </style>
+</head>
+<body class="welcome-hall-page mtpc_layout_standard mtpc-page-id-150 path-node page-node-type-custom-page">
+<a href="#main-content" class="visually-hidden focusable skip-link">
+    Skip to main content
+</a>
+
+  <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div  class="layout-container standard shadow sticky whole">
+    <header role="banner"  class="standard shadow sticky whole">
+        <div class="branding">
+            <div class="wrapper">
+                  <div class="region region-header">
+    <div id="block-config-pages" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+                                                                                                      
+                                                                                <div class="config_pages config_pages--type--header-block config_pages--view-mode--full config_pages--header-block--full">
+
+        <!-- Drawer -->
+        <div class="drawer">
+            <div class="wrapper">
+                <div class="drawer-title">MORE ABOUT HKUST</div>
+                                <ul class="menu">
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/news" target="_blank" title="University News" data-drupal-link-system-path="https://www.ust.hk/news">University News</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/academics/list" target="_blank" title="Academic Departments A-Z" data-drupal-link-system-path="https://www.ust.hk/academics/list">Academic Departments A-Z</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/lifehkust" target="_blank" title="Life@HKUST" data-drupal-link-system-path="https://www.ust.hk/lifehkust">Life@HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://library.ust.hk/" target="_blank" title="Library" data-drupal-link-system-path="https://library.ust.hk/">Library</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/map-directions" target="_blank" title="Map &amp; Directions" data-drupal-link-system-path="https://www.ust.hk/map-directions">Map &amp; Directions</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://hkustcareers.ust.hk" target="_blank" title="Careers at HKUST" data-drupal-link-system-path="https://hkustcareers.ust.hk">Careers at HKUST</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://facultyprofiles.ust.hk" target="_blank" title="Faculty Profiles" data-drupal-link-system-path="https://facultyprofiles.ust.hk">Faculty Profiles</a>
+                        </li>
+                                            <li class="menu-item">
+                            <a href="https://www.ust.hk/about" target="_blank" title="About HKUST" data-drupal-link-system-path="https://www.ust.hk/about">About HKUST</a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+        <div class="search-layer">
+            <div class="search-layer-wrapper">
+                <form class="simpleform" data-drupal-selector="simpleform" action="/residential-halls/ug/ughall1" method="post" id="simpleform" accept-charset="UTF-8">
+  <div class="search_btn_wrapper"> <a href="#" class="search"> <i class="fa fa-times" aria-hidden="true"></i> <span class="visually-hidden">Search</span> </a></div><div class="js-form-item form-item js-form-type-textfield form-type-textfield js-form-item-keywords form-item-keywords form-no-label">
+        <input required="required" aria-label="Search keywords" data-drupal-selector="edit-keywords" type="text" id="edit-keywords" name="keywords" value="" size="60" maxlength="128" placeholder="Keyword" class="form-text" />
+
+        </div>
+<input autocomplete="off" data-drupal-selector="form-txyfhdihixiq0g-xe9o3tow-jfxyklkdyljave-7uea" type="hidden" name="form_build_id" value="form-TXYfHDiHIxiQ0g_Xe9O3TOW-JFxYKlkdYLJave_7UeA" />
+<input data-drupal-selector="edit-simpleform" type="hidden" name="form_id" value="SimpleForm" />
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="" class="button js-form-submit form-submit" />
+</div>
+
+</form>
+
+            </div>
+        </div>
+        <div class="mobile_menu_wrapper">
+            <div class="mobile_navigation">
+                <div class="cnt_close_menu_button">
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                    <span class="visually-hidden">Menu</span>
+                </div>
+                                
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-182 menu-item menu-item--expanded sub-full-width">
+                <a href="/about/contact-us" class="sub-full-width" data-drupal-link-system-path="node/159">About</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-227 menu-item no-submenu-items">
+                <a href="/about/about-shrlo" data-drupal-link-system-path="node/154">About SHRLO</a>
+                            </li>
+                                <li class="menu-icon menu-icon-329 menu-item no-submenu-items">
+                <a href="/about/governance" data-drupal-link-system-path="node/160">Governance</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/about/data-privacy" data-drupal-link-system-path="node/158">Data Privacy</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/about/contact-us" data-drupal-link-system-path="node/159">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-102 menu-item menu-item--expanded menu-item--active-trail">
+                <a href="/residential-halls">Residential Halls &amp; Hall Life</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/residential-halls/overview" data-drupal-link-system-path="node/153">Overview</a>
+                            </li>
+                                <li class="menu-icon menu-icon-330 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/residential-halls/ug" data-drupal-link-system-path="node/161">Undergraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-331 menu-item no-submenu-items">
+                <a href="/residential-halls/pg" data-drupal-link-system-path="node/226">Postgraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-332 menu-item no-submenu-items">
+                <a href="/residential-halls/hall-life" data-drupal-link-system-path="node/175">Hall Life</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-176 menu-item menu-item--expanded">
+                <a href="/admission-policy">Admission Policy </a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-333 menu-item no-submenu-items">
+                <a href="/admission-policy/ug" data-drupal-link-system-path="node/244">Undergraduate</a>
+                            </li>
+                                <li class="menu-icon menu-icon-334 menu-item no-submenu-items">
+                <a href="/admission-policy/pg" data-drupal-link-system-path="node/248">Postgraduate</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-328 menu-item menu-item--expanded">
+                <a href="/apply-for-housing">Apply for Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-335 menu-item no-submenu-items">
+                <a href="/apply-for-housing/ug" data-drupal-link-system-path="node/151">UG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-336 menu-item no-submenu-items">
+                <a href="/apply-for-housing/pg" data-drupal-link-system-path="node/199">PG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-380 menu-item no-submenu-items">
+                <a href="/apply-for-housing/info-for-staff">Information for Staff</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <a href="https://offcamphouse.hkust.edu.hk/">Off-Campus Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="https://offcamphouse.hkust.edu.hk" target="_blank">Homepage</a>
+                            </li>
+                                <li class="menu-icon menu-icon-573 menu-item no-submenu-items">
+                <a href="/off-campus-housing/test" data-drupal-link-system-path="node/833">Sunny House</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded">
+                <a href="/faq">FAQ</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-244 menu-item no-submenu-items">
+                <a href="/faq/ug-applicant-related" data-drupal-link-system-path="node/223">UG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-245 menu-item no-submenu-items">
+                <a href="/faq/pg-applicant-related" data-drupal-link-system-path="node/228">PG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-413 menu-item no-submenu-items">
+                <a href="/faq/residents-related" data-drupal-link-system-path="node/240">Residents Related</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+                                            </div>
+        </div>
+
+        <div class="mtpc_header mtpc_base sticky whole">
+            <!-- Top header -->
+                            <div class="top-header sticky">
+                    <div class="wrapper">
+                        <div class="top_head_left">
+                                                    </div>
+                        <div class="top_head_right">
+                                                                                                                            <div class="logout_button">
+                                        <a href="/user/login">Login</a>
+                                    </div>
+                                                                                        <!-- Drawer toggle -->
+                            <div class="drawer-toggle ">
+                                <i class="fa fa-chevron-up"></i>
+                            </div>
+                                                        <div class="mtpc_icons search_icon">
+                                <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            
+            <!-- Header Desktop -->
+            <div class="header sticky whole desktop ">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container lang_not_exists ">
+                            <div class="logos_left">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">  <img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20Bilingual%20Traditional%20Chinese.png" width="2291" height="531" alt="Student Housing and Residential Life Office" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two image_logo one_exists desktop_exists">
+                                                                                    <a href="/" class="field-group-link" target="">  <img width="" height="" src="/sites/default/files/2024-03/SHRLO%20Logo.svg" alt="Student Housing and Residential Life Office" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                                                            </div>
+                                                            </div>
+                            <div class="logos_right">
+                                                                                            </div>
+                        </div>
+                                                    <div class="second_layer lang_not_exists ">
+                                <div class="navigation navigation_bottom">
+                                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-182 menu-item menu-item--expanded sub-full-width">
+                <a href="/about/contact-us" class="sub-full-width" data-drupal-link-system-path="node/159">About</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-227 menu-item no-submenu-items">
+                <a href="/about/about-shrlo" data-drupal-link-system-path="node/154">About SHRLO</a>
+                            </li>
+                                <li class="menu-icon menu-icon-329 menu-item no-submenu-items">
+                <a href="/about/governance" data-drupal-link-system-path="node/160">Governance</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/about/data-privacy" data-drupal-link-system-path="node/158">Data Privacy</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/about/contact-us" data-drupal-link-system-path="node/159">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-102 menu-item menu-item--expanded menu-item--active-trail">
+                <a href="/residential-halls">Residential Halls &amp; Hall Life</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/residential-halls/overview" data-drupal-link-system-path="node/153">Overview</a>
+                            </li>
+                                <li class="menu-icon menu-icon-330 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/residential-halls/ug" data-drupal-link-system-path="node/161">Undergraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-331 menu-item no-submenu-items">
+                <a href="/residential-halls/pg" data-drupal-link-system-path="node/226">Postgraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-332 menu-item no-submenu-items">
+                <a href="/residential-halls/hall-life" data-drupal-link-system-path="node/175">Hall Life</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-176 menu-item menu-item--expanded">
+                <a href="/admission-policy">Admission Policy </a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-333 menu-item no-submenu-items">
+                <a href="/admission-policy/ug" data-drupal-link-system-path="node/244">Undergraduate</a>
+                            </li>
+                                <li class="menu-icon menu-icon-334 menu-item no-submenu-items">
+                <a href="/admission-policy/pg" data-drupal-link-system-path="node/248">Postgraduate</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-328 menu-item menu-item--expanded">
+                <a href="/apply-for-housing">Apply for Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-335 menu-item no-submenu-items">
+                <a href="/apply-for-housing/ug" data-drupal-link-system-path="node/151">UG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-336 menu-item no-submenu-items">
+                <a href="/apply-for-housing/pg" data-drupal-link-system-path="node/199">PG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-380 menu-item no-submenu-items">
+                <a href="/apply-for-housing/info-for-staff">Information for Staff</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <a href="https://offcamphouse.hkust.edu.hk/">Off-Campus Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="https://offcamphouse.hkust.edu.hk" target="_blank">Homepage</a>
+                            </li>
+                                <li class="menu-icon menu-icon-573 menu-item no-submenu-items">
+                <a href="/off-campus-housing/test" data-drupal-link-system-path="node/833">Sunny House</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded">
+                <a href="/faq">FAQ</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-244 menu-item no-submenu-items">
+                <a href="/faq/ug-applicant-related" data-drupal-link-system-path="node/223">UG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-245 menu-item no-submenu-items">
+                <a href="/faq/pg-applicant-related" data-drupal-link-system-path="node/228">PG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-413 menu-item no-submenu-items">
+                <a href="/faq/residents-related" data-drupal-link-system-path="node/240">Residents Related</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+                                </div>
+                                <div class="mtpc_icons search_icon">
+                                    <a href="#" class="search"><i class="fa fa-search" aria-hidden="true"></i><span class="visually-hidden">Search</span></a>
+                                </div>
+                            </div>
+                                            </div>
+                </div>
+            </div>
+
+            <!-- Header Mobile -->
+            <div class="header sticky whole mobile">
+                <div class="wrapper">
+                    <!-- Logos -->
+                    <div class="logos">
+                        <div class="logos_container">
+                            <div class="logos_left ">
+                                                                                                            <div class="logo_one show_vertical_line">
+                                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">  <img src="/sites/default/files/2026-03/Standard%2035A%20Logo%20-%20FC%20%28B%29%20Bilingual%20Traditional%20Chinese.png" width="2291" height="531" alt="Student Housing and Residential Life Office" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                        </div>
+                                                                                                                                        <div class="logo_two image_logo one_exists mobile_exists">
+                                                                                    <a href="/" class="field-group-link" target="">  <img width="" height="" src="/sites/default/files/2024-03/SHRLO%20Logo.svg" alt="Student Housing and Residential Life Office" loading="lazy" typeof="foaf:Image" />
+
+
+</a>
+                                                                            </div>
+                                                                                            </div>
+                            <div class="logos_right">
+                                <div class="responsive-menu-toggle">
+                                    <a aria-label="menu" class="mtpc_icons hamburger_menu menus-bar" href="#"><i class="fa fa-bars" aria-hidden="true"></i><span class="visually-hidden">Menu</span></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+                <div class="region-split region-header page-container">
+                    <div class="col">
+                        
+                    </div>
+                    <div class="col">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            </header>
+
+    
+
+    
+
+    
+
+    <main role="main">
+        <a id="main-content" tabindex="-1"></a>
+        
+        <div class="layout-content">
+            
+          
+  <div class="region region-content fixed-width">
+    <div data-drupal-messages-fallback class="hidden"></div>
+<article data-history-node-id="150" about="/residential-halls/ug/ughall1" class="node node--type-custom-page node--id-150 node--promoted node--view-mode-full">
+
+    
+        
+    <div class="node__content nid-150 mtpc_build_standard node-issue-">
+        
+
+    <div class="field field--name-field-mod-sections field--type-entity-reference-revisions field--label-visually_hidden">
+        <div class="field__label visually-hidden">Sections</div>
+                <div class="field__items mtpc-section ">
+                                        <div class="field__item mtpc-section-item mtpc-section-item--1">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9667 {
+                                                 background-color: rgb(159, 159, 145);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9667"
+                                                 class="mtpc-1col-section hall-title-background-color mtpc_standard fixed-width paragraph-id-9667"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'></div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--2">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9668 {
+                                                 background-color: rgb(242, 242, 239);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9668"
+                                                 class="mtpc-1col-section description-background-color mtpc_standard fixed-width paragraph-id-9668"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'></div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--3">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9669 {
+                                                 background-color: rgb(255, 255, 255);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9669"
+                                                 class="mtpc-1col-section education-background-color mtpc_standard fixed-width paragraph-id-9669"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'></div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--4">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9672 {
+                                                                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9672"
+                                                 class="mtpc-1col-section hall-title-section space-top-50 space-bottom-0 mtpc_standard fixed-width paragraph-id-9672"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9670"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-top-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p class="custom-breadcrumb">Residential Halls &amp; Hall Life / Undergraduate Housing /</p>
+
+<h1 class="page-title-white"><span style="color:#ffffff;">Welcome to <strong>UG Hall I</strong></span></h1>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9671"
+                        data-aos="fade-up"
+              data-aos-delay="0"
+              data-aos-duration="500"
+              data-aos-easing="linear"
+              data-aos-mirror="false"
+              data-aos-once="false"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block hall-number i"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>1</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--5">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9679 {
+                                                 background-color: rgb(201, 201, 190);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9679"
+                                                 class="mtpc-1col-section hall-slideshow-section mtpc_standard fixed-width paragraph-id-9679"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+
+
+        <div id="paragraph-id-9677"  class="paragraph paragraph--type--mod-slideshow-block paragraph--view-mode--default mtpc-block mtpc-block-slideshow-block position-custom">
+                                                                                                                                                                                                                                                <div class="slick_slideshow" data-tspeed="500" data-slick='{
+        "autoplay": true,
+        "autoplaySpeed": 3000,
+        "infinite": true,
+        "speed": 500,
+        "dots": true,
+        "dotsClass" : "slick-dots circle",
+        "arrows": false,
+        "fade": false,
+        "adaptiveHeight": true
+        }'>
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        <div class="slideshow_item">
+                                <div class="mtpc_slide_item_container image_slide">
+                                                                                                                                                                                                                                                                                                    <img src="/sites/default/files/2024-02/hall-i-1-banner.jpg" alt="Image Slideshow">                                                                                                            </div>
+                            </div>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        </div>
+    </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+            id="paragraph-id-9678"
+                         class="paragraph paragraph--type--mtpc-next-previous paragraph--view-mode--default mtpc-block mtpc-block-next-previous"
+    >
+                                                                                                        <style>
+                        .mtpc-block-next-previous .next-previous-wrapper .btn-id-9678 {
+             background-color: rgba(0,0,0,0);
+             border-color: #cccccc;
+             color: #999999;
+                        }
+
+                                    .mtpc-block-next-previous .next-previous-wrapper .btn-id-9678:hover {
+             background-color: #999999;
+             border-color: #999999;
+             color: #ffffff;
+                        }
+
+                    </style>
+        <div class="next-previous-wrapper">
+            <div class="previous_link">
+                                    <a href="/residential-halls/ug/ughall-jch" class="np_btn p_ptn btn-id-9678" title=""></a>
+                            </div>
+
+            <div class="next_link">
+                                    <a href="/residential-halls/ug/ughall2" class="np_btn n_ptn btn-id-9678" title=""></a>
+                            </div>
+        </div>
+    </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--6">
+
+            <div class="paragraph paragraph--type--mod-two-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9682 {
+                                                                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9682"
+                                                 class="mtpc-2col-section hall-description-section l55_45  space-top-50 mtpc_standard paragraph-id-9682"
+                >
+                    <div class='mtpc-2col-section-wrapper'>
+                        <div class='mtpc-2col-item mtpc-2col-item--1'>
+  <div class="field field--name-field-mod-2-col-container-1 field--type-entity-reference-revisions field--label-visually_hidden">
+    <div class="field__label visually-hidden">Left Column</div>
+          <div class="field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9680"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-top-50 space-bottom-50"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>Undergraduate Hall I occupies a wing of a building located at the mid-level of the campus. Another wing of the building is Stephen Kam Chuen Cheong Hall (SKCC Hall). Although physically located in one composite building, the two halls have separate entrances. 554 students can be accommodated in the double rooms in UG Hall I.</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              </div>
+      </div>
+</div>
+                        <div class='mtpc-2col-item mtpc-2col-item--2'>
+  <div class="field field--name-field-mod-2-col-container-2 field--type-entity-reference-revisions field--label-visually_hidden">
+    <div class="field__label visually-hidden">Right Column</div>
+          <div class="field__items">
+              <div class="field__item">                                    <div
+            id="paragraph-id-9681"
+                         class="paragraph paragraph--type--youtube-block paragraph--view-mode--default"
+    >
+                                                        <div class="paragraph paragraph--type--youtube-block paragraph--view-mode--default field__item mtpc-youtube yt-pid-9681 space-top-50" data-pid="9681">
+                            </div>
+            </div>
+</div>
+              </div>
+      </div>
+</div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--7">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9686 {
+                                                 background-color: rgb(255, 255, 255);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9686"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-100 mtpc_standard fixed-width paragraph-id-9686"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9683"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-bottom-40"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p class="sub-title-small">Hall Education Team - UG HALL I</p>
+
+<p>When you live with us, you will have a holistic mentoring team supporting you all along the way. Each hall has a Residence Master who is a full-time faculty of the University and lives in the hall together with hall residents. The main role of the Residence Master is to provide intellectual and pastoral guidance and organize activities that will facilitate learning in the affiliated hall. The Residence Master is assisted by a&nbsp;Residential Life Officer and a group of Postgraduate Hall Tutors.<br>
+<br>
+<strong>Inquiry:</strong> <strong><a href="mailto:ughi@ust.hk">ughi@ust.hk</a></strong></p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+            id="paragraph-id-9685"
+                         class="paragraph paragraph--type--mod-accordian paragraph--view-mode--default mtpc-block mtpc-block-image-block  bg-color-light-yellow"
+    >
+                    
+
+    <div class="field field--name-field-mod-container0 field--type-entity-reference-revisions field--label-visually_hidden mtpc-block mtpc-block-accordian-block">
+        <div class="field__label visually-hidden">Container</div>
+                <div class="mtpc-block-accordian-item-wrapper icon">
+                                                        <div class="mtpc-accordian-item mtpc-accordian-item--1 collapsed" data-accordion-id="1" data-expand-icon="" data-collapse-icon="" data-list-style="icon" data-fa-style="fa_pro">
+                                                                                <div
+            id="paragraph-id-9684"
+                         class="paragraph paragraph--type--mod-accordian-item paragraph--view-mode--default paragraph-id-9684"
+    >
+                    
+
+                    <div class="field field--name-field-mtpc-accordion-title field--type-string-long field--label-hidden mtpc-block-accordian-block-title">
+                    <div class="field field--name-field-mtpc-accordion-title field--type-string-long field--label-hidden field__item question-container">
+                <div class="accordion-question">Let&#039;s get to know your Residence Master, Residential Life Officer and Tutors! </div>
+            </div>
+                </div>
+    
+
+  <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-block-accordian-block-description">
+    <div class="field__label visually-hidden">Text Area</div>
+              <div class="field__item"><table border="1" cellpadding="1" cellspacing="1" class="profile-image" style="width:100%;">
+	<tbody>
+		<tr>
+			<td><img alt data-entity-type="file" data-entity-uuid="ddc5d619-2c41-4a1c-9b52-8c49da3db3d5" height="240" src="/sites/default/files/inline-images/Mr%20Jame%20Fong.png" width="180" loading="lazy"></td>
+			<td>
+			<p class="table-profile-name">Mr&nbsp;James Fong</p>
+
+			<p><strong>Residence Master of UG Hall I</strong></p>
+
+			<p>Tel: 2358 6157</p>
+
+			<p>Email: <a href="mailto:jamesfong@ust.hk">jamesfong@ust.hk</a></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table class="gray-line-table team" style="width:100%;">
+	<caption>Residential Life Officer</caption>
+	<thead>
+		<tr>
+			<th scope="col">Name</th>
+			<th scope="col">Tel</th>
+			<th scope="col">Email</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td data-label="Name"><strong>Ms Meg TSANG</strong></td>
+			<td data-label="Tel">3469 3530</td>
+			<td data-label="Email"><a href="mailto:megtsang@ust.hk">megtsang@ust.hk</a></td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+<table class="gray-line-table team" style="width:100%;">
+	<caption>Hall Tutor Team&nbsp;(Term Commencing 15 August 2026)</caption>
+	<thead>
+		<tr>
+			<th scope="col">Name</th>
+			<th scope="col">Tutor</th>
+			<th scope="col">Room</th>
+			<th scope="col">Email</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td data-label="Name">BAE, Juyoung</td>
+			<td data-label="Tutor">1/F</td>
+			<td data-label="Room">123</td>
+			<td data-label="Email"><a href="mailto:jbaeaa@connect.ust.hk">jbaeaa@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">KIM, Minseong</td>
+			<td data-label="Tutor">2/F</td>
+			<td data-label="Room">202</td>
+			<td data-label="Email"><a href="mailto:mkimaq@connect.ust.hk">mkimaq@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">BAO, Yuxin</td>
+			<td data-label="Tutor">3/F</td>
+			<td data-label="Room">323</td>
+			<td data-label="Email"><a href="mailto:ybaoak@connect.ust.hk">ybaoak@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">LE, Tran Dang Khoi</td>
+			<td data-label="Tutor">4/F</td>
+			<td data-label="Room">402</td>
+			<td data-label="Email"><a href="mailto:tdkle@connect.ust.hk">tdkle@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">HSU, Ke-cheng</td>
+			<td data-label="Tutor">5/F</td>
+			<td data-label="Room">523</td>
+			<td data-label="Email"><a href="mailto:khsu@connect.ust.hk">khsu@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">TAN, Liang Xun</td>
+			<td data-label="Tutor">6/F</td>
+			<td data-label="Room">602</td>
+			<td data-label="Email"><a href="mailto:lxtanaa@connect.ust.hk">lxtanaa@connect.ust.hk</a></td>
+		</tr>
+		<tr>
+			<td data-label="Name">CASTRO, Johanne Rei Reyes</td>
+			<td data-label="Tutor">7/F &amp; 8/F</td>
+			<td data-label="Room">810</td>
+			<td data-label="Email"><a href="mailto:jrcastro@connect.ust.hk">jrcastro@connect.ust.hk</a></td>
+		</tr>
+	</tbody>
+</table>
+</div>
+          </div>
+
+            </div>
+
+                                    </div>
+                                </div>
+            </div>
+
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--8">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9689 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9689"
+                                                 class="mtpc-1col-section space-bottom-0 space-top-100 mtpc_standard fixed-width paragraph-id-9689"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9687"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-bottom-50"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p class="sub-title-small">Hall Facilities</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9688"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block tab-selector-wrapper mobile-dropdown-style"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><ul>
+	<li><a class="active" href="#bedroom">Bedroom</a></li>
+	<li><a href="#common-room">Common Room</a></li>
+	<li><a href="#pantry">Pantry</a></li>
+	<li><a href="#bathroom">Bathroom</a></li>
+	<li><a href="#laundry">Laundry</a></li>
+</ul>
+</div>
+                            </div>
+
+      </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--9">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9695 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9695"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-30 bedroom tab-selector-content  mtpc_standard fixed-width paragraph-id-9695"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9690"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block  space-bottom-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>All bedrooms in UG Hall I are fully furnished and air-conditioned.<br>
+A room is shared by two students. A chair, a desk, a wardrobe, a shoe cabinet, a bookshelf, an internet outlet port and a bed with mattress are provided in the room for each resident. Electronic meters are installed for the air conditioners and residents are charged according to actual electricity consumption.</p>
+
+<p><strong>Reference Mattress Size</strong> (cm): 190.5 x 78.7 x 10.2</p>
+
+<p><strong>Bedspace Index</strong><br>
+<strong>L</strong>: Lower Bed on the left&nbsp;<br>
+<strong>R</strong>: Lower Bed on the right<br>
+<em>(Orientation is based on when entering the room)</em></p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+                         class="paragraph paragraph--type--mod-image-grid paragraph--view-mode--default mtpc-block mtpc-block-image-block grid-id-9694"
+    >
+                                                                                                        <div id="paragraph-id-9694" class="mtpc-block-image-grid-item-wrapper mtpc-image-grid-layout-large">
+                                                                                                                                                                                                                                                                                                <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--1 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/badroom.jpg?itok=3GkaPnmy" class="main_img" alt="badroom"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--2 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/badroom1.jpg?itok=s0zqMuOR" class="main_img" alt="badroom"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--3 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/badroom2.jpg?itok=yEja1cCN" class="main_img" alt="badroom"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                        </div>
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--10">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9701 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9701"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-30 common-room tab-selector-content d-none   mtpc_standard fixed-width paragraph-id-9701"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9696"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-bottom-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>There is a common room on each floor where residents can meet and socialize. Television, drinking fountain, refrigerator, microwave oven, newspapers and telephone are provided.</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+                         class="paragraph paragraph--type--mod-image-grid paragraph--view-mode--default mtpc-block mtpc-block-image-block grid-id-9700"
+    >
+                                                                                                        <div id="paragraph-id-9700" class="mtpc-block-image-grid-item-wrapper mtpc-image-grid-layout-large">
+                                                                                                                                                                                                                                                                                                <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--1 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/common-room.jpg?itok=RVXFq5WO" class="main_img" alt="common-room"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--2 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/common-room1.jpg?itok=wa8cxqb-" class="main_img" alt="common-room"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--3 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/common-room2.jpg?itok=QD587hqb" class="main_img" alt="common-room"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                        </div>
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--11">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9707 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9707"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-30 pantry tab-selector-content d-none mtpc_standard fixed-width paragraph-id-9707"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9702"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block   space-bottom-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>A pantry is located beside the lift lobby. It is equipped with a sink, refrigerator and microwave oven. There are no cooking facilities in the pantry nor in any other areas in the hall premises.</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+                         class="paragraph paragraph--type--mod-image-grid paragraph--view-mode--default mtpc-block mtpc-block-image-block grid-id-9706"
+    >
+                                                                                                        <div id="paragraph-id-9706" class="mtpc-block-image-grid-item-wrapper mtpc-image-grid-layout-large">
+                                                                                                                                                                                                                                                                                                <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--1 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/pantry.jpg?itok=zzblj7yy" class="main_img" alt="pantry"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--2 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/pantry1.jpg?itok=Hf1XY74j" class="main_img" alt="pantry"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--3 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/pantry2.jpg?itok=-9CNYEvA" class="main_img" alt="pantry"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                        </div>
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--12">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9713 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9713"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-30 bathroom tab-selector-content d-none mtpc_standard fixed-width paragraph-id-9713"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9708"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block  space-bottom-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>Each floor has two toilets equipped with shower facilities. Hot water is provided.</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+                         class="paragraph paragraph--type--mod-image-grid paragraph--view-mode--default mtpc-block mtpc-block-image-block grid-id-9712"
+    >
+                                                                                                        <div id="paragraph-id-9712" class="mtpc-block-image-grid-item-wrapper mtpc-image-grid-layout-large">
+                                                                                                                                                                                                                                                                                                <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--1 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/bedroom.jpg?itok=gyaoRLyp" class="main_img" alt="bedroom"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--2 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/bedroom1.jpg?itok=ECzRI1AU" class="main_img" alt="bedroom1"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--3 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/bedroom2.jpg?itok=1gJWeK9J" class="main_img" alt="bedroom"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                        </div>
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--13">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-9719 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-9719"
+                                                 class="mtpc-1col-section space-top-0 space-bottom-30 laundry tab-selector-content d-none mtpc_standard fixed-width paragraph-id-9719"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-9714"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block space-bottom-30"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p>The laundry is shared with the residents living in Stephen Kam Chuen Cheong Hall and it is equipped with 10 washing machines and 10 drying machines. All are smart-card operated. Irons and ironing boards are provided upon request and subject to availability.</p>
+</div>
+                            </div>
+
+      </div>
+</div>
+              <div class="field__item">
+
+                                    <div
+                         class="paragraph paragraph--type--mod-image-grid paragraph--view-mode--default mtpc-block mtpc-block-image-block grid-id-9718"
+    >
+                                                                                                        <div id="paragraph-id-9718" class="mtpc-block-image-grid-item-wrapper mtpc-image-grid-layout-large">
+                                                                                                                                                                                                                                                                                                <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--1 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/laundry.jpg?itok=MNPSHzxS" class="main_img" alt="laundry"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                        <div class="mtpc-image-grid-block-item mtpc-image-grid-block-item--2 effect-fade zoom-disabled">
+                            <a href="" target="" class="inner-item no-link">
+                                <div class="grid_main_image effect-fade zoom-disabled">
+                                    <img src="/sites/default/files/styles/image_grid/public/2024-03/laundry1.jpg?itok=jc34yeeG" class="main_img" alt="laundry1"/>
+                                                                    </div>
+                                                            </a>
+                        </div>
+                                                                                                                                                                                                                                                                                                    </div>
+            </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                            <div class="field__item mtpc-section-item mtpc-section-item--14">
+            <div class="paragraph paragraph--type--mod-one-column-section paragraph--view-mode--default">
+                            <style>
+                                        .paragraph-id-10282 {
+                                                 background-color: rgb(242, 241, 234);                    }
+                                                        </style>
+                                                                                                                                                <div
+                        id="paragraph-id-10282"
+                                                 class="mtpc-1col-section mtpc_standard fixed-width paragraph-id-10282"
+                >
+                    <div class='mtpc-1col-section-wrapper fixed-width'>
+                        <div class='mtpc-1col-item mtpc-1col-item--1'>
+      <div class="field field--name-field-mod-1-col-container field--type-entity-reference-revisions field--label-hidden field__items">
+              <div class="field__item">
+
+                                  <div
+          id="paragraph-id-10281"
+                     class="paragraph paragraph--type--mod-text-area paragraph--view-mode--default mtpc-block mtpc-block-textarea-block  bottom-link-content"
+  >
+          
+
+    <div class="field field--name-field-mod-long-fmt field--type-text-long field--label-visually_hidden mtpc-textarea mtpc-block-textare-block-textarea">
+        <div class="field__label visually-hidden">Text Area</div>
+                                    <div class="field__item"><p><a href="/residential-halls/ug"><i class="fal fa-angle-left">&nbsp;</i>Undergraduate Housing</a></p>
+</div>
+                            </div>
+
+      </div>
+</div>
+          </div>
+  </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+                                </div>
+            </div>
+
+    </div>
+
+</article>
+
+  </div>
+
+        </div>
+        
+        
+        
+    </main>
+
+    
+    <footer role="contentinfo">
+        <div class="wrapper">
+            
+
+  <div class="region region-footer">
+    <nav role="navigation" aria-labelledby="block-mainnavigation-menu" id="block-mainnavigation" class="block block-menu navigation menu--main">
+            
+  <h2 class="visually-hidden" id="block-mainnavigation-menu">Main navigation</h2>
+  
+
+        
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-182 menu-item menu-item--expanded sub-full-width">
+                <a href="/about/contact-us" class="sub-full-width" data-drupal-link-system-path="node/159">About</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-227 menu-item no-submenu-items">
+                <a href="/about/about-shrlo" data-drupal-link-system-path="node/154">About SHRLO</a>
+                            </li>
+                                <li class="menu-icon menu-icon-329 menu-item no-submenu-items">
+                <a href="/about/governance" data-drupal-link-system-path="node/160">Governance</a>
+                            </li>
+                                <li class="menu-icon menu-icon-230 menu-item no-submenu-items">
+                <a href="/about/data-privacy" data-drupal-link-system-path="node/158">Data Privacy</a>
+                            </li>
+                                <li class="menu-icon menu-icon-231 menu-item no-submenu-items">
+                <a href="/about/contact-us" data-drupal-link-system-path="node/159">Contact Us</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-102 menu-item menu-item--expanded menu-item--active-trail">
+                <a href="/residential-halls">Residential Halls &amp; Hall Life</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-234 menu-item no-submenu-items">
+                <a href="/residential-halls/overview" data-drupal-link-system-path="node/153">Overview</a>
+                            </li>
+                                <li class="menu-icon menu-icon-330 menu-item menu-item--active-trail no-submenu-items">
+                <a href="/residential-halls/ug" data-drupal-link-system-path="node/161">Undergraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-331 menu-item no-submenu-items">
+                <a href="/residential-halls/pg" data-drupal-link-system-path="node/226">Postgraduate Housing</a>
+                            </li>
+                                <li class="menu-icon menu-icon-332 menu-item no-submenu-items">
+                <a href="/residential-halls/hall-life" data-drupal-link-system-path="node/175">Hall Life</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-176 menu-item menu-item--expanded">
+                <a href="/admission-policy">Admission Policy </a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-333 menu-item no-submenu-items">
+                <a href="/admission-policy/ug" data-drupal-link-system-path="node/244">Undergraduate</a>
+                            </li>
+                                <li class="menu-icon menu-icon-334 menu-item no-submenu-items">
+                <a href="/admission-policy/pg" data-drupal-link-system-path="node/248">Postgraduate</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-328 menu-item menu-item--expanded">
+                <a href="/apply-for-housing">Apply for Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-335 menu-item no-submenu-items">
+                <a href="/apply-for-housing/ug" data-drupal-link-system-path="node/151">UG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-336 menu-item no-submenu-items">
+                <a href="/apply-for-housing/pg" data-drupal-link-system-path="node/199">PG Housing Application</a>
+                            </li>
+                                <li class="menu-icon menu-icon-380 menu-item no-submenu-items">
+                <a href="/apply-for-housing/info-for-staff">Information for Staff</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-224 menu-item menu-item--expanded">
+                <a href="https://offcamphouse.hkust.edu.hk/">Off-Campus Housing</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-242 menu-item no-submenu-items">
+                <a href="https://offcamphouse.hkust.edu.hk" target="_blank">Homepage</a>
+                            </li>
+                                <li class="menu-icon menu-icon-573 menu-item no-submenu-items">
+                <a href="/off-campus-housing/test" data-drupal-link-system-path="node/833">Sunny House</a>
+                            </li>
+            </ul>
+        
+                            </li>
+                                <li class="menu-icon menu-icon-226 menu-item menu-item--expanded">
+                <a href="/faq">FAQ</a>
+                                    <span class="arrow-right"></span>
+                                                <ul class="menu submenu multiple_items">
+                                        <li class="menu-icon menu-icon-244 menu-item no-submenu-items">
+                <a href="/faq/ug-applicant-related" data-drupal-link-system-path="node/223">UG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-245 menu-item no-submenu-items">
+                <a href="/faq/pg-applicant-related" data-drupal-link-system-path="node/228">PG Applicant Related</a>
+                            </li>
+                                <li class="menu-icon menu-icon-413 menu-item no-submenu-items">
+                <a href="/faq/residents-related" data-drupal-link-system-path="node/240">Residents Related</a>
+                            </li>
+            </ul>
+        
+                            </li>
+            </ul>
+        
+
+
+  </nav>
+<div id="block-config-pages-2" class="block block-config-pages block-config-pages-block">
+  <div class="wrapper">
+  
+    
+  <div class="block-body " >
+          
+
+
+    <a href="#" id="back-to-top" title="Back to top" aria-label="back to top"><i class="far fa-angle-up"></i></a>
+<div class="config_pages config_pages--type--footer-block config_pages--view-mode--full config_pages--footer-block--full">
+    <div class="mtpc_footer mtpc_build_standard">
+        <div class="wrapper">
+            <div class="footer_desktop">
+                <div class="footer_left">
+                                            <div class="footer_logo">
+                            <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">  <img width="" height="" src="/sites/default/files/2020-07/in_UST_Eng_white_11_3.svg" alt="HKUST" title="HKUST" loading="lazy" typeof="foaf:Image" />
+
+</div>
+      </a>
+                        </div>
+                                        <div class="footer_menu_text">
+                                                                                    <div class="footer_menu">
+                                    
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-162 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+                                <li class="menu-icon menu-icon-180 menu-item no-submenu-items">
+                <a href="/sitemap" data-drupal-link-system-path="sitemap">Sitemap</a>
+                            </li>
+            </ul>
+        
+
+
+                                </div>
+                                                                                        <div class="footer_text">
+                                    
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © HKUST. All rights reserved. Powered by <a href="https://mtpc.hkust.edu.hk" target="_blank">MTPC</a>.</p>
+</div>
+      
+                                </div>
+                                                                        </div>
+                </div>
+                <div class="footer_right">
+                                            <div class="social_container">
+                            <div class="social_caption standard">
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow HKUST on</div>
+      </div>
+                            <div class="footer_social">
+                                                                                                                                                                                                                    <a href="https://www.facebook.com/hkust/" class="no_class standard" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.instagram.com/hkust" class="no_class standard" target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                                                                    <a href="https://www.ust.hk/sites/default/files/menu_icons/IMG_5246.JPG" class="no_class standard" target="_blank"><i class="fab fa-weixin"></i></a>
+                                                            </div>
+                        </div>
+                                                        </div>
+            </div>
+            <div class="footer_mobile">
+                                                            <div class="footer_menu">
+                            
+        <ul class="menu">
+                                    <li class="menu-icon menu-icon-162 menu-item no-submenu-items">
+                <a href="https://dataprivacy.ust.hk/university-data-privacy-policy-statement">Privacy</a>
+                            </li>
+                                <li class="menu-icon menu-icon-180 menu-item no-submenu-items">
+                <a href="/sitemap" data-drupal-link-system-path="sitemap">Sitemap</a>
+                            </li>
+            </ul>
+        
+
+
+                        </div>
+                                                                        <div class="social_caption standard">
+            <div class="field field--name-field-mtpc-follow-us-text field--type-string field--label-hidden field__item">Follow HKUST on</div>
+      </div>
+                    <div class="footer_social standard">
+                                                                                                                                                                    <a href="https://www.facebook.com/hkust/" class="no_class standard" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                                                                                                                                                                    <a href="https://www.instagram.com/hkust" class="no_class standard" target="_blank"><i class="fab fa-instagram"></i></a>
+                                                                                                                                                                    <a href="https://www.linkedin.com/school/hkust/" class="no_class standard" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                                                                                                                                                    <a href="https://www.youtube.com/user/hkust" class="no_class standard" target="_blank"><i class="fab fa-youtube"></i></a>
+                                                                                                                                                                    <a href="https://www.ust.hk/sites/default/files/menu_icons/IMG_5246.JPG" class="no_class standard" target="_blank"><i class="fab fa-weixin"></i></a>
+                                            </div>
+                                                    <div class="footer_logo">
+                        <a href="https://hkust.edu.hk/" class="field-group-link" target="_blank">
+            <div class="field field--name-field-logo field--type-image field--label-hidden field__item">  <img width="" height="" src="/sites/default/files/2020-07/in_UST_Eng_white_11_3.svg" alt="HKUST" title="HKUST" loading="lazy" typeof="foaf:Image" />
+
+</div>
+      </a>
+                    </div>
+                                                    <div class="footer_text standard">
+                        
+            <div class="clearfix text-formatted field field--name-field-copyright field--type-text-long field--label-hidden field__item"><p>Copyright © HKUST. All rights reserved. Powered by <a href="https://mtpc.hkust.edu.hk" target="_blank">MTPC</a>.</p>
+</div>
+      
+                    </div>
+                            </div>
+        </div>
+    </div>
+</div>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+
+            <div class="region-split region-footer page-container">
+                <div class="col">
+                    
+                </div>
+                <div class="col">
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+  </div>
+
+
+<script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/150","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxtj9EKwzAIRX8oLJ8kJnFpqI0SDaN_v9AOBmNPnnsU4WZGszN2KRRoQhbZG61xKDfsmeI_CYWeONnDk5vaWgyKCY1CFalMgB359JYt_oqw7dP8Pr4QOr0sfnE9607dw-GaI4rdkIVlgLa807iN8Qof9JNbr1dIs3GBypKQwTc6KN4hKA6sA3WzWMZU5MfXPGbXmbjZRiVYWz0JVHQqJJa8W_zjgp3mdFxd3k7agRg","theme":"mtpc","theme_token":null},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"google_analytics":{"account":"G-3QBVDXJ32Z","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":true},"simple_popup_blocks":{"settings":[]},"eu_cookie_compliance":{"cookie_policy_version":"1.0.0","popup_enabled":true,"popup_agreed_enabled":false,"popup_hide_agreed":false,"popup_clicking_confirmation":false,"popup_scrolling_confirmation":false,"popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy clicking any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","use_mobile_message":false,"mobile_popup_html_info":"\u003Cdiv aria-labelledby=\u0022popup-text\u0022  class=\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n        \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EBy tapping any link on this page you are giving your consent for us to set cookies.\u003C\/p\u003E\n\n              \u003Cbutton type=\u0022button\u0022 class=\u0022find-more-button eu-cookie-compliance-more-button\u0022\u003EMore info\u003C\/button\u003E\n          \u003C\/div\u003E\n\n    \n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n            \u003Cbutton type=\u0022button\u0022 class=\u0022agree-button eu-cookie-compliance-secondary-button\u0022\u003EOK, I agree\u003C\/button\u003E\n              \u003Cbutton type=\u0022button\u0022 class=\u0022decline-button eu-cookie-compliance-default-button\u0022\u003ENo, thanks\u003C\/button\u003E\n          \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","mobile_breakpoint":768,"popup_html_agreed":false,"popup_use_bare_css":false,"popup_height":"auto","popup_width":"100%","popup_delay":1000,"popup_link":"\/node\/2322","popup_link_new_window":true,"popup_position":false,"fixed_top_position":true,"popup_language":"en","store_consent":false,"better_support_for_screen_readers":false,"cookie_name":"","reload_page":false,"domain":"","domain_all_sites":false,"popup_eu_only":false,"popup_eu_only_js":false,"cookie_lifetime":100,"cookie_session":null,"set_cookie_session_zero_on_disagree":0,"disagree_do_not_show_popup":false,"method":"opt_in","automatic_cookies_removal":true,"allowed_cookies":"","withdraw_markup":"\u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-tab\u0022\u003EPrivacy settings\u003C\/button\u003E\n\u003Cdiv aria-labelledby=\u0022popup-text\u0022 class=\u0022eu-cookie-withdraw-banner\u0022\u003E\n  \u003Cdiv class=\u0022popup-content info eu-cookie-compliance-content\u0022\u003E\n    \u003Cdiv id=\u0022popup-text\u0022 class=\u0022eu-cookie-compliance-message\u0022 role=\u0022document\u0022\u003E\n      \u003Ch2\u003EWe use cookies on this site to enhance your user experience\u003C\/h2\u003E\n\u003Cp\u003EYou have given your consent for us to set cookies.\u003C\/p\u003E\n\n    \u003C\/div\u003E\n    \u003Cdiv id=\u0022popup-buttons\u0022 class=\u0022eu-cookie-compliance-buttons\u0022\u003E\n      \u003Cbutton type=\u0022button\u0022 class=\u0022eu-cookie-withdraw-button \u0022\u003EWithdraw consent\u003C\/button\u003E\n    \u003C\/div\u003E\n  \u003C\/div\u003E\n\u003C\/div\u003E","withdraw_enabled":false,"reload_options":0,"reload_routes_list":"","withdraw_button_on_info_popup":false,"cookie_categories":[],"cookie_categories_details":[],"enable_save_preferences_button":true,"cookie_value_disagreed":"0","cookie_value_agreed_show_thank_you":"1","cookie_value_agreed":"2","containing_element":"body","settings_tab_enabled":false,"olivero_primary_button_classes":"","olivero_secondary_button_classes":"","close_button_action":"close_banner","open_by_default":true,"modules_allow_popup":true,"hide_the_banner":false,"geoip_match":true},"field_group":{"Custom Link":{"mode":"default","context":"view","settings":{"target":"field_link","custom_uri":"","target_attribute":"default","id":"","classes":""}}},"user":{"uid":0,"permissionsHash":"c492bf962333517891cd7218088de553cfe48f35264c79fd908343f829dde102"}}</script>
+<script src="/profiles/ust/modules/contrib/jquery_once/lib/jquery_3.7.1_jquery.min.js?v=3.7.1"></script>
+<script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.js?v=10.6.20"></script>
+<script src="/core/misc/drupal.init.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/plugins/mcustomscrollbar/jquery.mCustomScrollbar.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.3.0"></script>
+<script src="/core/assets/vendor/js-cookie/js.cookie.min.js?v=3.0.5"></script>
+<script src="/profiles/ust/modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=10.6.20" defer></script>
+<script src="/profiles/ust/modules/contrib/google_analytics/js/google_analytics.js?v=10.6.20"></script>
+<script src="/core/misc/progress.js?v=10.6.20"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/debounce.js?v=10.6.20"></script>
+<script src="/core/misc/announce.js?v=10.6.20"></script>
+<script src="/core/misc/message.js?v=10.6.20"></script>
+<script src="/core/misc/ajax.js?v=10.6.20"></script>
+<script src="/themes/contrib/stable/js/ajax.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/hkust/js/min/plugins.min.js?v=10.6.20"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/aos/aos.js?v=3.0.0-b6"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/bgrins-spectrum/spectrum.js?v=ersion"></script>
+<script src="/profiles/ust/themes/custom/mtpc/js/initColorPicker.js?v=ersion"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/slick/slick.min.js?v=1.8.1"></script>
+<script src="https://platform-api.sharethis.com/js/sharethis.js#property=5e05ebd3b2e5170012119bfa&amp;product=inline-share-buttons&amp;cms=sop"></script>
+<script src="/profiles/ust/themes/custom/mtpc/libs/masonry/masonry.pkgd.min.js?v=1.x"></script>
+<script src="/profiles/ust/themes/custom/mtpc/js/mtpc.js?v=1.x"></script>
+<script src="/profiles/ust/modules/contrib/simple_popup_blocks/js/simple_popup_blocks.js?v=10.6.20"></script>
+
+</body>
+</html>

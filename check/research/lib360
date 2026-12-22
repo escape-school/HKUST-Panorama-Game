@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <!-- favicon.twig -->
+<link rel="apple-touch-icon" sizes="180x180" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon-16x16.png">
+<link rel="manifest" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/site.webmanifest">
+<link rel="mask-icon" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#ffc40d">
+<meta name="msapplication-config" content="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+<!-- !favicon.twig -->
+
+    
+<title>360 degree Virtual Tour - Get Started @ HKUST Library - LibGuides at Hong Kong University of Science and Technology Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="" />
+<!-- favicon.twig -->
+<link rel="apple-touch-icon" sizes="180x180" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon-16x16.png">
+<link rel="manifest" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/site.webmanifest">
+<link rel="mask-icon" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#ffc40d">
+<meta name="msapplication-config" content="//d329ms1y997xa5.cloudfront.net/apps/common/favicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+<!-- !favicon.twig -->
+
+
+
+<!-- public_metadata.twig -->
+
+    <!-- auto generated dublin core metadata -->
+    <meta name="DC.Title" content="LibGuides: Get Started @ HKUST Library: 360 degree Virtual Tour"/>
+    <meta name="DC.Creator" content="Eunice Wong"/>
+    <meta name="DC.Subject" content="General Education"/>
+    <meta name="DC.Description" content="A quick guide to help new students get familiar with library key library resources, services, and facilities."/>
+    <meta name="DC.Publishers" content="Hong Kong University of Science and Technology Library"/>
+    <meta name="DC.Rights" content="Copyright Hong Kong University of Science and Technology Library 2026"/>
+    <meta name="DC.Language" content="en"/>
+    <meta name="DC.Identifier" content="https://libguides.hkust.edu.hk/getstarted/360tour"/>
+    <meta name="DC.Date.Created" content="Aug 7, 2015"/>
+    <meta name="DC.Date.Modified" content="Nov 26, 2026"/>
+    
+
+<meta property="og:title" content="LibGuides: Get Started @ HKUST Library: 360 degree Virtual Tour">
+<meta property="og:description" content="A quick guide to help new students get familiar with library key library resources, services, and facilities.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://libguides.hkust.edu.hk/getstarted/360tour">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@springshare">
+
+
+
+<link rel="stylesheet" href="https://static-assets-au.libguides.com/web/jquery/css/jquery-ui.min.css?2691" />
+
+<link rel="stylesheet" href="https://static-assets-au.libguides.com/web/font-awesome/4.7.0/css/font-awesome.min.css"/>
+
+<link rel="stylesheet" href="https://static-assets-au.libguides.com/web/googleapis/fonts/fonts.css"/>
+
+<link rel="stylesheet" type="text/css" href="https://static-assets-au.libguides.com/web/slick-1.8.1/slick/slick.css">
+<link rel="stylesheet" type="text/css" href="https://static-assets-au.libguides.com/web/slick-1.8.1/slick/slick-theme.css">
+
+    <link rel="stylesheet" href="https://static-assets-au.libguides.com/web/css3.32.0/lg-public-bs535.min.css"/>
+<link rel="stylesheet" href="/lookfeel.css">
+<script type="text/javascript" src="https://static-assets-au.libguides.com/web/jquery/js/jquery-3.7.1.min.js"></script>
+<script>
+    jQuery(document).ready(function () {
+                        var s_lg_guide_name = jQuery('#s-lg-guide-name');
+        if (s_lg_guide_name.length) {
+            if (jQuery.trim(s_lg_guide_name.text()) === '') {
+                s_lg_guide_name.remove();
+            }
+        }
+    });
+</script>
+
+    <script src="https://static-assets-au.libguides.com/web/jquery/js/jquery-ui.min.js?2691"></script>
+
+    <script type="text/javascript" src="https://static-assets-au.libguides.com/web/js3.32.0/lg-public-bs535.min.js"></script>
+<style>/** bs5/bootstrap_tab_box_css.twig **/
+
+                                
+#s-lg-tabs-container .nav-tabs > li > a,
+#s-lg-tabs-container .nav-tabs > li > button,
+#s-lg-tabs-container .nav-pills > li > a,
+#s-lg-tabs-container .nav-pills > li > button {
+    border: 1px solid transparent;
+             -webkit-border-radius: 4px;
+             -moz-border-radius: 4px;
+             border-radius: 4px;
+    background-color: #8c8c8c;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 4px 15px;
+}
+
+#s-lg-tabs-container .nav-tabs {
+    border-bottom: 0;
+}
+
+#s-lg-tabs-container .nav-tabs > li#s-lg-admin-tab-add > a {
+    -webkit-border-radius: 4px 4px 0 0;
+    -moz-border-radius: 4px 4px 0 0;
+    border-radius: 4px 4px 0 0;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a:hover,
+#s-lg-tabs-container .nav-tabs > li > button:hover,
+#s-lg-tabs-container .nav-pills > li > a:hover,
+#s-lg-tabs-container .nav-pills > li > button:hover {
+    border: 1px solid transparent;
+             -webkit-border-radius: 4px;
+             -moz-border-radius: 4px;
+             border-radius: 4px;
+    background-color: #c17c17;
+    color: #ffffff;
+}
+
+#s-lg-tabs-container .nav-tabs > .active > a,
+#s-lg-tabs-container .nav-tabs > .active > button,
+#s-lg-tabs-container .nav-pills > .active > a,
+#s-lg-tabs-container .nav-pills > .active > button {
+    color: #ffffff;
+    cursor: default;
+    background-color: #c17c17;
+    border: 1px solid transparent;
+             -webkit-border-radius: 4px;
+             -moz-border-radius: 4px;
+             border-radius: 4px;
+    border-bottom-color: transparent;
+    font-weight: bold;
+}
+
+#s-lg-tabs-container .nav-tabs > .active > .s-lg-subtab-ul > .active > a,
+#s-lg-tabs-container .nav-tabs > .active > .s-lg-subtab-ul > .active > button {
+    color: #ffffff;
+    cursor: default;
+    background-color: #c17c17;
+    border-bottom-color: transparent;
+}
+
+#s-lg-tabs-container .dropdown-item.active {
+    background-color: #c17c17;
+}
+
+#s-lg-tabs-container .nav-tabs > .active > a:hover,
+#s-lg-tabs-container .nav-pills > .active > a:hover,
+#s-lg-tabs-container .nav-tabs > .active > button:hover,
+#s-lg-tabs-container .nav-pills > .active > button:hover {
+    color: #ffffff;
+    cursor: pointer;
+    background-color: #c17c17;
+    border: 1px solid transparent;
+             -webkit-border-radius: 4px;
+             -moz-border-radius: 4px;
+             border-radius: 4px;
+    border-bottom-color: transparent;
+    font-weight: bold;
+}
+
+#s-lg-tabs-container .nav .dropdown-toggle .caret {
+    border-top-color: #e1e1e1;
+}
+
+#s-lg-tabs-container .nav-tabs button.dropdown-toggle .caret {
+    margin-left: 2px;
+    margin-top: -3px;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a.s-lg-tab-drop {
+    border-radius: 0 4px 4px 0;
+    padding: 4px 6px 4px 3px;
+    border-left: 1px solid transparent;
+}
+
+#s-lg-tabs-container .nav-tabs > li > button.s-lg-tab-drop {
+    border-radius: 0 4px 4px 0;
+    padding: 4px 6px 0px 3px;
+    border-left: 1px solid transparent;
+    margin-right: 2px;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a.s-lg-tab-drop:hover {
+    border-radius: 0 4px 4px 0;
+    border-left: 1px solid #bbb;
+    padding: 4px 6px 4px 3px;
+}
+
+#s-lg-tabs-container .nav-tabs > li > button.s-lg-tab-drop:hover {
+    border-radius: 0 4px 4px 0;
+    border-left: 1px solid #bbb;
+    padding: 4px 6px 0px 3px;
+}
+
+#s-lg-tabs-container .nav-tabs > li > a.s-lg-tab-top-link,
+#s-lg-tabs-container .nav-tabs > li > a.s-lg-tab-top-link:hover,
+#s-lg-tabs-container .nav-tabs > li > button.s-lg-tab-top-link,
+#s-lg-tabs-container .nav-tabs > li > button.s-lg-tab-top-link:hover {
+    border-radius: 4px 0 0 4px;
+    font-weight: bold;
+    padding: 4px 5px 4px 10px;
+}
+
+.nav-tabs > li > a.s-lg-tab-top-link,
+.nav-tabs > li > button.s-lg-tab-top-link {
+    margin-right: 0px;
+    margin-bottom: 0px;
+}
+
+#s-lg-tabs-container .nav-pills > li > a.s-lg-tab-drop,
+#s-lg-tabs-container .nav-pills > li > button.s-lg-tab-drop {
+    border-radius: 0 4px 4px 0;
+    padding: 4px 8px 4px 8px;
+    border-left: 1px solid transparent;
+    right: 0;
+}
+
+#s-lg-tabs-container .nav-pills > li > a.s-lg-tab-drop:hover,
+#s-lg-tabs-container .nav-pills > li > button.s-lg-tab-drop:hover {
+    border-radius: 0 4px 4px 0;
+    border-left: 1px solid #bbb;
+    padding: 4px 8px 4px 8px;
+}
+
+#s-lg-tabs-container .nav-pills > li > a.s-lg-tab-top-link,
+#s-lg-tabs-container .nav-pills > li > a.s-lg-tab-top-link:hover,
+#s-lg-tabs-container .nav-pills > li > button.s-lg-tab-top-link,
+#s-lg-tabs-container .nav-pills > li > button.s-lg-tab-top-link:hover {
+    width: 100%;
+    float: left;
+    border-radius: 4px 0 0 4px;
+    font-weight: bold;
+    padding: 4px 15px 4px 15px;
+}
+
+.s-lib-box {
+            border-color: #b5b5b5;
+        border-width: 1px;
+    box-shadow: 0 8px 6px -6px #AAAAAA;
+    border-radius: 4px 4px 4px 4px;
+    background-color: #ffffff;
+}
+
+.s-lib-box-std .s-lib-box-title {
+            background-color: #545454;
+        background-image: none;
+        color: #ffffff;
+    border-bottom: 1px solid
+        #b5b5b5;
+}
+
+.s-lib-box .s-lib-box-title {
+            background-color: #545454;
+        background-image: none;
+        color: #ffffff;
+    border-bottom: 1px solid
+        #b5b5b5;
+    border-radius: 3px 3px 0px 0px;
+}
+
+.s-lib-box .s-lib-box-title button {
+            background-color: #545454;
+        color: #ffffff;
+}
+
+.s-lib-box .s-lg-box-footer {
+    border-radius: 0px 0px 3px 3px;
+}
+
+/** !bs5/bootstrap_tab_box_css.twig **/
+</style><!-- Updated by Aster 2026-12-03-->
+
+<style>
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap");
+
+/* default font stack, including Traditional Chinese fonts */
+:root {
+  --bs-body-font-family:
+    "Poppins",
+    "Noto Sans TC",
+    "Noto Sans SC",
+    sans-serif;
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+#s-lg-guide-main,
+#s-lg-guide-main .s-lib-box-content,
+#s-lg-guide-main .s-lib-box-content a,
+#s-lg-guide-main .s-lib-box-content p,
+#s-lg-guide-main .s-lib-box-content li,
+#s-lg-guide-main .s-lib-box-content td,
+#s-lg-guide-main .s-lib-box-content th,
+#s-lg-guide-main .s-lib-box-title,
+#s-lg-guide-main .s-lib-box-title a,
+#s-lg-guide-main .s-lib-box-title button {
+  font-family:
+    "Poppins",
+    "Noto Sans TC",
+    "Noto Sans SC",
+    sans-serif !important;
+}
+
+/* change box headings */
+.s-lib-box .s-lib-box-title {
+  font-size: 20px;
+  padding-left: 15px;
+  border-bottom: 1px solid #cccccc;
+  border-radius: 3px 3px 0 0;
+}
+
+/* match collapsible heading controls to the box title */
+.s-lib-box .s-lib-box-title button,
+.s-lib-box .s-lib-box-title a {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+/* change box content*/
+.s-lib-box-content {
+  padding: 15px;
+}
+
+/* nav tabs text - normal weight */
+#s-lg-tabs-container .nav > li > a,
+#s-lg-tabs-container .nav > li > a * {
+  font-weight: 400 !important;
+}
+
+/* remove background around expanded subpages */
+#s-lg-tabs-container .s-lg-subtab-ul,
+#s-lg-tabs-container .s-lg-subtab-ul > li,
+#s-lg-tabs-container li:has(> .s-lg-subtab-ul),
+#s-lg-tabs-container .dropdown-menu,
+#s-lg-tabs-container .dropdown-menu > li {
+  background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+
+/* change asset titles font size */
+ul.s-lg-link-list li div span,
+ul.s-lg-link-list li div span a {
+  font-size: 17px !important;
+}
+
+/* remove bullets from book lists */
+.s-lib-box-content ul.s-lg-book-list,
+.s-lib-box-content ul.s-lg-book-list > li {
+  list-style: none !important;
+}
+
+.s-lib-box-content ul.s-lg-book-list {
+  padding-left: 0 !important;
+}
+
+/* set word-wrap for long URL so it does not break the flow in the table*/
+table {
+border-collapse:collapse; 
+table-layout:fixed;
+}
+
+table td {
+word-wrap:break-word;
+}
+
+/* align the content in all table cells to the top*/
+td,
+th {
+      vertical-align: top;
+}
+
+/* change the book catalog title and author style */
+.s-lg-book-title {
+font-size: 15px;
+line-height: 1.5;
+display: block;
+}
+
+.s-lg-book-desc{
+font-size: 12px;
+line-height: 1.6;
+display: block;
+}
+
+/* change the book catalog cover margin */
+.s-lg-book-cover-img-0, .s-lg-book-cover-img-1, .s-lg-book-cover-img-2 {
+margin: 3px 16px 5px -10px;
+}
+
+/* change link thumbnail margin */
+.margin-right-sm, .pad-right-sm {
+margin-right: 16px!important;
+margin-bottom: 10px;
+margin-top: 6px;
+}
+
+/* define APA reference example style */
+.apa-ref-in-text {
+    padding: 5px 10px 5px 10px; 
+    margin-left: 40px; 
+    margin-right: 40px;
+    border: 1px solid rgb(204, 204, 204);
+    background: rgb(235, 245, 255);
+}
+.apa-ref {
+    text-indent: -40px;
+    padding: 5px 10px 5px 50px; 
+    margin-left: 40px; 
+    margin-right: 40px;
+    border: 1px solid rgb(204, 204, 204);
+}
+.apa-ref-format {
+    text-indent: -40px;
+    padding: 5px 10px 5px 50px; 
+    margin-left: 40px; 
+    margin-right: 40px;
+    border: 1px solid rgb(204, 204, 204);
+    background: rgb(255, 255, 204);
+}
+
+/* APA reference format in tables - hanging indent without a border or background */
+.apa-reference {
+  padding-left: 40px;
+  text-indent: -40px;
+}
+
+/* change profile image */
+.s-lib-profile-image img {
+  background-color: #FFF;
+  border: 0px solid #A9A9A9;
+  box-shadow: 3px 3px 4px #AAA;
+  padding: 4px;
+  max-width: 200px;
+}
+
+/* change Email Me button */
+.s-lib-profile-email a {
+  background-color: #2d72b7;
+  font-size: 18px !important;
+}
+
+/* keep button text white in all states */
+a.btn,
+a.btn:visited {
+    color: #fff;
+}
+a.btn:hover,
+a.btn:focus,
+a.btn:active {
+    color: #fff;
+}
+
+/* light grey background for table header cells */
+.s-lib-box-content table.table th {
+  --bs-table-bg: #f2f2f2;
+  background-color: #f2f2f2;
+}
+
+/* dark grey table borders */
+.s-lib-box-content table.table {
+  --bs-table-border-color: #C3C3C3;
+  border-color: #C3C3C3;
+}
+
+.s-lib-box-content table.table-bordered > :not(caption) > * > * {
+  border-color: #C3C3C3;
+}
+
+
+/* search results only — does not enlarge the filters */
+#s-lg-srch-cols .s-srch-result {
+  font-size: 12pt;
+  line-height: 1.6;
+}
+
+/* result title */
+#s-lg-srch-cols .s-srch-result-title,
+#s-lg-srch-cols .s-srch-result-title > a {
+  font-size: 14pt !important;
+}
+
+/* bold the result title and guide title */
+#s-lg-srch-cols .s-srch-result-title > a,
+#s-lg-srch-cols .s-srch-result-guide > a {
+  font-weight: 700 !important;
+}
+
+/* keep "by", "Subjects", and "on" normal weight */
+#s-lg-srch-cols .s-srch-result .metalabel {
+  font-weight: 400 !important;
+}
+
+/* author, subjects, description and URL */
+#s-lg-srch-cols .s-srch-result-meta,
+#s-lg-srch-cols .s-srch-result-meta div,
+#s-lg-srch-cols .s-srch-result-meta span,
+#s-lg-srch-cols .s-srch-result-meta a,
+#s-lg-srch-cols .s-srch-result-highlights,
+#s-lg-srch-cols .s-srch-result-highlights mark,
+#s-lg-srch-cols .s-srch-result-url {
+  font-size: 12pt !important;
+}
+
+/* allow long URLs to wrap */
+#s-lg-srch-cols .s-srch-result-url a {
+  overflow-wrap: anywhere;
+}
+
+/* Match Subjects and Tags lists to the default text size */
+.s-lg-small > .ul-link-list,
+.s-lg-small > .ul-link-list li,
+.s-lg-small > .ul-link-list a {
+  font-size: 12pt !important;
+  font-weight: 400 !important;
+}
+
+/* Hide Databases and Blog Posts tabs on subject pages */
+.nav-item:has(> #s-lg-sb-databases-tab),
+.nav-item:has(> #s-lg-sb-blog-posts-tab) {
+  display: none !important;
+}
+
+/* Hide their associated content panels */
+#s-lg-sb-databases,
+#s-lg-sb-blog-posts {
+  display: none !important;
+}
+
+</style><!-- Updated by Aster 2026-12-02-->
+
+<script>
+
+/* default table insert - with borders and shadowed header rows or columns */
+(function () {
+  function styleTables() {
+    document.querySelectorAll('table.table').forEach(function (table) {
+      table.classList.add('table-bordered');
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', styleTables);
+  } else {
+    styleTables();
+  }
+})();
+
+</script>    <script>
+                springSpace.cookieConsentReadMore = "To use this platform, the system writes one or more cookies in your browser. These cookies are not shared with any third parties. In addition, your IP address and browser information is stored in server logs and used to generate anonymized usage statistics. Your institution uses these statistics to gauge the use of library content, and the information is not shared with any third parties.";
+        springSpace.cookieConsentConfig = {
+            placement: 'bottom',
+            consent_message: "This site uses cookies and records your IP address for usage statistics. <a id=\"s-ui-cc-read-more-link\">Read More<\/a>",
+            read_more_callback: function () {
+                springSpace.UI.alert({
+                    height: 400,
+                    width: 400,
+                    title: "Privacy Notification",
+                    content: springSpace.cookieConsentReadMore,
+                    focus_on_close: false
+                });
+            }
+        };
+        springSpace.cookieConsent.alert(springSpace.cookieConsentConfig);
+            </script>
+<script>
+    var springStats = springStats || {};
+    springStats.saConfig = springStats.saConfig || {
+        site_id: 565,
+        tracking_parameters: {"_st_guide_id":360556,"_st_page_id":7156866,"_st_site_id":565},
+        tracking_server_host: "libguides.hkust.edu.hk"
+    };
+</script>
+<script  src="https://static-assets-au.libguides.com/web/js/sa.min.js?8190"></script>
+<script>
+			springSpace.Common = springSpace.Common || { };
+			springSpace.Common.constant = {
+					PROCESSING: {
+						ACTION_DISPLAY_POLL: 159
+					}
+			};
+			springSpace.Common.baseURL = "https://libguides.hkust.edu.hk/";
+			
+			handleScroll=function() {
+                if (false) {
+					var target_elt = "#s-lg-page-section-7156866";
+					jQuery("html, body").animate({ scrollTop: jQuery(target_elt).offset().top }, 750);
+					if (jQuery(this).scrollTop() > 220) {
+						jQuery("#s-lib-scroll-top").fadeIn(750);
+					}
+				}
+			}
+	   </script>
+        <script>
+            // Enable tooltips.
+            jQuery(function () {
+                try {
+                    springSpace.UI.initPopOvers(true);
+                    jQuery(".az-bs-tooltip").tooltip();
+                } catch (e) { }
+            });
+        jQuery(document).ready(function () {
+            springSpace.springTrack.trackPage({_st_type_id: '1',_st_guide_id: '360556',_st_page_id: '7156866'});
+        });
+            jQuery(document).ready(function() {
+                handleScroll();
+            });
+        </script>
+    </head>
+<body class="s-lg-guide-body">
+    <a id="s-lg-public-skiplink" class="alert-info" href="#s-lg-guide-main">Skip to Main Content</a>
+    
+    <header>
+    <style>
+    /* Scope these rules to this header only. */
+    .guide-header {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .guide-header .header-logos {
+        flex-shrink: 0;
+        padding: 0;
+    }
+
+    .guide-header .header-logos a {
+        display: block;
+    }
+
+    .guide-header .header-logos img {
+        display: block;
+        width: auto;
+    }
+
+    .guide-header .header-divider {
+        width: 1px;
+        height: 55px;
+        flex-shrink: 0;
+        background-color: #003366;
+    }
+</style>
+
+<div class="container guide-header d-flex align-items-center">
+
+    <!-- University and library logos: aligned horizontally on the left -->
+    <ul class="header-logos list-unstyled d-flex align-items-center gap-3 mb-0">
+        <li>
+            <a href="https://www.ust.hk/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="The Hong Kong University of Science and Technology">
+                <img
+                    alt="The Hong Kong University of Science and Technology"
+                    src="https://libapps-au.s3-ap-southeast-2.amazonaws.com/accounts/213351/images/hkust-logo-transparent.png"
+                    height="60">
+            </a>
+        </li>
+
+        <li class="header-divider d-none d-md-block"
+            aria-hidden="true"></li>
+
+        <li>
+            <a href="https://library.hkust.edu.hk/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Lee Shau Kee Library">
+                <img
+                    id="lib_logo"
+                    alt="HKUST Library"
+                    src="https://libapps-au.s3-ap-southeast-2.amazonaws.com/accounts/213351/images/library-logo-transparent.png"
+                    height="60">
+            </a>
+        </li>
+    </ul>
+
+    <!-- Guides logo: pushed to the right; hidden below 992px -->
+    <ul class="header-logos list-unstyled d-none d-lg-flex align-items-center gap-3 ms-auto mb-0">
+        <li class="header-divider" aria-hidden="true"></li>
+
+        <li>
+            <a href="https://libguides.hkust.edu.hk/"
+               target="_blank"
+               rel="noopener noreferrer"
+               title="Library Guides">
+                <img
+                    id="libguides_logo"
+                    alt="Library Guides"
+                    src="https://libapps-au.s3-ap-southeast-2.amazonaws.com/accounts/213351/images/libguides-banner-transparent.png"
+                    height="40">
+            </a>
+        </li>
+    </ul>
+
+</div>
+</header>
+    <div id="s-lg-guide-header" class="container s-lib-header s-lib-side-borders">
+        <nav id="s-lib-bc" aria-label="breadcrumb">
+            <ol id="s-lib-bc-list" class="breadcrumb"><li id="s-lib-bc-customer" class="breadcrumb-item"><a href="https://library.hkust.edu.hk/">HKUST Library</a></li><li id="s-lib-bc-site" class="breadcrumb-item"><a href="https://libguides.hkust.edu.hk/">LibGuides</a></li><li id="s-lib-bc-guide" class="breadcrumb-item"><a href="https://libguides.hkust.edu.hk/getstarted">Get Started @ HKUST Library</a></li><li id="s-lib-bc-page" class="active breadcrumb-item">360 degree Virtual Tour</li></ol>
+        </nav>
+        <div class="float-end">
+            <div id="s-lg-guide-header-search" class="me-3">
+                
+<div id="s-lg-guide-search-box">
+    <form role="search" id="s-lg-guide-search-form" action="https://libguides.hkust.edu.hk/srch.php" method="GET">
+        <div class="input-group input-group-sm">
+            <input 
+                type="text" 
+                id="s-lg-guide-search-terms" 
+                name="q" 
+                class="form-control"
+                maxlength="260" 
+                placeholder="Search this Guide">
+                
+            <label class="visually-hidden" for="s-lg-guide-search-terms">
+                Search this Guide
+            </label>
+
+                            <input type="hidden" name="guide_id" value="360556">
+            
+            
+            <button class="btn btn-outline-secondary border" type="submit">
+                Search
+            </button>
+        </div>
+    </form>
+</div>
+
+            </div>
+        </div>
+        <div id="s-lg-guide-header-info">
+            <h1 id="s-lg-guide-name">Get Started @ HKUST Library: 360 degree Virtual Tour</h1>
+            <div id="s-lg-guide-desc-container">
+                <span id="s-lg-guide-description">A quick guide to help new students get familiar with library key library resources, services, and facilities.</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="s-lg-guide-tabs-title-bar" class="container s-lib-side-borders"></div>
+
+    <div id="s-lg-side-nav-content" class="container s-lib-side-borders pt-3">
+                <div class="row">
+            <div class="col-lg-3 s-lg-tabs-side pb-3">
+                <div id="s-lg-tabs-container">
+                    <div id="s-lg-guide-tabs" role="navigation" aria-label="Guide Pages">
+                        <ul class="nav nav-pills flex-column split-button-nav">
+                            
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/start" 
+            
+            
+           >
+            <span>Start</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/course-reserve" 
+            
+            
+           >
+            <span>Course Reserve & My Account</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/powersearch" 
+            
+            
+           >
+            <span>PowerSearch</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/books" 
+            
+            
+           >
+            <span>Get Books</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/movies" 
+            
+            
+           >
+            <span>Get Movies & Music</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/print" 
+            
+            
+           >
+            <span>Print, Scan, Copy | Software | Tech Item for Loan</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/rooms" 
+            
+            
+           >
+            <span>Reserve Rooms</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/getstarted/classification" 
+            
+            
+           >
+            <span>Call numbers - Classification</span>
+            
+        </a>
+        
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 active text-wrap">
+        <a title="" class="nav-link active" 
+           href="https://libguides.hkust.edu.hk/getstarted/360tour" 
+            
+            
+           >
+            <span>360 degree Virtual Tour</span>
+            
+        </a>
+        <ul class="list-group s-lg-boxnav"><li class="list-group-item"><a href="#s-lg-box-21535573">360 degree Virtual Tour</a></li></ul>
+    </li>
+
+    
+
+
+    <li class="nav-item mb-1 text-wrap">
+        <a title="" class="nav-link " 
+           href="https://libguides.hkust.edu.hk/c.php?g=360556&amp;p=7199187" 
+            
+            
+           >
+            <span>Library Orientation Games</span>
+            
+        </a>
+        
+    </li>
+
+                        </ul>
+                        <div class="s-lg-row margin-top-med"><div id="s-lg-col-0"><div class="s-lg-col-boxes"></div></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <div class="s-lg-tab-content">
+                    <div id="s-lg-guide-main" class="tab-pane active" tabindex="-1">
+                        <div class="row s-lg-row"><div id="s-lg-col-1" class="col-md-12"><div class="s-lg-col-boxes"><div id="s-lg-box-wrapper-27102319" class="s-lg-box-wrapper-27102319">
+
+
+
+
+    <div id="s-lg-box-21535573-container" class="s-lib-box-container">
+        <div id="s-lg-box-21535573" class="s-lib-box s-lib-box-std">
+                            <h2 class="s-lib-box-title">
+                                            360 degree Virtual Tour
+                                                            </h2>
+                        <div id="s-lg-box-collapse-21535573"
+                 
+                 >
+                <div class="s-lib-box-content">
+                    <div id="s-lg-content-48639217" class="  clearfix">
+    <p>&nbsp;Welcome to the <a href="https://lbcone.hkust.edu.hk/eobj/vt/index.htm">360 Degree Virtual Tour of the Library</a>!&nbsp; a section of <a href="https://libguides.hkust.edu.hk/self-guided-tour">HKUST Library&#39;s Self-Guided Tour Guide.</a></p>
+
+<p><iframe height="450" sandbox="allow-scripts allow-same-origin" src="https://lbcone.hkust.edu.hk/eobj/vt/index.htm" style="border:none;" title="Inline Frame" width="100%"></iframe></p>
+
+    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+</div></div></div></div>
+                    </div>
+                </div>
+                <nav id="s-lg-page-prevnext">
+    <ul class="pagination justify-content-between s-lib-hide">
+        <li class="page-item">
+            <a class="page-link" href="https://libguides.hkust.edu.hk/getstarted/classification">&lt;&lt; <strong>Previous:</strong> Call numbers - Classification</a>
+        </li>
+        <li class="page-item">
+            <a class="page-link" href="https://libguides.hkust.edu.hk/c.php?g=360556&p=7199187"><strong>Next:</strong> Library Orientation Games &gt;&gt;</a>
+        </li>
+    </ul>
+</nav>
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <div id="s-lib-footer-public" class="s-lib-footer footer container s-lib-side-borders">
+        <div id="s-lg-guide-header-meta" class="pt-2 ps-3 clearfix">
+            <ul id="s-lg-guide-header-attributes">
+                <li id="s-lg-guide-header-updated" class="s-lg-h-separator">
+                    <span class="s-lg-guide-label">Last Updated:</span> <span class="s-lg-text-greyout">Nov 26, 2026 11:28 AM</span>
+                </li>
+                <li id="s-lg-guide-header-url" class="s-lg-h-separator">
+                    <span class="s-lg-guide-label">URL:</span> <span class="s-lg-text-greyout">https://libguides.hkust.edu.hk/getstarted</span>
+                </li>
+                <li id="s-lg-guide-print-url">
+                    <a href="javascript: window.print();"><i class="fa fa-print" aria-hidden="true" title="Print Page"></i> Print Page</a>
+                </li>
+            </ul>
+            <div id="s-lib-footer-login-link" class="float-end pe-3">
+                <a href="https://ust.libapps.com/libapps/login.php?site_id=565&target64=L2xpYmd1aWRlcy9ndWlkZXMvZWRpdC8zNjA1NTYvNzE1Njg2Ng==">HKUST Staff Login</a>
+            </div>
+        </div>
+        <div class="pb-2 clearfix">
+            <div id="s-lib-footer-support-link" class="float-end pe-3">
+                <a href="mailto:lbref@ust.hk">Report a problem</a>
+            </div>
+            <div id="s-lg-guide-header-subjects" class="pt-2 ps-3 pe-3 float-start">
+                <span class="s-lg-guide-label">Subjects: </span><span class="s-lg-small bold"><ul class="ul-link-list"><li><a href="https://libguides.hkust.edu.hk/sb.php?subject_id=42777" aria-label="General Education Subject">General Education</a></li></ul></span>
+            </div>
+            <div id="s-lg-guide-header-tags" class="pt-2 ps-3 float-start">
+                <span class="s-lg-guide-label">Tags: </span><span class="s-lg-small bold"><ul class="ul-link-list"><li><a href="https://libguides.hkust.edu.hk/srch.php?tag=HKUST+Library&default_lg=1" aria-label="HKUST Library Tag">HKUST Library</a></li><li><a href="https://libguides.hkust.edu.hk/srch.php?tag=library+collections&default_lg=1" aria-label="library collections Tag">library collections</a></li><li><a href="https://libguides.hkust.edu.hk/srch.php?tag=library+guide&default_lg=1" aria-label="library guide Tag">library guide</a></li><li><a href="https://libguides.hkust.edu.hk/srch.php?tag=orientation&default_lg=1" aria-label="orientation Tag">orientation</a></li></ul></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- scroll_top.twig -->
+<div id="s-lib-scroll-top">
+    <a href="javascript:void(0);" onclick="jQuery('body').focus();" title="Back to Top"
+       aria-label="Back to Top">
+        <span class="fa-stack fa-lg" aria-hidden="true">
+            <i class="fa fa-square-o fa-stack-2x"></i>
+            <i class="fa fa-angle-double-up fa-stack-1x" style="position:relative; bottom:2px;"></i>
+        </span>
+    </a>
+</div>
+<!-- !scroll_top.twig -->
+
+    <div id="s-lib-alert" title=""><div id="s-lib-alert-content"></div></div>
+
+    
+<center>LibGuide content by HKUST Library is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a>, unless otherwise noted.</center>
+
+
+            
+    </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "lon": 114.26309387799802,
+  "lat": 22.33749248900337,
+  "ecef": [
+    -2425450.094462379,
+    5381015.36203762,
+    2409021.6287642745
+  ],
+  "xy_in_old": [
+    7789.94912769565,
+    9689.793157123268
+  ],
+  "pipeline": "proj=pipeline step inv proj=tmerc lat_0=22.3121333333333 lon_0=114.178555555556 k=1 x_0=836694.05 y_0=819069.8 ellps=intl step proj=push v_3 step proj=cart ellps=intl step proj=helmert x=-162.619 y=-276.959 z=-161.764 rx=-0.067753 ry=2.243648 rz=1.158828 s=-1.094246 convention=coordinate_frame step inv proj=cart ellps=WGS84 step proj=pop v_3 step proj=unitconvert xy_in=rad xy_out=deg"
+}

@@ -1,0 +1,924 @@
+Blender 4.5.17 LTS (hash 2f5ec98689b8 built 2026-11-24 01:33:45)
+Read blend: "D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\preview.blend"
+Fra:192 Mem:136.31M (Peak 136.31M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003324
+Fra:192 Mem:136.32M (Peak 136.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:192 Mem:136.33M (Peak 136.33M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:192 Mem:139.90M (Peak 139.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 灰模日光
+Fra:192 Mem:139.95M (Peak 139.95M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_76_38_L2
+Fra:192 Mem:139.96M (Peak 139.96M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:192 Mem:140.21M (Peak 140.21M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:192 Mem:141.29M (Peak 141.29M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_71_L1
+Fra:192 Mem:141.35M (Peak 141.35M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:192 Mem:141.39M (Peak 141.39M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_75_38_L2
+Fra:192 Mem:141.98M (Peak 141.98M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:192 Mem:142.41M (Peak 142.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:192 Mem:142.41M (Peak 142.41M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:192 Mem:142.73M (Peak 142.73M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:192 Mem:144.05M (Peak 144.05M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003321
+Fra:192 Mem:144.25M (Peak 144.25M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:192 Mem:144.79M (Peak 144.79M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:192 Mem:145.22M (Peak 145.22M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003320
+Fra:192 Mem:145.54M (Peak 145.54M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003325
+Fra:192 Mem:145.90M (Peak 145.90M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003301
+Fra:192 Mem:146.02M (Peak 146.02M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:192 Mem:146.09M (Peak 146.09M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:192 Mem:146.91M (Peak 146.91M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003300
+Fra:192 Mem:146.89M (Peak 146.91M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:192 Mem:147.84M (Peak 147.84M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:192 Mem:148.37M (Peak 148.37M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:192 Mem:148.38M (Peak 148.38M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0010
+Fra:192 Mem:148.76M (Peak 148.76M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:192 Mem:149.16M (Peak 149.16M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:192 Mem:150.41M (Peak 150.41M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:192 Mem:150.32M (Peak 150.41M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:192 Mem:150.41M (Peak 150.41M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:192 Mem:151.68M (Peak 151.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:192 Mem:151.64M (Peak 151.68M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0020
+Fra:192 Mem:152.45M (Peak 152.45M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:192 Mem:153.11M (Peak 153.11M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:192 Mem:153.92M (Peak 153.92M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0023
+Fra:192 Mem:154.88M (Peak 154.88M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:192 Mem:155.90M (Peak 155.90M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0012
+Fra:192 Mem:155.79M (Peak 155.90M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:192 Mem:156.75M (Peak 156.75M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0003
+Fra:192 Mem:157.27M (Peak 157.27M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:192 Mem:157.65M (Peak 157.65M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:192 Mem:157.79M (Peak 157.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:192 Mem:159.79M (Peak 159.79M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:192 Mem:160.31M (Peak 160.31M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_75_L1
+Fra:192 Mem:160.77M (Peak 160.77M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:192 Mem:160.87M (Peak 160.87M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:192 Mem:162.29M (Peak 162.29M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:192 Mem:162.94M (Peak 162.94M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:192 Mem:163.53M (Peak 163.53M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:192 Mem:164.17M (Peak 164.17M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:192 Mem:165.67M (Peak 165.67M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:192 Mem:165.92M (Peak 165.92M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:192 Mem:167.00M (Peak 167.00M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:192 Mem:167.39M (Peak 167.39M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_75_L1
+Fra:192 Mem:168.23M (Peak 168.23M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:192 Mem:169.33M (Peak 169.33M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:192 Mem:169.37M (Peak 169.37M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:192 Mem:171.74M (Peak 171.74M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0022
+Fra:192 Mem:171.98M (Peak 171.98M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:192 Mem:172.38M (Peak 172.38M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:192 Mem:172.93M (Peak 172.93M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_0031
+Fra:192 Mem:173.19M (Peak 173.19M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:192 Mem:173.54M (Peak 173.54M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:192 Mem:173.85M (Peak 173.85M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_000
+Fra:192 Mem:173.87M (Peak 173.87M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:192 Mem:174.34M (Peak 174.34M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:192 Mem:174.99M (Peak 174.99M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:192 Mem:178.27M (Peak 178.27M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:192 Mem:180.06M (Peak 180.06M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_72_L1
+Fra:192 Mem:181.37M (Peak 181.37M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:192 Mem:181.83M (Peak 181.83M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:192 Mem:183.27M (Peak 183.27M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:192 Mem:184.93M (Peak 184.93M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:192 Mem:185.24M (Peak 185.24M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:192 Mem:188.33M (Peak 188.33M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:192 Mem:191.23M (Peak 191.23M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:192 Mem:193.36M (Peak 193.36M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:192 Mem:196.17M (Peak 196.17M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:192 Mem:199.31M (Peak 199.31M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:192 Mem:200.21M (Peak 200.56M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:192 Mem:200.92M (Peak 200.92M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:192 Mem:206.93M (Peak 206.93M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:192 Mem:207.62M (Peak 207.62M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:192 Mem:210.78M (Peak 210.78M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:192 Mem:213.18M (Peak 213.18M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:192 Mem:214.07M (Peak 214.07M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:192 Mem:217.66M (Peak 217.99M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:192 Mem:221.58M (Peak 221.58M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:192 Mem:223.79M (Peak 223.79M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:192 Mem:226.26M (Peak 226.26M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:192 Mem:226.77M (Peak 226.77M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:192 Mem:233.40M (Peak 233.40M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:192 Mem:236.41M (Peak 236.66M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:192 Mem:239.48M (Peak 239.48M) | Time:00:00.08 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:192 Mem:246.03M (Peak 247.06M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:192 Mem:246.03M (Peak 247.06M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L19_0011_0.jpg
+Fra:192 Mem:246.03M (Peak 247.06M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L19_0022_0.jpg
+Fra:192 Mem:265.62M (Peak 265.62M) | Time:00:00.09 | Mem:0.56M, Peak:0.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_153_70_L1_0.jpg
+Fra:192 Mem:266.19M (Peak 267.20M) | Time:00:00.09 | Mem:1.56M, Peak:1.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003322_0.jpg
+Fra:192 Mem:282.19M (Peak 282.19M) | Time:00:00.10 | Mem:2.12M, Peak:2.12M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_152_70_L1_0.jpg
+Fra:192 Mem:284.76M (Peak 284.76M) | Time:00:00.10 | Mem:2.69M, Peak:2.69M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_153_71_L1_0.jpg
+Fra:192 Mem:283.31M (Peak 284.76M) | Time:00:00.10 | Mem:4.69M, Peak:4.69M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003310_0.jpg
+Fra:192 Mem:295.32M (Peak 295.32M) | Time:00:00.11 | Mem:5.25M, Peak:5.25M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_75_38_L2_0.jpg
+Fra:192 Mem:291.87M (Peak 295.32M) | Time:00:00.11 | Mem:9.25M, Peak:9.25M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003303_0.jpg
+Fra:192 Mem:299.87M (Peak 299.88M) | Time:00:00.11 | Mem:9.81M, Peak:9.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_151_70_L1_0.jpg
+Fra:192 Mem:304.44M (Peak 305.02M) | Time:00:00.12 | Mem:10.38M, Peak:10.38M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_153_73_L1_0.jpg
+Fra:192 Mem:305.02M (Peak 305.58M) | Time:00:00.12 | Mem:10.94M, Peak:10.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_150_70_L1_0.jpg
+Fra:192 Mem:309.57M (Peak 313.02M) | Time:00:00.12 | Mem:14.94M, Peak:14.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003323_0.jpg
+Fra:192 Mem:313.57M (Peak 313.57M) | Time:00:00.12 | Mem:15.50M, Peak:15.50M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_152_71_L1_0.jpg
+Fra:192 Mem:314.13M (Peak 314.70M) | Time:00:00.13 | Mem:16.06M, Peak:16.06M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_152_75_L1_0.jpg
+Fra:192 Mem:306.62M (Peak 314.70M) | Time:00:00.13 | Mem:24.06M, Peak:24.06M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003321_0.jpg
+Fra:192 Mem:314.62M (Peak 314.70M) | Time:00:00.13 | Mem:24.56M, Peak:24.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_151_71_L1_0.jpg
+Fra:192 Mem:315.19M (Peak 315.76M) | Time:00:00.14 | Mem:25.12M, Peak:25.12M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_151_75_L1_0.jpg
+Fra:192 Mem:335.77M (Peak 335.77M) | Time:00:00.14 | Mem:25.69M, Peak:25.69M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_150_71_L1_0.jpg
+Fra:192 Mem:348.34M (Peak 352.35M) | Time:00:00.15 | Mem:29.69M, Peak:29.69M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003320_0.jpg
+Fra:192 Mem:350.34M (Peak 352.35M) | Time:00:00.15 | Mem:30.25M, Peak:30.25M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_150_75_L1_0.jpg
+Fra:192 Mem:350.90M (Peak 352.35M) | Time:00:00.15 | Mem:30.81M, Peak:30.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_74_38_L2_0.jpg
+Fra:192 Mem:351.46M (Peak 352.35M) | Time:00:00.16 | Mem:31.38M, Peak:31.38M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_70_L1_0.jpg
+Fra:192 Mem:346.02M (Peak 352.35M) | Time:00:00.16 | Mem:39.38M, Peak:39.38M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003325_0.jpg
+Fra:192 Mem:346.09M (Peak 352.35M) | Time:00:00.16 | Mem:39.44M, Peak:39.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003301_0.jpg
+Fra:192 Mem:342.08M (Peak 352.35M) | Time:00:00.16 | Mem:47.44M, Peak:47.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003302_0.jpg
+Fra:192 Mem:340.64M (Peak 352.35M) | Time:00:00.16 | Mem:49.44M, Peak:49.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003304_0.jpg
+Fra:192 Mem:356.32M (Peak 356.89M) | Time:00:00.16 | Mem:50.00M, Peak:50.00M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_70_L1_0.jpg
+Fra:192 Mem:356.88M (Peak 356.89M) | Time:00:00.16 | Mem:50.25M, Peak:50.25M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L20_003300_0.jpg
+Fra:192 Mem:372.88M (Peak 372.88M) | Time:00:00.17 | Mem:50.81M, Peak:50.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_75_L1_0.jpg
+Fra:192 Mem:365.45M (Peak 381.45M) | Time:00:00.17 | Mem:51.38M, Peak:51.38M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_71_L1_0.jpg
+Fra:192 Mem:366.01M (Peak 381.45M) | Time:00:00.17 | Mem:67.38M, Peak:67.38M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L19_0013_0.jpg
+Fra:192 Mem:364.01M (Peak 381.45M) | Time:00:00.17 | Mem:67.94M, Peak:67.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_72_L1_0.jpg
+Fra:192 Mem:364.57M (Peak 381.45M) | Time:00:00.17 | Mem:75.94M, Peak:75.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L19_0010_0.jpg
+Fra:192 Mem:363.13M (Peak 381.45M) | Time:00:00.18 | Mem:79.94M, Peak:79.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L19_0002_0.jpg
+Fra:192 Mem:362.56M (Peak 381.45M) | Time:00:00.18 | Mem:80.50M, Peak:80.50M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_71_L1_0.jpg
+Fra:192 Mem:365.12M (Peak 381.45M) | Time:00:00.18 | Mem:82.50M, Peak:82.50M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0031_0.jpg
+Fra:192 Mem:369.12M (Peak 381.45M) | Time:00:00.18 | Mem:83.06M, Peak:83.06M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_75_L1_0.jpg
+Fra:192 Mem:369.69M (Peak 381.45M) | Time:00:00.19 | Mem:85.06M, Peak:85.06M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0032_0.jpg
+Fra:192 Mem:369.69M (Peak 381.45M) | Time:00:00.19 | Mem:85.62M, Peak:85.62M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_74_L1_0.jpg
+Fra:192 Mem:374.82M (Peak 381.45M) | Time:00:00.19 | Mem:87.62M, Peak:87.62M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L19_0020_0.jpg
+Fra:192 Mem:376.25M (Peak 381.45M) | Time:00:00.19 | Mem:88.19M, Peak:88.19M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_148_73_L1_0.jpg
+Fra:192 Mem:380.82M (Peak 381.45M) | Time:00:00.20 | Mem:88.75M, Peak:88.75M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_74_L1_0.jpg
+Fra:192 Mem:377.37M (Peak 381.45M) | Time:00:00.20 | Mem:92.75M, Peak:92.75M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L19_0001_0.jpg
+Fra:192 Mem:379.37M (Peak 381.45M) | Time:00:00.20 | Mem:93.31M, Peak:93.31M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_72_L1_0.jpg
+Fra:192 Mem:383.95M (Peak 385.96M) | Time:00:00.21 | Mem:95.31M, Peak:95.31M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L19_0023_0.jpg
+Fra:192 Mem:385.95M (Peak 386.52M) | Time:00:00.21 | Mem:95.88M, Peak:95.88M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 11_Tile_149_73_L1_0.jpg
+Fra:192 Mem:382.50M (Peak 386.52M) | Time:00:00.21 | Mem:99.88M, Peak:99.88M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L19_0012_0.jpg
+Fra:192 Mem:400.51M (Peak 401.08M) | Time:00:00.21 | Mem:100.44M, Peak:100.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+307_+144_L17_00_0.jpg
+Fra:192 Mem:417.52M (Peak 419.53M) | Time:00:00.22 | Mem:102.44M, Peak:102.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L19_0003_0.jpg
+Fra:192 Mem:419.52M (Peak 420.53M) | Time:00:00.22 | Mem:103.44M, Peak:103.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+307_+145_L17_00_0.jpg
+Fra:192 Mem:422.52M (Peak 424.53M) | Time:00:00.22 | Mem:105.44M, Peak:105.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0030_0.jpg
+Fra:192 Mem:424.52M (Peak 426.53M) | Time:00:00.22 | Mem:107.44M, Peak:107.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L19_0021_0.jpg
+Fra:192 Mem:427.52M (Peak 429.53M) | Time:00:00.23 | Mem:109.44M, Peak:109.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0023_0.jpg
+Fra:192 Mem:430.52M (Peak 430.52M) | Time:00:00.23 | Mem:110.44M, Peak:110.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+306_+144_L16_00_0.jpg
+Fra:192 Mem:399.51M (Peak 431.52M) | Time:00:00.23 | Mem:126.44M, Peak:126.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0021_0.jpg
+Fra:192 Mem:399.50M (Peak 431.52M) | Time:00:00.23 | Mem:142.44M, Peak:142.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L18_003_0.jpg
+Fra:192 Mem:407.50M (Peak 431.52M) | Time:00:00.23 | Mem:143.44M, Peak:143.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+306_+145_L17_00_0.jpg
+Fra:192 Mem:408.50M (Peak 431.52M) | Time:00:00.24 | Mem:145.44M, Peak:145.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L18_000_0.jpg
+Fra:192 Mem:412.50M (Peak 431.52M) | Time:00:00.24 | Mem:150.44M, Peak:150.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_003_0.jpg
+Fra:192 Mem:412.50M (Peak 431.52M) | Time:00:00.24 | Mem:150.44M, Peak:150.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+304_+148_L17_00_0.jpg
+Fra:192 Mem:421.51M (Peak 431.52M) | Time:00:00.25 | Mem:151.44M, Peak:151.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+149_L17_00_0.jpg
+Fra:192 Mem:418.50M (Peak 431.52M) | Time:00:00.25 | Mem:155.44M, Peak:155.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L18_001_0.jpg
+Fra:192 Mem:422.50M (Peak 431.52M) | Time:00:00.25 | Mem:156.44M, Peak:156.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+304_+147_L16_00_0.jpg
+Fra:192 Mem:428.52M (Peak 432.53M) | Time:00:00.26 | Mem:160.44M, Peak:160.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L18_002_0.jpg
+Fra:192 Mem:431.51M (Peak 432.53M) | Time:00:00.26 | Mem:161.44M, Peak:161.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+144_L17_00_2.jpg
+Fra:192 Mem:428.50M (Peak 432.53M) | Time:00:00.26 | Mem:165.44M, Peak:165.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_000_0.jpg
+Fra:192 Mem:432.50M (Peak 436.51M) | Time:00:00.26 | Mem:169.44M, Peak:169.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L17_001_0.jpg
+Fra:192 Mem:438.52M (Peak 439.53M) | Time:00:00.27 | Mem:170.44M, Peak:170.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+144_L17_00_1.png
+Fra:192 Mem:437.51M (Peak 439.53M) | Time:00:00.27 | Mem:171.44M, Peak:171.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0022_0.jpg
+Fra:192 Mem:437.50M (Peak 441.51M) | Time:00:00.27 | Mem:175.44M, Peak:175.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L18_0020_0.jpg
+Fra:192 Mem:445.50M (Peak 449.51M) | Time:00:00.27 | Mem:179.44M, Peak:179.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_0031_0.png
+Fra:192 Mem:453.51M (Peak 457.52M) | Time:00:00.29 | Mem:183.44M, Peak:183.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_0031_1.png
+Fra:192 Mem:449.50M (Peak 457.52M) | Time:00:00.29 | Mem:187.44M, Peak:187.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_0031_2.png
+Fra:192 Mem:445.49M (Peak 457.52M) | Time:00:00.29 | Mem:191.44M, Peak:191.44M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L18_0031_0.png
+Fra:192 Mem:446.71M (Peak 457.52M) | Time:00:00.29 | Mem:191.50M, Peak:191.50M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L18_0031_1.png
+Fra:192 Mem:446.51M (Peak 457.52M) | Time:00:00.29 | Mem:191.56M, Peak:191.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+146_L18_0031_2.png
+Fra:192 Mem:446.37M (Peak 457.52M) | Time:00:00.29 | Mem:191.81M, Peak:191.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+144_L17_00_0.png
+Fra:192 Mem:450.63M (Peak 457.52M) | Time:00:00.29 | Mem:191.88M, Peak:191.88M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+146_L17_000_0.jpg
+Fra:192 Mem:451.76M (Peak 457.52M) | Time:00:00.29 | Mem:191.94M, Peak:191.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+144_L17_00_3.jpg
+Fra:192 Mem:452.63M (Peak 457.52M) | Time:00:00.29 | Mem:192.06M, Peak:192.06M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+147_L18_003_0.jpg
+Fra:192 Mem:456.63M (Peak 457.52M) | Time:00:00.29 | Mem:192.56M, Peak:192.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+147_L18_001_0.jpg
+Fra:192 Mem:460.63M (Peak 461.64M) | Time:00:00.30 | Mem:193.56M, Peak:193.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+145_L17_00_0.jpg
+Fra:192 Mem:461.63M (Peak 462.64M) | Time:00:00.30 | Mem:194.56M, Peak:194.56M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+144_L17_00_2.png
+Fra:192 Mem:461.69M (Peak 462.64M) | Time:00:00.30 | Mem:194.62M, Peak:194.62M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+144_L17_00_1.png
+Fra:192 Mem:461.81M (Peak 462.64M) | Time:00:00.30 | Mem:194.75M, Peak:194.75M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+144_L17_00_0.png
+Fra:192 Mem:461.88M (Peak 462.64M) | Time:00:00.31 | Mem:194.81M, Peak:194.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+149_L16_00_0.jpg
+Fra:192 Mem:470.88M (Peak 471.89M) | Time:00:00.31 | Mem:195.81M, Peak:195.81M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+145_L17_00_0.png
+Fra:192 Mem:471.01M (Peak 471.89M) | Time:00:00.31 | Mem:195.94M, Peak:195.94M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+145_L17_00_1.png
+Fra:192 Mem:471.07M (Peak 471.89M) | Time:00:00.31 | Mem:196.00M, Peak:196.00M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+145_L17_00_2.png
+Fra:192 Mem:471.20M (Peak 471.89M) | Time:00:00.31 | Mem:196.12M, Peak:196.12M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+145_L17_00_3.jpg
+Fra:192 Mem:472.20M (Peak 473.21M) | Time:00:00.31 | Mem:197.12M, Peak:197.12M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+145_L17_00_0.jpg
+Fra:192 Mem:465.19M (Peak 473.21M) | Time:00:00.32 | Mem:205.12M, Peak:205.12M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+148_L17_00_0.png
+Fra:192 Mem:473.24M (Peak 473.24M) | Time:00:00.32 | Mem:205.16M, Peak:205.16M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+148_L17_00_1.png
+Fra:192 Mem:473.30M (Peak 473.30M) | Time:00:00.32 | Mem:205.22M, Peak:205.22M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+148_L17_00_2.png
+Fra:192 Mem:473.42M (Peak 473.42M) | Time:00:00.32 | Mem:205.34M, Peak:205.34M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+148_L17_00_3.jpg
+Fra:192 Mem:478.43M (Peak 479.44M) | Time:00:00.32 | Mem:206.34M, Peak:206.34M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+148_L17_00_0.png
+Fra:192 Mem:478.56M (Peak 479.44M) | Time:00:00.32 | Mem:206.47M, Peak:206.47M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+148_L17_00_1.jpg
+Fra:192 Mem:475.55M (Peak 479.56M) | Time:00:00.32 | Mem:210.47M, Peak:210.47M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+146_L17_00_0.jpg
+Fra:192 Mem:473.55M (Peak 479.56M) | Time:00:00.32 | Mem:214.47M, Peak:214.47M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+147_L17_00_0.jpg
+Fra:192 Mem:473.61M (Peak 479.56M) | Time:00:00.32 | Mem:214.53M, Peak:214.53M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+147_L17_00_1.png
+Fra:192 Mem:473.60M (Peak 479.56M) | Time:00:00.32 | Mem:215.53M, Peak:215.53M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+149_L17_00_0.jpg
+Fra:192 Mem:474.60M (Peak 479.56M) | Time:00:00.32 | Mem:216.53M, Peak:216.53M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+147_L17_00_2.png
+Fra:192 Mem:470.84M (Peak 479.56M) | Time:00:00.32 | Mem:220.53M, Peak:220.53M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+147_L17_00_3.jpg
+Fra:192 Mem:471.84M (Peak 479.56M) | Time:00:00.32 | Mem:220.78M, Peak:220.78M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+148_L17_00_0.jpg
+Fra:192 Mem:471.91M (Peak 479.56M) | Time:00:00.33 | Mem:220.84M, Peak:220.84M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+148_L17_00_1.png
+Fra:192 Mem:475.18M (Peak 479.56M) | Time:00:00.33 | Mem:221.09M, Peak:221.09M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+148_L17_00_2.jpg
+Fra:192 Mem:476.18M (Peak 479.56M) | Time:00:00.33 | Mem:222.09M, Peak:222.09M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+145_L17_00_0.png
+Fra:192 Mem:475.30M (Peak 479.56M) | Time:00:00.33 | Mem:223.09M, Peak:223.09M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+145_L17_00_1.png
+Fra:192 Mem:475.42M (Peak 479.56M) | Time:00:00.33 | Mem:223.22M, Peak:223.22M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+145_L17_00_2.png
+Fra:192 Mem:474.54M (Peak 479.56M) | Time:00:00.33 | Mem:224.22M, Peak:224.22M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+302_+145_L17_00_3.jpg
+Fra:192 Mem:474.53M (Peak 479.56M) | Time:00:00.33 | Mem:225.22M, Peak:225.22M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+149_L17_00_0.jpg
+Fra:192 Mem:475.53M (Peak 479.56M) | Time:00:00.33 | Mem:225.34M, Peak:225.34M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+146_L16_00_0.png
+Fra:192 Mem:475.53M (Peak 479.56M) | Time:00:00.33 | Mem:225.47M, Peak:225.47M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+146_L16_00_1.png
+Fra:192 Mem:475.92M (Peak 479.56M) | Time:00:00.33 | Mem:225.59M, Peak:225.59M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+146_L16_00_2.png
+Fra:192 Mem:475.78M (Peak 479.56M) | Time:00:00.33 | Mem:225.72M, Peak:225.72M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+146_L16_00_3.jpg
+Fra:192 Mem:477.28M (Peak 479.56M) | Time:00:00.33 | Mem:226.72M, Peak:226.72M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+300_+144_L17_00_0.jpg
+Fra:192 Mem:479.80M (Peak 480.81M) | Time:00:00.33 | Mem:227.72M, Peak:227.72M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+147_L16_00_0.png
+Fra:192 Mem:479.35M (Peak 480.81M) | Time:00:00.33 | Mem:228.22M, Peak:228.22M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+147_L16_00_1.png
+Fra:192 Mem:479.42M (Peak 480.81M) | Time:00:00.33 | Mem:228.28M, Peak:228.28M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+303_+147_L16_00_2.jpg
+Fra:192 Mem:479.48M (Peak 480.81M) | Time:00:00.33 | Mem:229.28M, Peak:229.28M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+144_L17_00_3.jpg
+Fra:192 Mem:480.41M (Peak 480.81M) | Time:00:00.33 | Mem:229.34M, Peak:229.34M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+144_L17_00_0.png
+Fra:192 Mem:480.47M (Peak 480.81M) | Time:00:00.34 | Mem:229.41M, Peak:229.41M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+144_L17_00_1.png
+Fra:192 Mem:480.97M (Peak 481.98M) | Time:00:00.34 | Mem:230.41M, Peak:230.41M | 清水湾 | 香港科技大学, 实景 | Updating Images | Loading 12_Tile_+301_+144_L17_00_2.png
+Fra:192 Mem:481.03M (Peak 483.05M) | Time:00:00.34 | Mem:234.97M, Peak:234.97M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:192 Mem:481.03M (Peak 483.05M) | Time:00:00.34 | Mem:234.97M, Peak:234.97M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:192 Mem:481.03M (Peak 483.05M) | Time:00:00.34 | Mem:234.97M, Peak:234.97M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:192 Mem:481.03M (Peak 483.05M) | Time:00:00.34 | Mem:234.97M, Peak:234.97M | 清水湾 | 香港科技大学, 实景 | Loading render kernels (may take a few minutes the first time)
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Procedurals
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:192 Mem:481.14M (Peak 483.05M) | Time:00:00.35 | Mem:235.01M, Peak:235.01M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:192 Mem:481.17M (Peak 483.05M) | Time:00:00.35 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:192 Mem:481.17M (Peak 483.05M) | Time:00:00.35 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems | Copying Particles to device
+Fra:192 Mem:481.17M (Peak 483.05M) | Time:00:00.35 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:192 Mem:481.17M (Peak 483.05M) | Time:00:00.35 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:192 Mem:481.17M (Peak 483.05M) | Time:00:00.35 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:192 Mem:499.13M (Peak 499.13M) | Time:00:00.36 | Mem:235.03M, Peak:235.03M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:192 Mem:499.11M (Peak 499.13M) | Time:00:00.36 | Mem:252.98M, Peak:252.98M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:192 Mem:499.12M (Peak 499.13M) | Time:00:00.36 | Mem:252.98M, Peak:252.98M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:192 Mem:499.12M (Peak 499.13M) | Time:00:00.36 | Mem:276.90M, Peak:276.90M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:192 Mem:499.12M (Peak 499.13M) | Time:00:00.44 | Mem:304.98M, Peak:328.90M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:192 Mem:499.12M (Peak 499.13M) | Time:00:00.44 | Mem:304.98M, Peak:328.90M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:304.98M, Peak:328.90M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.51M, Peak:341.51M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.52M, Peak:341.52M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.52M, Peak:341.52M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.52M, Peak:341.52M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.52M, Peak:341.52M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.60M, Peak:341.60M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:192 Mem:535.66M (Peak 535.66M) | Time:00:00.47 | Mem:341.60M, Peak:341.60M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.79M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.79M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.71M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.79M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.79M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:192 Mem:678.85M (Peak 774.56M) | Time:00:01.60 | Mem:484.79M, Peak:484.79M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:192 Mem:684.41M (Peak 774.56M) | Time:00:01.66 | Remaining:00:00.05 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:192 Mem:689.90M (Peak 774.56M) | Time:00:01.73 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:192 Mem:689.90M (Peak 774.56M) | Time:00:01.73 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_192.png'
+Time: 00:01.78 (Saving: 00:00.04)
+
+Fra:105 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003330
+Fra:105 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:105 Mem:686.57M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:105 Mem:685.83M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:105 Mem:686.02M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:105 Mem:685.19M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:105 Mem:685.51M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003321
+Fra:105 Mem:685.69M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003320
+Fra:105 Mem:685.71M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:105 Mem:685.37M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003325
+Fra:105 Mem:685.25M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:105 Mem:685.50M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:105 Mem:685.94M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003300
+Fra:105 Mem:686.17M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:105 Mem:685.90M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:105 Mem:685.59M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:105 Mem:685.44M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:105 Mem:685.44M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:105 Mem:685.68M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_71_L1
+Fra:105 Mem:685.67M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:105 Mem:685.79M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_75_38_L2
+Fra:105 Mem:685.74M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:105 Mem:685.71M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0020
+Fra:105 Mem:686.28M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:105 Mem:685.80M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:105 Mem:685.16M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:105 Mem:685.08M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0003
+Fra:105 Mem:686.05M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:105 Mem:686.41M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:105 Mem:686.35M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:105 Mem:686.29M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:105 Mem:685.65M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:105 Mem:685.79M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:105 Mem:685.95M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:105 Mem:685.68M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:105 Mem:685.32M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:105 Mem:686.11M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:105 Mem:685.91M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:105 Mem:686.19M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:105 Mem:686.42M (Peak 686.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:105 Mem:687.20M (Peak 687.20M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:105 Mem:687.26M (Peak 687.26M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:105 Mem:687.44M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:105 Mem:686.55M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:105 Mem:686.09M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:105 Mem:686.49M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:105 Mem:686.77M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:105 Mem:686.41M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0022
+Fra:105 Mem:686.26M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:105 Mem:685.99M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_0031
+Fra:105 Mem:686.51M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:105 Mem:686.35M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_75_L1
+Fra:105 Mem:685.67M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:105 Mem:685.57M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_000
+Fra:105 Mem:686.16M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:105 Mem:686.17M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:105 Mem:686.80M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:105 Mem:686.64M (Peak 687.44M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:105 Mem:687.41M (Peak 687.44M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:105 Mem:687.83M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:105 Mem:687.51M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:105 Mem:686.79M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:105 Mem:686.74M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:105 Mem:687.31M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_75_L1
+Fra:105 Mem:686.79M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:105 Mem:686.84M (Peak 687.83M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:105 Mem:689.15M (Peak 689.15M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:105 Mem:689.44M (Peak 689.44M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:105 Mem:690.01M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:105 Mem:688.49M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:105 Mem:687.58M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_72_L1
+Fra:105 Mem:687.45M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:105 Mem:687.00M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:105 Mem:687.71M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:105 Mem:687.32M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:105 Mem:689.11M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:105 Mem:689.27M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:105 Mem:689.58M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:105 Mem:689.71M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:105 Mem:689.38M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:105 Mem:688.19M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:105 Mem:688.86M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:105 Mem:688.36M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:105 Mem:689.46M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:105 Mem:687.11M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:105 Mem:687.11M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:105 Mem:689.13M (Peak 690.01M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:105 Mem:692.03M (Peak 692.87M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:105 Mem:692.08M (Peak 692.87M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:105 Mem:691.72M (Peak 692.87M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:105 Mem:629.92M (Peak 694.02M) | Time:00:00.03 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:105 Mem:629.92M (Peak 694.02M) | Time:00:00.03 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:105 Mem:647.88M (Peak 694.02M) | Time:00:00.04 | Mem:383.83M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:105 Mem:647.87M (Peak 694.02M) | Time:00:00.04 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:105 Mem:647.87M (Peak 694.02M) | Time:00:00.04 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:105 Mem:647.87M (Peak 694.02M) | Time:00:00.04 | Mem:425.69M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:105 Mem:647.87M (Peak 694.02M) | Time:00:00.10 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:105 Mem:647.87M (Peak 694.02M) | Time:00:00.10 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:105 Mem:684.41M (Peak 694.02M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:105 Mem:541.22M (Peak 694.02M) | Time:00:00.14 | Mem:347.12M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.33 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:105 Mem:684.41M (Peak 780.12M) | Time:00:01.39 | Remaining:00:00.05 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:105 Mem:689.90M (Peak 780.12M) | Time:00:01.46 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:105 Mem:689.90M (Peak 780.12M) | Time:00:01.46 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_105.png'
+Time: 00:01.51 (Saving: 00:00.05)
+
+Fra:1 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003330
+Fra:1 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003324
+Fra:1 Mem:684.57M (Peak 684.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0011
+Fra:1 Mem:685.28M (Peak 685.28M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0000
+Fra:1 Mem:685.76M (Peak 685.76M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:1 Mem:685.73M (Peak 685.76M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:1 Mem:685.80M (Peak 685.80M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:1 Mem:686.35M (Peak 686.35M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:1 Mem:686.58M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:1 Mem:685.13M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003321
+Fra:1 Mem:684.86M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003301
+Fra:1 Mem:685.14M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:1 Mem:684.69M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:1 Mem:684.69M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:1 Mem:684.93M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 灰模日光
+Fra:1 Mem:684.94M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:1 Mem:684.78M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_76_38_L2
+Fra:1 Mem:685.08M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0010
+Fra:1 Mem:685.39M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:1 Mem:685.49M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:1 Mem:685.62M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:1 Mem:685.52M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:1 Mem:685.51M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:1 Mem:685.65M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_71_L1
+Fra:1 Mem:685.36M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0020
+Fra:1 Mem:685.19M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:1 Mem:685.47M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0023
+Fra:1 Mem:685.53M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0012
+Fra:1 Mem:685.61M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:1 Mem:686.01M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:1 Mem:686.01M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:1 Mem:685.69M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:1 Mem:685.78M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:1 Mem:685.94M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:1 Mem:686.01M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:1 Mem:685.72M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:1 Mem:685.67M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:1 Mem:686.22M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:1 Mem:686.32M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:1 Mem:686.13M (Peak 686.58M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:1 Mem:687.31M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:1 Mem:686.79M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:1 Mem:687.05M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:1 Mem:686.21M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:1 Mem:685.44M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:1 Mem:685.46M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:1 Mem:685.61M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:1 Mem:685.99M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:1 Mem:686.90M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_0031
+Fra:1 Mem:686.71M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:1 Mem:686.38M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:1 Mem:686.67M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:1 Mem:686.66M (Peak 687.31M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_000
+Fra:1 Mem:686.43M (Peak 687.31M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:1 Mem:686.43M (Peak 687.31M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:1 Mem:686.51M (Peak 687.31M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:1 Mem:686.66M (Peak 687.31M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:1 Mem:686.94M (Peak 687.31M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:1 Mem:687.37M (Peak 687.37M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:1 Mem:687.36M (Peak 687.37M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:1 Mem:688.74M (Peak 688.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:1 Mem:688.87M (Peak 688.87M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:1 Mem:688.81M (Peak 688.87M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:1 Mem:689.26M (Peak 689.26M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_75_L1
+Fra:1 Mem:689.18M (Peak 689.26M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:1 Mem:688.62M (Peak 689.26M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:1 Mem:688.61M (Peak 689.26M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:1 Mem:687.86M (Peak 689.26M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:1 Mem:689.52M (Peak 689.52M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:1 Mem:687.39M (Peak 689.52M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:1 Mem:687.24M (Peak 689.52M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:1 Mem:688.04M (Peak 689.52M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:1 Mem:689.81M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:1 Mem:689.75M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:1 Mem:689.49M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:1 Mem:689.40M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:1 Mem:687.80M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:1 Mem:688.52M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:1 Mem:687.21M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:1 Mem:687.93M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:1 Mem:688.09M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:1 Mem:688.60M (Peak 689.81M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:1 Mem:690.67M (Peak 690.67M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:1 Mem:689.79M (Peak 691.35M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:1 Mem:689.54M (Peak 691.35M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:1 Mem:689.50M (Peak 691.35M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:1 Mem:690.22M (Peak 691.35M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:1 Mem:690.74M (Peak 691.38M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:1 Mem:690.83M (Peak 691.38M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:1 Mem:691.67M (Peak 691.67M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:1 Mem:692.50M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:1 Mem:629.92M (Peak 692.50M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:1 Mem:629.92M (Peak 692.50M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:1 Mem:647.88M (Peak 692.50M) | Time:00:00.02 | Mem:383.83M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:647.87M (Peak 692.50M) | Time:00:00.03 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:1 Mem:647.87M (Peak 692.50M) | Time:00:00.03 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:1 Mem:647.87M (Peak 692.50M) | Time:00:00.03 | Mem:425.69M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:647.87M (Peak 692.50M) | Time:00:00.11 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:647.87M (Peak 692.50M) | Time:00:00.11 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.41M (Peak 692.50M) | Time:00:00.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:1 Mem:541.22M (Peak 692.50M) | Time:00:00.14 | Mem:347.12M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:1 Mem:684.41M (Peak 780.12M) | Time:00:01.31 | Remaining:00:00.06 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:1 Mem:689.90M (Peak 780.12M) | Time:00:01.38 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:1 Mem:689.90M (Peak 780.12M) | Time:00:01.38 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_1.png'
+Time: 00:01.43 (Saving: 00:00.04)
+
+Fra:1 Mem:684.39M (Peak 684.39M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003330
+Fra:1 Mem:684.39M (Peak 684.39M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0000
+Fra:1 Mem:684.76M (Peak 684.76M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:1 Mem:686.24M (Peak 686.24M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:1 Mem:686.54M (Peak 686.54M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:1 Mem:686.91M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:1 Mem:685.92M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:1 Mem:685.58M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003320
+Fra:1 Mem:685.98M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003325
+Fra:1 Mem:685.72M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003301
+Fra:1 Mem:685.71M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:1 Mem:685.39M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:1 Mem:685.39M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:1 Mem:685.33M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 灰模日光
+Fra:1 Mem:685.31M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:1 Mem:685.31M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_76_38_L2
+Fra:1 Mem:685.27M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0010
+Fra:1 Mem:685.25M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:1 Mem:685.53M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:1 Mem:685.54M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:1 Mem:685.47M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:1 Mem:685.32M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:1 Mem:685.26M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0020
+Fra:1 Mem:685.76M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:1 Mem:685.92M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0023
+Fra:1 Mem:686.21M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_71_L1
+Fra:1 Mem:685.90M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0012
+Fra:1 Mem:685.88M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_75_38_L2
+Fra:1 Mem:685.90M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0003
+Fra:1 Mem:686.45M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:1 Mem:686.39M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:1 Mem:685.87M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:1 Mem:685.81M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:1 Mem:685.93M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:1 Mem:686.05M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:1 Mem:686.04M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:1 Mem:686.15M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:1 Mem:686.51M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:1 Mem:686.74M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:1 Mem:686.57M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:1 Mem:686.61M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:1 Mem:686.42M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:1 Mem:686.64M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:1 Mem:686.57M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:1 Mem:686.37M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:1 Mem:686.06M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:1 Mem:685.85M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0022
+Fra:1 Mem:686.28M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:1 Mem:685.73M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:1 Mem:685.40M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:1 Mem:686.18M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:1 Mem:685.93M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:1 Mem:686.02M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_000
+Fra:1 Mem:686.37M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:1 Mem:686.49M (Peak 686.91M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:1 Mem:686.95M (Peak 686.95M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:1 Mem:686.67M (Peak 686.95M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:1 Mem:686.80M (Peak 686.95M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:1 Mem:686.49M (Peak 686.95M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:1 Mem:687.13M (Peak 687.13M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:1 Mem:687.26M (Peak 687.26M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:1 Mem:687.34M (Peak 687.34M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:1 Mem:689.47M (Peak 689.47M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:1 Mem:688.97M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:1 Mem:688.14M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_75_L1
+Fra:1 Mem:688.11M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:1 Mem:688.57M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:1 Mem:688.44M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:1 Mem:688.87M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:1 Mem:689.41M (Peak 689.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:1 Mem:690.47M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:1 Mem:689.49M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:1 Mem:688.05M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_75_L1
+Fra:1 Mem:687.49M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:1 Mem:686.83M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:1 Mem:687.80M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:1 Mem:686.92M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:1 Mem:688.07M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:1 Mem:689.66M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:1 Mem:689.44M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:1 Mem:688.99M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:1 Mem:689.04M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:1 Mem:688.20M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_72_L1
+Fra:1 Mem:688.75M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:1 Mem:689.16M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:1 Mem:688.35M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:1 Mem:689.45M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:1 Mem:690.25M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:1 Mem:689.99M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:1 Mem:689.10M (Peak 690.47M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:1 Mem:690.90M (Peak 690.90M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:1 Mem:691.62M (Peak 692.46M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:1 Mem:692.52M (Peak 692.52M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:1 Mem:693.09M (Peak 693.09M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:1 Mem:684.38M (Peak 694.08M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:1 Mem:684.38M (Peak 694.08M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:1 Mem:684.38M (Peak 694.08M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:1 Mem:684.38M (Peak 694.08M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:1 Mem:629.90M (Peak 694.08M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:1 Mem:629.90M (Peak 694.08M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:1 Mem:647.86M (Peak 694.08M) | Time:00:00.02 | Mem:383.83M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:647.85M (Peak 694.08M) | Time:00:00.02 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:1 Mem:647.85M (Peak 694.08M) | Time:00:00.02 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:1 Mem:647.85M (Peak 694.08M) | Time:00:00.02 | Mem:425.69M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:647.85M (Peak 694.08M) | Time:00:00.08 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:647.85M (Peak 694.08M) | Time:00:00.08 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.39M (Peak 694.08M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:1 Mem:541.19M (Peak 694.08M) | Time:00:00.11 | Mem:347.12M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.17 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Remaining:00:00.05 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:1 Mem:689.88M (Peak 780.10M) | Time:00:01.30 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:1 Mem:689.88M (Peak 780.10M) | Time:00:01.30 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_B.png'
+Time: 00:01.34 (Saving: 00:00.04)
+
+Fra:1 Mem:684.39M (Peak 684.39M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003330
+Fra:1 Mem:684.39M (Peak 684.39M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:1 Mem:686.20M (Peak 686.20M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:1 Mem:685.54M (Peak 686.20M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:1 Mem:685.47M (Peak 686.20M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:1 Mem:685.73M (Peak 686.20M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:1 Mem:686.37M (Peak 686.37M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003321
+Fra:1 Mem:686.49M (Peak 686.49M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003320
+Fra:1 Mem:686.72M (Peak 686.72M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003325
+Fra:1 Mem:686.52M (Peak 686.72M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003301
+Fra:1 Mem:686.65M (Peak 686.72M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:1 Mem:686.43M (Peak 686.72M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:1 Mem:686.21M (Peak 686.72M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003300
+Fra:1 Mem:685.83M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:1 Mem:686.22M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:1 Mem:685.96M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0010
+Fra:1 Mem:685.31M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:1 Mem:685.34M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:1 Mem:685.15M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:1 Mem:685.34M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_76_38_L2
+Fra:1 Mem:685.40M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:1 Mem:685.40M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0020
+Fra:1 Mem:685.62M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:1 Mem:685.50M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0023
+Fra:1 Mem:685.60M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0012
+Fra:1 Mem:686.15M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:1 Mem:686.14M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0003
+Fra:1 Mem:686.34M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:1 Mem:685.80M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:1 Mem:686.18M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:1 Mem:685.65M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:1 Mem:685.97M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_75_38_L2
+Fra:1 Mem:685.96M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:1 Mem:685.89M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:1 Mem:686.09M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:1 Mem:686.15M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:1 Mem:686.61M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:1 Mem:686.50M (Peak 686.72M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:1 Mem:686.88M (Peak 686.88M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:1 Mem:687.07M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:1 Mem:686.98M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:1 Mem:686.08M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:1 Mem:686.14M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:1 Mem:686.45M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:1 Mem:685.69M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0022
+Fra:1 Mem:685.97M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:1 Mem:686.02M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:1 Mem:685.84M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_0031
+Fra:1 Mem:686.14M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:1 Mem:686.16M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:1 Mem:686.28M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_000
+Fra:1 Mem:686.50M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:1 Mem:686.54M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:1 Mem:686.80M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:1 Mem:686.67M (Peak 687.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:1 Mem:687.13M (Peak 687.13M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:1 Mem:687.50M (Peak 687.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:1 Mem:687.49M (Peak 687.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:1 Mem:687.18M (Peak 687.50M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:1 Mem:687.90M (Peak 687.90M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:1 Mem:687.98M (Peak 687.98M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:1 Mem:687.87M (Peak 687.98M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:1 Mem:689.08M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:1 Mem:688.09M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:1 Mem:687.69M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:1 Mem:686.42M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:1 Mem:687.63M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:1 Mem:687.88M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:1 Mem:688.20M (Peak 689.08M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:1 Mem:689.30M (Peak 689.30M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:1 Mem:690.20M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:1 Mem:688.16M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:1 Mem:688.78M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_75_L1
+Fra:1 Mem:687.99M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:1 Mem:687.30M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:1 Mem:686.95M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:1 Mem:688.42M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:1 Mem:688.53M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:1 Mem:689.17M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:1 Mem:688.71M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:1 Mem:689.11M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:1 Mem:689.52M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_72_L1
+Fra:1 Mem:688.77M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:1 Mem:689.62M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:1 Mem:689.15M (Peak 690.20M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:1 Mem:690.48M (Peak 692.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:1 Mem:689.90M (Peak 692.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:1 Mem:689.10M (Peak 692.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:1 Mem:690.08M (Peak 692.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:1 Mem:691.88M (Peak 692.07M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:1 Mem:690.93M (Peak 693.13M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:1 Mem:691.44M (Peak 693.13M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:1 Mem:691.49M (Peak 693.13M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.02 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:1 Mem:684.38M (Peak 693.13M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:1 Mem:684.38M (Peak 693.13M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:1 Mem:684.38M (Peak 693.13M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:1 Mem:684.38M (Peak 693.13M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:1 Mem:629.90M (Peak 693.13M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:1 Mem:629.90M (Peak 693.13M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:1 Mem:647.86M (Peak 693.13M) | Time:00:00.02 | Mem:383.83M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:647.85M (Peak 693.13M) | Time:00:00.02 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:1 Mem:647.85M (Peak 693.13M) | Time:00:00.03 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:1 Mem:647.85M (Peak 693.13M) | Time:00:00.03 | Mem:425.69M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:647.85M (Peak 693.13M) | Time:00:00.09 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:647.85M (Peak 693.13M) | Time:00:00.09 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.39M (Peak 693.13M) | Time:00:00.11 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:1 Mem:541.20M (Peak 693.13M) | Time:00:00.12 | Mem:347.12M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.22 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:1 Mem:684.39M (Peak 780.10M) | Time:00:01.28 | Remaining:00:00.06 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:1 Mem:689.88M (Peak 780.10M) | Time:00:01.36 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:1 Mem:689.88M (Peak 780.10M) | Time:00:01.36 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_D.png'
+Time: 00:01.40 (Saving: 00:00.04)
+
+Fra:158 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003330
+Fra:158 Mem:684.41M (Peak 684.41M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003324
+Fra:158 Mem:684.57M (Peak 684.57M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0011
+Fra:158 Mem:684.84M (Peak 684.84M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0022
+Fra:158 Mem:685.69M (Peak 685.69M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003322
+Fra:158 Mem:686.25M (Peak 686.25M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003310
+Fra:158 Mem:686.63M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003303
+Fra:158 Mem:686.07M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003323
+Fra:158 Mem:686.40M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003321
+Fra:158 Mem:686.02M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003320
+Fra:158 Mem:686.58M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003325
+Fra:158 Mem:686.13M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003301
+Fra:158 Mem:685.83M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003302
+Fra:158 Mem:685.48M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003304
+Fra:158 Mem:685.37M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L20_003300
+Fra:158 Mem:685.47M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0013
+Fra:158 Mem:685.63M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0010
+Fra:158 Mem:685.69M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0002
+Fra:158 Mem:685.48M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0031
+Fra:158 Mem:685.63M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | 模拟水域 · 可关闭
+Fra:158 Mem:685.43M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0032
+Fra:158 Mem:684.90M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0001
+Fra:158 Mem:684.99M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_76_38_L2
+Fra:158 Mem:685.70M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_70_L1
+Fra:158 Mem:685.65M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0023
+Fra:158 Mem:686.24M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L19_0012
+Fra:158 Mem:686.15M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_70_L1
+Fra:158 Mem:686.02M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L19_0003
+Fra:158 Mem:686.50M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0030
+Fra:158 Mem:685.74M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_71_L1
+Fra:158 Mem:685.52M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L19_0021
+Fra:158 Mem:685.80M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0023
+Fra:158 Mem:685.93M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_75_38_L2
+Fra:158 Mem:685.78M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0021
+Fra:158 Mem:685.68M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_003
+Fra:158 Mem:685.95M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_000
+Fra:158 Mem:685.80M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_70_L1
+Fra:158 Mem:686.07M (Peak 686.63M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_003
+Fra:158 Mem:686.94M (Peak 686.94M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_001
+Fra:158 Mem:686.72M (Peak 686.94M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_153_73_L1
+Fra:158 Mem:687.11M (Peak 687.11M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_70_L1
+Fra:158 Mem:686.58M (Peak 687.11M) | Time:00:00.00 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_002
+Fra:158 Mem:686.31M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_000
+Fra:158 Mem:686.47M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L17_001
+Fra:158 Mem:686.37M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0022
+Fra:158 Mem:686.15M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_71_L1
+Fra:158 Mem:685.93M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+146_L18_0020
+Fra:158 Mem:685.87M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_0031
+Fra:158 Mem:685.53M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_0031
+Fra:158 Mem:685.28M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+146_L18_002
+Fra:158 Mem:685.28M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+147_L18_003
+Fra:158 Mem:686.98M (Peak 687.11M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+147_L18_001
+Fra:158 Mem:687.18M (Peak 687.18M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_152_75_L1
+Fra:158 Mem:687.18M (Peak 687.18M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_71_L1
+Fra:158 Mem:686.91M (Peak 687.18M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+145_L17_00
+Fra:158 Mem:687.48M (Peak 687.48M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+145_L17_00
+Fra:158 Mem:687.65M (Peak 687.65M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_151_75_L1
+Fra:158 Mem:687.16M (Peak 687.65M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+148_L17_00
+Fra:158 Mem:688.22M (Peak 688.22M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_71_L1
+Fra:158 Mem:688.37M (Peak 688.37M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+148_L17_00
+Fra:158 Mem:688.62M (Peak 688.62M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_150_75_L1
+Fra:158 Mem:688.93M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_74_38_L2
+Fra:158 Mem:688.82M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+146_L17_00
+Fra:158 Mem:687.83M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+147_L17_00
+Fra:158 Mem:687.71M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_70_L1
+Fra:158 Mem:687.61M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+148_L17_00
+Fra:158 Mem:687.84M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+145_L17_00
+Fra:158 Mem:688.43M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_70_L1
+Fra:158 Mem:688.42M (Peak 688.93M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+146_L16_00
+Fra:158 Mem:689.32M (Peak 689.32M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_75_L1
+Fra:158 Mem:690.42M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_71_L1
+Fra:158 Mem:689.61M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_72_L1
+Fra:158 Mem:688.84M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_71_L1
+Fra:158 Mem:688.60M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+144_L17_00
+Fra:158 Mem:689.03M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_75_L1
+Fra:158 Mem:687.88M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+147_L16_00
+Fra:158 Mem:688.09M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+144_L17_00
+Fra:158 Mem:688.77M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_74_L1
+Fra:158 Mem:688.29M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+301_+149_L17_00
+Fra:158 Mem:688.58M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_148_73_L1
+Fra:158 Mem:689.32M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_74_L1
+Fra:158 Mem:688.20M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+300_+149_L17_00
+Fra:158 Mem:688.38M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+145_L17_00
+Fra:158 Mem:689.14M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_72_L1
+Fra:158 Mem:688.11M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+149_L16_00
+Fra:158 Mem:689.44M (Peak 690.42M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+302_+144_L17_00
+Fra:158 Mem:691.23M (Peak 691.23M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_149_73_L1
+Fra:158 Mem:691.74M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+144_L17_00
+Fra:158 Mem:691.67M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+144_L17_00
+Fra:158 Mem:690.25M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+307_+145_L17_00
+Fra:158 Mem:690.44M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+147_L16_00
+Fra:158 Mem:690.07M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+303_+149_L17_00
+Fra:158 Mem:689.86M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+304_+148_L17_00
+Fra:158 Mem:690.36M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+145_L17_00
+Fra:158 Mem:691.39M (Peak 691.74M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Synchronizing object | Tile_+306_+144_L16_00
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Initializing
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Waiting for render to start
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Shaders
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Background
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.01 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes Flags
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Copying Transformations to device
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Particle Systems
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.02 | Mem:438.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Meshes
+Fra:158 Mem:629.92M (Peak 693.03M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects | Applying Static Transformations
+Fra:158 Mem:629.92M (Peak 693.03M) | Time:00:00.02 | Mem:383.82M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing attributes
+Fra:158 Mem:647.88M (Peak 693.03M) | Time:00:00.02 | Mem:383.83M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Attributes to device
+Fra:158 Mem:647.87M (Peak 693.03M) | Time:00:00.02 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building
+Fra:158 Mem:647.87M (Peak 693.03M) | Time:00:00.02 | Mem:401.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH
+Fra:158 Mem:647.87M (Peak 693.03M) | Time:00:00.02 | Mem:425.69M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Building BVH 0%
+Fra:158 Mem:647.87M (Peak 693.03M) | Time:00:00.08 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Scene BVH | Copying BVH to device
+Fra:158 Mem:647.87M (Peak 693.03M) | Time:00:00.08 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Computing normals
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:453.77M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Mesh | Copying Mesh to device
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Objects Flags
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Primitive Offsets
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Images
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Camera Volume
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:158 Mem:684.41M (Peak 693.03M) | Time:00:00.10 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights
+Fra:158 Mem:541.22M (Peak 693.03M) | Time:00:00.11 | Mem:347.12M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lights | Computing tree
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Integrator
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Film
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Lookup Tables
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Baking
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Updating Device | Writing constant memory
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.13 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 0/2
+Fra:158 Mem:684.41M (Peak 780.13M) | Time:00:01.18 | Remaining:00:00.05 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 1/2
+Fra:158 Mem:689.90M (Peak 780.13M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Sample 2/2
+Fra:158 Mem:689.90M (Peak 780.13M) | Time:00:01.25 | Mem:490.31M, Peak:490.31M | 清水湾 | 香港科技大学, 实景 | Finished
+Saved: 'D:\AI游戏设计\AI游戏Codex项目文件夹\HKUST_清水湾实景\check\v1_158.png'
+Time: 00:01.29 (Saving: 00:00.04)
+
+
+Blender quit

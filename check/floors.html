@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html itemtype="http://schema.org/WebPage" itemscope="itemscope">
+
+<head>
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+	<meta name="HandheldFriendly" content="true" />
+	<meta name="viewport" content="width=device-width, height=device-height, user-scalable=no" />
+	<!--- Bootstrap CSS -->
+	<!-- Load jquery js -->
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+	<!-- blueprint CSS framework -->
+	 			<link rel="stylesheet" type="text/css" href="/floorplans/css/custom.css" />	
+				
+			<link rel="stylesheet" type="text/css" href="/floorplans/js/jquery-ui/jquery-ui.theme.css" />
+<script type="text/javascript" src="/floorplans/js/jquery-ui/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/jquery.ui.touch-punch.min.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/hammer.js"></script>
+<script type="text/javascript" src="/floorplans/js/mobile/jquery.hammer.js"></script>
+<script type="text/javascript" src="/floorplans/js/jquery.cookie.js"></script>
+<title>HKUST Library Floor Plans - Home</title>
+</head>
+<body style='border: none; padding: 0; /*max-width:767px;*/ margin-left: auto; margin-right:auto;'>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<script type="text/javascript">
+	var idleTime = 0;
+	$(window).on('load',function() {		
+		show();
+		
+		//timeout script for xibo
+			});
+	
+	
+	
+	function show() {
+		$('#loading').hide();	   
+		$('#loaded_content').show();
+	};
+	
+</script>
+<div id="loading" style="position: fixed; top:50%; left:50%;"><img src="/floorplans/images/ajax-loader.gif"><br/>Loading...</div>
+<div id="loaded_content" style="display: none;">
+	
+	<!-- content -->	
+	<div style="max-width: 767px;margin-left: auto; margin-right:auto;">
+    <style>
+
+</style>
+<div class="container py-4" style="max-width: 900px;">
+  <!-- Modern Header -->
+  <div class="bg-white shadow-sm p-4 mb-4 rounded-3 d-flex flex-column flex-md-row align-items-center justify-content-between">
+    <div class="d-flex align-items-center mb-3 mb-md-0">
+      <img src="/floorplans/images/banner-logo.png" alt="HKUST Library Logo" style="height:48px;">
+      <span class="ms-3 h3 fw-bold text-primary mb-0">HKUST Library Floor Plans</span>
+    </div>
+          <form action="/floorplans/place/searchResult" method="get" class="w-100 w-md-auto" id="search_form">
+        <div class="input-group">
+          <input type="text" id="place_name" name="place_name" class="form-control rounded-pill" placeholder="Search">
+          <button class="btn btn-outline-primary rounded-pill ms-2" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+      </form>
+      </div>
+
+  <!-- Floor Selection -->
+  <div class="mb-5">
+    <h4 class="fw-bold mb-3">Floor</h4>
+    <div class="d-flex flex-wrap gap-3">
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_1" type="button">1/F</button>
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_2" type="button">G/F</button>
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_3" type="button">LG1</button>
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_4" type="button">LG3</button>
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_5" type="button">LG4</button>
+              <button class="btn btn-primary rounded-pill px-4 py-2 shadow-sm floor_btn" id="floor_btn_6" type="button">LG5</button>
+          </div>
+  </div>
+
+  <!-- Category Cards -->
+  <div class="mb-5">
+    <h4 class="fw-bold mb-3">Category</h4>
+    <div class="row g-4">
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_4" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Collections</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_1" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Facilities</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_3" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Group Study Rooms</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_8" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Learning Commons</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_2" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Offices</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_7" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Outdoor Areas</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_5" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Service Points/Help Desks</span>
+            </div>
+          </button>
+        </div>
+              <div class="col-12 col-md-6 col-lg-4">
+          <button class="card h-100 shadow-sm border-0 w-100 text-start category_btn" id="category_btn_6" type="button" style="min-height:90px;">
+            <div class="card-body d-flex align-items-center">
+              <i class="bi bi-folder2-open fs-2 text-primary me-3"></i>
+              <span class="fs-5 fw-semibold">Teaching Venues</span>
+            </div>
+          </button>
+        </div>
+          </div>
+  </div>
+
+  <!-- Modern Footer -->
+  <!-- <footer class="text-center text-muted py-3 mt-5 border-top small">
+    HKUST Library Floor Plans, © <a href="https://library.ust.hk/" class="text-primary text-decoration-none">HKUST Library</a>,
+    <a href="https://www.ust.hk/" class="text-primary text-decoration-none">The Hong Kong University of Science and Technology</a>
+  </footer> -->
+</div>
+
+<script type="text/javascript">
+  $(document).ready(function() {
+    //floor
+          $('#floor_btn_1').click(function() {
+        window.location.href = "/floorplans/floor/1";
+      });
+          $('#floor_btn_2').click(function() {
+        window.location.href = "/floorplans/floor/2";
+      });
+          $('#floor_btn_3').click(function() {
+        window.location.href = "/floorplans/floor/3";
+      });
+          $('#floor_btn_4').click(function() {
+        window.location.href = "/floorplans/floor/4";
+      });
+          $('#floor_btn_5').click(function() {
+        window.location.href = "/floorplans/floor/5";
+      });
+          $('#floor_btn_6').click(function() {
+        window.location.href = "/floorplans/floor/6";
+      });
+        //category
+          $('#category_btn_4').click(function() {
+        window.location.href = "/floorplans/category/4";
+      });
+          $('#category_btn_1').click(function() {
+        window.location.href = "/floorplans/category/1";
+      });
+          $('#category_btn_3').click(function() {
+        window.location.href = "/floorplans/category/3";
+      });
+          $('#category_btn_8').click(function() {
+        window.location.href = "/floorplans/category/8";
+      });
+          $('#category_btn_2').click(function() {
+        window.location.href = "/floorplans/category/2";
+      });
+          $('#category_btn_7').click(function() {
+        window.location.href = "/floorplans/category/7";
+      });
+          $('#category_btn_5').click(function() {
+        window.location.href = "/floorplans/category/5";
+      });
+          $('#category_btn_6').click(function() {
+        window.location.href = "/floorplans/category/6";
+      });
+        //focus search input text
+    $('#place_name').focus();
+  });
+</script></div>
+	
+	<div class="clear"></div>
+	
+	<!-- footer -->
+		<hr/>
+	<footer style='text-align: center'>		
+		<p>			
+			<small>HKUST Library Floor Plans, &copy;&nbsp;<a target="_blank" href="https://library.hkust.edu.hk">HKUST Library</a>,
+			<a target="_blank" href="https://hkust.edu.hk">The Hong Kong University of Science and Technology</a>
+			</small>
+		</p>
+        </footer>
+	</div>
+</body>   
+</html>

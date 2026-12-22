@@ -1,0 +1,644 @@
+﻿<krpano version="1.20.11" title="HKUST Virtual Tour BETA">
+
+	<include url="skin/vtourskin.xml" />
+	<include url="%VIEWER%/plugins/showtext.xml" />
+	<include url="plugins/combobox.xml"/>
+
+	<!--
+	<include url="skin/vtourskin_design_glass.xml"       />	
+	<include url="skin/vtourskin_design_117.xml"         />
+	<include url="skin/vtourskin_design_flat_light.xml"  />
+	<include url="skin/vtourskin_design_black.xml"		 />
+	<include url="skin/vtourskin_design_ultra_light.xml" />
+	
+	<include url="skin/vtourskin_design_117round.xml"    />
+	
+	-->
+
+
+	<!-- customize skin settings: maps, gyro, webvr, thumbnails, tooltips, layout, design, ... -->
+	<skin_settings maps="true"
+	               maps_type="google"
+	               maps_bing_api_key=""
+	               maps_google_api_key=""
+	               maps_zoombuttons="false"
+	               maps_loadonfirstuse="true"
+	               gyro="true"
+	               gyro_keeplookingdirection="false"
+	               webvr="true"
+	               webvr_keeplookingdirection="true"
+	               webvr_prev_next_hotspots="true"
+	               autotour="false"
+	               littleplanetintro="false"
+	               followmousecontrol="false"
+	               title="true"
+	               thumbs="true"
+	               thumbs_width="120" thumbs_height="80" thumbs_padding="10" thumbs_crop="0|40|240|160"
+	               thumbs_opened="false"
+	               thumbs_text="false"
+	               thumbs_dragging="true"
+	               thumbs_onhoverscrolling="false"
+	               thumbs_scrollbuttons="false"
+	               thumbs_scrollindicator="false"
+	               thumbs_loop="false"
+	               tooltips_buttons="false"
+	               tooltips_thumbs="false"
+	               tooltips_hotspots="false"
+	               tooltips_mapspots="false"
+	               deeplinking="false"
+	               loadscene_flags="MERGE"
+	               loadscene_blend="OPENBLEND(0.5, 0.0, 0.75, 0.05, linear)"
+	               loadscene_blend_prev="SLIDEBLEND(0.5, 180, 0.75, linear)"
+	               loadscene_blend_next="SLIDEBLEND(0.5,   0, 0.75, linear)"
+	               loadingtext=""
+	               layout_width="100%"
+	               layout_maxwidth="814"
+	               controlbar_width="-24"
+	               controlbar_height="40"
+	               controlbar_offset="20"
+	               controlbar_offset_closed="-40"
+	               controlbar_overlap.no-fractionalscaling="10"
+	               controlbar_overlap.fractionalscaling="0"
+	               design_skin_images="vtourskin.png"
+	               design_bgcolor="0x2D3E50"
+	               design_bgalpha="0.8"
+	               design_bgborder="0"
+	               design_bgroundedge="1"
+	               design_bgshadow="0 4 10 0x000000 0.3"
+	               design_thumbborder_bgborder="3 0xFFFFFF 1.0"
+	               design_thumbborder_padding="2"
+	               design_thumbborder_bgroundedge="0"
+	               design_text_css="color:#FFFFFF; font-family:Arial;"
+	               design_text_shadow="1"
+	               />
+
+	<!--
+	    For an alternative skin design either change the <skin_settings> values 
+	    from above or optionally include one of the predefined designs from below.
+	-->
+	<!-- <include url="skin/vtourskin_design_flat_light.xml"  /> -->
+	<!-- <include url="skin/vtourskin_design_glass.xml"       /> -->
+	<!-- <include url="skin/vtourskin_design_ultra_light.xml" /> -->
+	<!-- <include url="skin/vtourskin_design_117.xml"         /> -->
+	<!-- <include url="skin/vtourskin_design_117round.xml"    /> -->
+	<!-- <include url="skin/vtourskin_design_black.xml"       /> -->
+
+	<!-- POTENTIAL CODE THAT COULD BE USED	-->
+	<!-- <hotspot name="label3" type="image" url="skin/lift.png" ath="26" atv="-5" scale="0.6" onhover="showtext([font size='20' style='font-size:20px;']Lift 17-18)" /> -->
+	<!-- <hotspot name="label2" type="text" html="Bank of East Asia" ath="-88" atv="-7" style="label" /> -->
+
+	<!--
+		textstyle and style below is used to predefine the same format for future reuse
+		name: name of textstyle/style
+		bgcolor: color of background
+		bgalpha:  opacity of background
+		url: the destination of the image used
+		scale: adjust the scale of the image
+		onclick: function called upon clicking
+		group: self-defined label to categorise the same item
+		visible: default visibility
+	-->
+	<textstyle name="legend" align="top" css="font-family:Arial; font-size:12px; color:black;" bgalpha="0.7" bgcolor="white"/>
+	<style name="title" height="30" vcenter="true" align="top" css="text-align:center; font-size:18px; font-family:Arial; color:white;" 
+		bgcolor="black" bgalpha="0.5"/>
+	<style name="label" css="font-family:Arial; font-size:14px; color:white;" bgalpha="0.5" bgcolor="black" />
+	
+	<style name="mapspot" zorder="2" style="skin_tooltips" url="skin/vtourskin_mapspotactive.png" align="lefttop" 
+		edge="bottom" scale="0.2" tooltip="" onclick="skin_showmap(false); skin_gotoscene(get(linkedscene));" group="mapspot"/>
+
+	<style name="atm" zorder="2" style="skin_tooltips" url="skin/atm.png" align="lefttop" 
+		edge="bottom" scale="0.3" tooltip="" group="atm" visible="false"/>	
+
+	<style name="drinkingfountain" zorder="2" style="skin_tooltips" url="skin/drinkingFountain.png" align="lefttop" 
+		edge="bottom" scale="0.3" tooltip="" group="drinkingfountain" visible="false"/>	
+	
+	<style name="restaurant" zorder="2" style="skin_tooltips" url="skin/restaurant.png" align="lefttop" 
+		edge="bottom" scale="0.3" tooltip="" group="restaurant" visible="false"/>	
+	
+	<style name="toilet" zorder="2" style="skin_tooltips" align="lefttop" 
+		edge="bottom" scale="0.3" tooltip="" group="toilet" visible="false"/>
+
+	<style name="lift" zorder="2" style="skin_tooltips" url="skin/lift.png" align="lefttop" 
+		edge="bottom" scale="0.35" tooltip="" group="lift" visible="false"/>
+
+	<style name="virtualbarnworkstation" zorder="2" style="skin_tooltips" url="skin/virtualBarnWorkstation.png" align="lefttop" 
+		edge="bottom" scale="0.3" tooltip="" group="virtualbarnworkstation" visible="false"/>
+
+	<style name="escalator" zorder="2" style="skin_tooltips" url="skin/escalator.png" align="lefttop" 
+		edge="bottom" scale="0.35" tooltip="" group="escalator" visible="false"/>
+
+	<style name="stair" zorder="2" style="skin_tooltips" url="skin/stair.png" align="lefttop" 
+		edge="bottom" scale="0.35" tooltip="" group="stair" visible="false"/>
+
+	<!-- add a custon map (container + scroll area + image) -->
+	<layer name="skin_layer">
+		<layer name="skin_scroll_window">
+			<layer name="skin_scroll_layer">
+				<layer name="skin_scroll_container">
+					<layer name="skin_map_container">
+						<layer name="skin_map" type="container">
+							<layer name="skin_map_image" url="skin/map.png" align="center" scale="0.2" alpha="0.8" visible="true">
+								<plugin name="mapspot1" style="mapspot" x="39.0%" y="78.0%" linkedscene="scene_1_1_Red_bird" />
+								<plugin name="mapspot2" style="mapspot" x="30.1%" y="64.5%" linkedscene="scene_2-Starbucks_Stationary_shop" />
+								<plugin name="mapspot3" style="mapspot" x="24.8%" y="77.4%" linkedscene="scene_3_2-East_Asia_bank" />
+								<plugin name="mapspot4" style="mapspot" x="48.3%" y="64.8%" linkedscene="scene_4-Security_center" />
+								<plugin name="mapspot5" style="mapspot" x="53.0%" y="77.2%" linkedscene="scene_5-Hang_Seng_bank___Souvernior_shop" />
+								<plugin name="mapspot6" style="mapspot" x="22.8%" y="69.5%" linkedscene="scene_6-Indoor_sport_center-GF" />
+								<plugin name="mapspot7" style="mapspot" x="43.5%" y="42.4%" linkedscene="scene_7-Altruim-1-to_the_academic_concourse" />
+								<plugin name="mapspot8" style="mapspot" x="38.7%" y="40.0%" linkedscene="scene_8-Altruim-2-center_to_LG1" />
+								<plugin name="mapspot9" style="mapspot" x="34.6%" y="25.3%" linkedscene="scene_9-Altruim-3-to_the_Library" />
+								<plugin name="mapspot10" style="mapspot" x="43.0%" y="25.3%" linkedscene="scene_10_1-Altruim-4-Out_of_Cateen-GF" />
+								<plugin name="mapspot11" style="mapspot" x="38.8%" y="17.5%" linkedscene="scene_11-Altruim-5-Mushroom" />
+								<plugin name="mapspot12" style="mapspot" x="50.6%" y="24.0%" linkedscene="scene_12_1-Altruim-6-Inside_Cateen-GF" />
+								<plugin name="mapspot13" style="mapspot" x="27.6%" y="24.0%" linkedscene="scene_13-Library-GF-1" />
+								<plugin name="mapspot14" style="mapspot" x="14.4%" y="24.0%" linkedscene="scene_14-Library-GF-2" />
+								<plugin name="mapspot15" style="mapspot" x="49.4%" y="36.5%" linkedscene="scene_15-Altruim-7-GF-Toilet" />
+
+								<plugin name="activespot" url="skin/vtourskin_mapspotactive2.png" keep="true" align="center" edge="center" 
+									visible="false" zorder="3" scale="0.2" group="activespot" />
+
+								<plugin name="atm1" style="atm" x="21.4%" y="81.0%" linkedscene="scene_3_2-East_Asia_bank" 
+									onhover="showtext(East Asia Bank, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-88,-2,120)" />
+								<plugin name="atm2" style="atm" x="54.3%" y="83.8%" linkedscene="scene_5-Hang_Seng_bank___Souvernior_shop" 
+									onhover="showtext(Bank of China, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(237,0,120)" />
+								<plugin name="atm3" style="atm" x="54.6%" y="91.7%" linkedscene="scene_5-Hang_Seng_bank___Souvernior_shop" 
+									onhover="showtext(Hang Seng Bank, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(247,-2,120)" />
+
+								<plugin name="drinkingfountain1" style="drinkingfountain" x="35.2%" y="21.2%" linkedscene="scene_9-Altruim-3-to_the_Library" onhover="showtext(Drinking Fountain, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-105,-3,120)" />
+								<plugin name="drinkingfountain2" style="drinkingfountain" x="13.4%" y="29.5%" linkedscene="scene_14-Library-GF-2" onhover="showtext(Drinking Fountain, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-5,-3,120)" />
+
+								<plugin name="restaurant1" style="restaurant" x="25.7%" y="66.2%" linkedscene="scene_2-Starbucks_Stationary_shop" onhover="showtext(Starbucks Coffee, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-151,-3,120)" />
+								<plugin name="restaurant2" style="restaurant" x="47.4%" y="25.5%" linkedscene="scene_12_1-Altruim-6-Inside_Cateen-GF" onhover="showtext(China Gardens 南北小廚, legend)"
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(170,-3,120)" />
+
+								<plugin name="toilet1" style="toilet" x="15.2%" y="35.5%" linkedscene="scene_14-Library-GF-2" onhover="showtext(Male Toilet, legend)" url="skin/maleToilet.png" 
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-22,-3,120)" />
+								<plugin name="toilet2" style="toilet" x="17.5%" y="34.8%" linkedscene="scene_14-Library-GF-2" onhover="showtext(Female Toilet, legend)" url="skin/femaleToilet.png" 
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-64.5,-3,120)" />
+								<plugin name="toilet3" style="toilet" x="50.6%" y="38.5%" linkedscene="scene_15-Altruim-7-GF-Toilet" onhover="showtext(Male Toilet, legend)" url="skin/maleToilet.png" 
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(150,-5,120)" />
+								<plugin name="toilet4" style="toilet" x="50.8%" y="34.5%" linkedscene="scene_15-Altruim-7-GF-Toilet" onhover="showtext(Female Toilet, legend)" url="skin/femaleToilet.png" 
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(31,-5,120)" />
+								
+								<plugin name="lift 3" style="lift" x="32.5%" y="58.8%" linkedscene="scene_2-Starbucks_Stationary_shop" onhover="showtext(Lift 3, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-21,-3,120)" />
+								<plugin name="lift 1" style="lift" x="57.1%" y="76.9%" linkedscene="scene_5-Hang_Seng_bank___Souvernior_shop" onhover="showtext(Lift 1, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-210,-3,120)" />
+								<plugin name="lift 4" style="lift" x="22.1%" y="73.2%" linkedscene="scene_6-Indoor_sport_center-GF" onhover="showtext(Lift 4, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-190,2,120)" />
+								<plugin name="lift 6" style="lift" x="17.0%" y="64.0%" linkedscene="scene_6-Indoor_sport_center-GF" onhover="showtext(Lift 6, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-86.534,-1,120)" />
+								<plugin name="lift 2" style="lift" x="45.1%" y="55.2%" linkedscene="scene_8-Altruim-2-center_to_LG1" onhover="showtext(Lift 2, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-38,-2,120)" />
+								<plugin name="lift 10-12" style="lift" x="34.2%" y="17.4%" linkedscene="scene_9-Altruim-3-to_the_Library" onhover="showtext(Lift 10-12, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-125,-3,120)" />
+								<plugin name="lift 13-15" style="lift" x="42.6%" y="17.4%" linkedscene="scene_10_1-Altruim-4-Out_of_Cateen-GF" onhover="showtext(Lift 13-15, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(18,-3,120)" />
+								<plugin name="lift 7" style="lift" x="14.2%" y="32.8%" linkedscene="scene_14-Library-GF-2" onhover="showtext(Lift 7, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-22,-3,120)" />
+								<plugin name="lift 17-18" style="lift" x="50.8%" y="30.8%" linkedscene="scene_15-Altruim-7-GF-Toilet" onhover="showtext(Lift 17-18, legend)"  
+									onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(26,-3,120)" />
+
+								<plugin name="stair1" style="stair" x="20.3%" y="69.3%" linkedscene="scene_6-Indoor_sport_center-GF" 
+									onhover="showtext(Stair to LG1, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-110.5,3,120)" />
+								<plugin name="stair2" style="stair" x="39.4%" y="35.0%" linkedscene="scene_8-Altruim-2-center_to_LG1" 
+									onhover="showtext(Stair to LG1, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(179,2,120)" />
+								<plugin name="stair3" style="stair" x="48.5%" y="44.2%" linkedscene="scene_7-Altruim-1-to_the_academic_concourse" 
+									onhover="showtext(Stair to Academic Concourse, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(42,5,120)" />
+
+								<plugin name="stair4" style="stair" x="32.2%" y="19.4%" linkedscene="scene_9-Altruim-3-to_the_Library" 
+									onhover="showtext(Stair, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-125,-3,120)" />
+								<plugin name="stair5" style="stair" x="44.6%" y="19.4%" linkedscene="scene_10_1-Altruim-4-Out_of_Cateen-GF" 
+									onhover="showtext(Stair, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(18,-3,120)" />
+								<plugin name="stair6" style="stair" x="20.6%" y="19.9%" linkedscene="scene_13-Library-GF-1" 
+									onhover="showtext(Stair to Library 1/F, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-173,0,120)" />
+								<plugin name="stair7" style="stair" x="18.6%" y="19.9%" linkedscene="scene_14-Library-GF-2" 
+									onhover="showtext(Stair to Library LG1, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-173,0,120)" />
+
+								<plugin name="virtualbarnworkstation1" style="virtualbarnworkstation" x="18.1%" y="68.8%" linkedscene="scene_6-Indoor_sport_center-GF" 
+									onhover="showtext(Virtual Barn Workstation, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(-125,0,120)" />
+								
+								<plugin name="escalator1" style="escalator" x="48.5%" y="40.8%" linkedscene="scene_7-Altruim-1-to_the_academic_concourse" 
+									onhover="showtext(Escalator to Academic Concourse, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(23,0,120)" />
+								<plugin name="escalator2" style="escalator" x="37.4%" y="35.0%" linkedscene="scene_8-Altruim-2-center_to_LG1" 
+									onhover="showtext(Escalator to LG1, legend)"  onclick="skin_showmap(false); skin_gotoscene(get(linkedscene)); skin_lookat(179,0,120)" />
+							</layer>
+						</layer>
+					</layer>
+				</layer>
+			</layer>
+		</layer>
+	</layer>
+
+	<!--Alternate the visibility of hotspot at the map-->
+	<action name="SetVisibility" >	
+	def(tempNAME, string, "ERROR");
+	for(set(i,0), i LT plugin.count, inc(i), 
+		if(layer[get(i)].group == %1 AND layer[get(i)].parent == "skin_map_image",
+			set(tempNAME, get(layer[get(i)].name));
+
+			if(plugin[get(tempNAME)].visible == true,
+				set(plugin[get(tempNAME)].visible, false);
+				,
+				set(plugin[get(tempNAME)].visible, true));
+		);
+	);
+	</action>
+
+	<!--Adjust the visibility of all hotspot at the map-->
+	<action name="SetAllVisibility" >	
+	def(tempNAME, string, "ERROR");
+	for(set(i,0), i LT plugin.count, inc(i),
+		if(layer[get(i)].group != combobox AND layer[get(i)].group != mapspot 
+			AND layer[get(i)].group != activespot
+			AND layer[get(i)].parent == "skin_map_image",
+
+			set(tempNAME, get(layer[get(i)].name));
+
+			if(plugin[get(tempNAME)].visible == true AND %1 == false,
+				set(plugin[get(tempNAME)].visible, false),
+			);
+			if(plugin[get(tempNAME)].visible == false AND %1 == true,
+				set(plugin[get(tempNAME)].visible, true),
+			);
+		);
+	);
+	</action>
+
+	<!-- activatespot action -->
+	<action name = "activatespot">
+		set(plugin["activespot"].parent, plugin[%1]);
+		set(plugin["activespot"].visible, true);
+	</action>	
+
+	<layer name="ribbon" type="text" width="calc:stagewidth" html="ERROR" visible="true" keep="true" align="top" style="title"/>
+
+	<combobox name="cb1" design="default" align="topright" y="31" width="200" visible="true" keep="true" parent="ribbon" group="combobox">
+		<item name="item0" caption="Fast Travel to..." />
+		<item name="item2" caption="Academic Concourse 1/F" onclick="loadpanoscene(../vtour AB-1F/tour.xml, scene_2_1-Academic_concourse-2-ATM, null, IGNOREKEEP)" />
+		<item name="item3" caption="Academic Concourse 2/F" onclick="loadpanoscene(../vtour AB-2F/tour.xml, scene_1-SENG-1, null, IGNOREKEEP)" />
+		<item name="item4" caption="CYT GF" onclick="loadpanoscene(../vtour CYT-GF/tour.xml, scene_1_1-GF-Outside-CYT-1, null, IGNOREKEEP)" />
+		<item name="item5" caption="LG1" onclick="loadpanoscene(../vtour AB-LG1/tour.xml, scene_1-LG1-to_center_Atrium, null, IGNOREKEEP)" />
+		<item name="item6" caption="LG3" onclick="loadpanoscene(../vtour AB-LG3/tour.xml, scene_1-LG3-Outdoor, null, IGNOREKEEP)" />
+		<item name="item7" caption="LG4" onclick="loadpanoscene(../vtour AB-LG4/tour.xml, scene_1-LG4-Outdoor, null, IGNOREKEEP)" />
+		<item name="item8" caption="LG5" onclick="loadpanoscene(../vtour AB-LG5/tour.xml, scene_1-LG5-Outdoor, null, IGNOREKEEP)" />
+		<item name="item9" caption="LG7" onclick="loadpanoscene(../vtour AB-LG7/tour.xml, scene_1-LG7-Canteen-1-to_LG5, null, IGNOREKEEP)" />
+	</combobox>
+
+	<combobox name="cb2" design="default" align="top" x="320" y="1" width="150" visible="true" keep="true" parent="skin_map" open_close_speed="0.25" group="combobox">
+		<item name="item0" caption="Looking for..." keep="true"/>
+		<item name="item1" caption="ATM" onclick=" SetVisibility(atm); selectitem(Looking for...)" />
+		<item name="item2" caption="Drinking Fountain" onclick="SetVisibility(drinkingfountain); selectitem(Looking for...)" />
+		<item name="item3" caption="Escalator" onclick="SetVisibility(escalator); selectitem(Looking for...)" />
+		<item name="item4" caption="Lift" onclick="SetVisibility(lift); selectitem(Looking for...)" />
+		<item name="item5" caption="Restaurant" onclick="SetVisibility(restaurant); selectitem(Looking for...)" />
+		<item name="item6" caption="Stair" onclick="SetVisibility(stair); selectitem(Looking for...)" />
+		<item name="item7" caption="Toilet" onclick="SetVisibility(toilet); selectitem(Looking for...)" />
+		<item name="item8" caption="Virtual Barn Workstation" onclick="SetVisibility(virtualbarnworkstation); selectitem(Looking for...)" />
+		<item name="item9" caption="Hide All" onclick="SetAllVisibility(false); selectitem(Looking for...)" />
+		<item name="item10" caption="Show All" onclick="SetAllVisibility(true); selectitem(Looking for...)" />
+	</combobox>
+
+<!--
+	<combobox name="cb3" design="default" align="top" x="192" y="1" width="100" visible="true" keep="true" parent="skin_map_image" group="combobox">
+		<item name="item0" caption="Floors" />
+		<item name="item1" caption="Atrium" onclick="" />
+		<item name="item2" caption="LG1" onclick="" />
+		<item name="item3" caption="1/F" onclick="" />
+		<item name="item4" caption="2/F" onclick="" />
+		<item name="item5" caption="CYT" onclick="" />
+	</combobox>
+
+	<action name="fasttravelscene">       
+		loadscene(%1, null);
+		lookat(%2, %3);
+	</action>
+-->
+	<action name="updateribbon">       
+		set(layer[ribbon].html, %1);
+	</action>
+
+	<scene name="scene_1_1_Red_bird" title="1.1 Red bird" onstart="activatespot(mapspot1); updateribbon([b]Sundial[/b])" thumburl="panos/1_1_Red_bird.tiles/thumb.jpg" lat="" lng="" heading="" >
+		<events onloadcomplete=""/>
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-7.735" vlookat="0.694" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/1_1_Red_bird.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/1_1_Red_bird.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="-8.550" atv="0.289" linkedscene="scene_8-altruim-2-center_to_lg1" linkedscene_lookat ="-163.541, -5.001"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-74.019" atv="0.418" linkedscene="scene_3_2-east_asia_bank" linkedscene_lookat ="21.771, 2.874"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="24.369" atv="0.639" linkedscene="scene_4-security_center" linkedscene_lookat ="183.725, 3.666"/>
+
+	</scene>
+
+	<scene name="scene_10_1-Altruim-4-Out_of_Cateen-GF" title="10.1-Altruim-4-Out of Cateen-GF" onstart="activatespot(mapspot10); updateribbon([b]Atrium[/b])" thumburl="panos/10_1-Altruim-4-Out_of_Cateen-GF.tiles/thumb.jpg" lat="" lng="" heading="">
+				
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="15.544" vlookat="0" fovtype="MFOV" fov="120.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/10_1-Altruim-4-Out_of_Cateen-GF.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/10_1-Altruim-4-Out_of_Cateen-GF.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/lift.png" ath="15" atv="-10" scale="0.6" onhover="showtext(Lift 13-15, legend)" />
+		<hotspot name="label2" type="image" url="skin/stair.png" ath="20" atv="-10" scale="0.6" onhover="showtext(Stair, legend)" />
+		<hotspot name="label3" type="image" url="skin/restaurant.png" ath="73.861" atv="-5" scale="0.8" onhover="showtext(China Gardens 南北小廚, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="73.861" atv="12.723" linkedscene="scene_12_1-altruim-6-inside_cateen-gf" linkedscene_lookat ="-134, 2.0"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-51.630" atv="4.490" linkedscene="scene_11-altruim-5-mushroom" linkedscene_lookat ="-167.426, -4.339"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="-179.323" atv="4.617" linkedscene="scene_7-altruim-1-to_the_academic_concourse" linkedscene_lookat ="121.360, 11.721"/>
+
+	</scene>
+
+	<scene name="scene_11-Altruim-5-Mushroom" title="11-Altruim-5-Mushroom" onstart="activatespot(mapspot11); updateribbon([b]Atrium[/b])" thumburl="panos/11-Altruim-5-Mushroom.tiles/thumb.jpg" lat="" lng="" heading="">
+		
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-167.426" vlookat="-4.339" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/11-Altruim-5-Mushroom.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/11-Altruim-5-Mushroom.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="39.381" atv="8.144" linkedscene="scene_9-altruim-3-to_the_library" linkedscene_lookat ="133.54, 0.7, 132"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-16.386" atv="7.376" linkedscene="scene_10_1-altruim-4-out_of_cateen-gf" linkedscene_lookat ="-223.6, 1.322, 140"/>
+
+	</scene>
+
+	<scene name="scene_12_1-Altruim-6-Inside_Cateen-GF" title="12.1-Altruim-6-Inside Cateen-GF" onstart="activatespot(mapspot12); updateribbon([b]China Gardens 南北小廚[/b])" thumburl="panos/12_1-Altruim-6-Inside_Cateen-GF.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-37.790" vlookat="-2.264" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/12_1-Altruim-6-Inside_Cateen-GF.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/12_1-Altruim-6-Inside_Cateen-GF.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="-80.482" atv="7.731" linkedscene="scene_15-altruim-7-gf-toilet" linkedscene_lookat ="-144, 0, 136"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="14.624" atv="5.025" linkedscene="scene_10_1-altruim-4-out_of_cateen-gf" linkedscene_lookat ="-116, 0, 136"/>
+
+	</scene>
+
+	<scene name="scene_13-Library-GF-1" title="13-Library-GF-1" onstart="activatespot(mapspot13); updateribbon([b]Library G/F[/b])" thumburl="panos/13-Library-GF-1.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="149.052" vlookat="1.465" fovtype="MFOV" fov="138.290" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/13-Library-GF-1.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/13-Library-GF-1.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="175.316" atv="4.197" linkedscene="scene_14-library-gf-2" linkedscene_lookat ="-161.633,0,120"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="2.560" atv="11.901" linkedscene="scene_9-altruim-3-to_the_library" linkedscene_lookat ="9,-1.2,136"/>
+
+		<hotspot name="label1" type="image" url="skin/stair.png" ath="-173.632" atv="-0.275" scale="0.5" onhover="showtext(Stair to 1/F Library, legend)" />
+
+	</scene>
+
+	<scene name="scene_14-Library-GF-2" title="14-Library-GF-2" onstart="activatespot(mapspot14); updateribbon([b]Library G/F[/b])" thumburl="panos/14-Library-GF-2.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-161.633" vlookat="-3.173" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/14-Library-GF-2.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/14-Library-GF-2.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/drinkingFountain.png" ath="-5.000" atv="-3.000" scale="0.6" onhover="showtext(Drinking Fountain, legend)" />
+		<hotspot name="label2" type="image" url="skin/lift.png" ath="-18.000" atv="-9.000" scale="0.6" onhover="showtext(Lift 7, legend)" />
+		<hotspot name="label3" type="image" url="skin/maleToilet.png" ath="-22.000" atv="-9.000" scale="0.6" onhover="showtext(Male Toilet, legend)" />
+		<hotspot name="label4" type="image" url="skin/femaleToilet.png" ath="-64.500" atv="-6.000" scale="0.5" onhover="showtext(Female Toilet, legend)" />
+		<hotspot name="label5" type="image" url="skin/stair.png" ath="-159.678" atv="3.450" scale="0.5" onhover="showtext(Stair to Library LG1 [br] [i]CLICK to go to LG1[i], legend)" 
+			onclick="loadpanoscene(../vtour AB-LG1/tour.xml, scene_4-LG1-Library-1, null, IGNOREKEEP); lookat(95,0,120)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="-117.159" atv="9.605" linkedscene="scene_13-library-gf-1" linkedscene_lookat ="26, 0"/>
+
+	</scene>
+
+	<scene name="scene_15-Altruim-7-GF-Toilet" title="15-Altruim-7-GF-Toilet" onstart="activatespot(mapspot15); updateribbon([b]Atrium[/b])" thumburl="panos/15-Altruim-7-GF-Toilet.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-35.756" vlookat="-2.910" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/15-Altruim-7-GF-Toilet.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/15-Altruim-7-GF-Toilet.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		
+		<hotspot name="label1" type="image" url="skin/maleToilet.png" ath="150" atv="-5" scale="0.8" onhover="showtext(Male Toilets, legend)" />
+		<hotspot name="label2" type="image" url="skin/femaleToilet.png" ath="31" atv="-5" scale="0.6" onhover="showtext(Female Toilets, legend)" />
+		<hotspot name="label3" type="image" url="skin/lift.png" ath="26" atv="-5" scale="0.6" onhover="showtext(Lift 17-18, legend)" />
+		<hotspot name="label4" type="image" url="skin/restaurant.png" ath="20" atv="-5" scale="0.6" onhover="showtext(China Gardens, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="19.182" atv="8.391" linkedscene="scene_12_1-altruim-6-inside_cateen-gf" linkedscene_lookat ="64.751, 0"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-83.087" atv="4.656" linkedscene="scene_7-altruim-1-to_the_academic_concourse" linkedscene_lookat ="166, 0"/>
+	
+	</scene>
+
+	<scene name="scene_2-Starbucks_Stationary_shop" title="2-Starbucks_Stationary shop" onstart="activatespot(mapspot2); updateribbon([b]Atrium[/b])" thumburl="panos/2-Starbucks_Stationary_shop.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="0.0" vlookat="0.0" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/2-Starbucks_Stationary_shop.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/2-Starbucks_Stationary_shop.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/restaurant.png" ath="-151" atv="-4" scale="0.6" onhover="showtext(Starbucks Coffee, legend)" />
+		<hotspot name="label2" type="image" url="skin/vtourskin_mapspot.png" ath="-74" atv="-18" scale="0.6" onhover="showtext(Commercial Press Bookstore, legend)" />
+		<hotspot name="label3" type="image" url="skin/lift.png" ath="-21" atv="-4" scale="0.5" onhover="showtext(Lift 3, legend)" />
+		<hotspot name="label4" type="image" url="skin/vtourskin_mapspot.png" ath="-178" atv="-2" scale="0.3" onhover="showtext(Indoor Sports Complex, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="5.762" atv="2.091" linkedscene="scene_7-altruim-1-to_the_academic_concourse" linkedscene_lookat ="-20,0,136"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-179.735" atv="3.762" linkedscene="scene_3_2-east_asia_bank" linkedscene_lookat ="-150, 0, 140"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="-8.972" atv="3.621" rotate="-20" linkedscene="scene_8-altruim-2-center_to_lg1" linkedscene_lookat ="178,0"/>
+		<hotspot name="spot4" style="skin_hotspotstyle" ath="20" atv="3" rotate="20" linkedscene="scene_4-security_center" linkedscene_lookat ="-110,0"/>
+	</scene>
+
+	<scene name="scene_3_2-East_Asia_bank" title="3.2-East Asia bank" onstart="activatespot(mapspot3); updateribbon([b]Atrium[/b])" thumburl="panos/3_2-East_Asia_bank.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="21.771" vlookat="2.874" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/3_2-East_Asia_bank.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/3_2-East_Asia_bank.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+
+		<hotspot name="label1" type="image" url="skin/atm.png" ath="-88" atv="-2" scale="0.6" onhover="showtext(ATM, legend)" />
+		<hotspot name="label2" type="image" url="skin/vtourskin_mapspot.png" ath="-88" atv="-7" scale="0.4" onhover="showtext(Bank of East Asia, legend)"/>
+		<hotspot name="label3" type="image" url="skin/vtourskin_mapspot.png" ath="23" atv="-8" scale="0.4" onhover="showtext(Indoor Sports Complex, legend)" />
+		<hotspot name="label4" type="image" url="skin/restaurant.png" ath="67" atv="-1" scale="0.3" onhover="showtext(Starbucks Coffee, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="35.571" atv="4" rotate="-10" linkedscene="scene_6-indoor_sport_center-gf" linkedscene_lookat ="-87,0,120"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="68.947" atv="2" rotate="5" linkedscene="scene_2-starbucks_stationary_shop" linkedscene_lookat ="0,0,120"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="153.600" atv="5.580" linkedscene="scene_1_1_red_bird" linkedscene_lookat ="-7.735,0,140" />
+
+	</scene>
+
+	<scene name="scene_4-Security_center" title="4-Security center" onstart="activatespot(mapspot4); updateribbon([b]Atrium[/b])" thumburl="panos/4-Security_center.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="152.522" vlookat="1.728" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/4-Security_center.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/4-Security_center.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/restaurant.png" ath="-12" atv="0" scale="0.6" onhover="showtext(Starbucks Coffee, legend)" />
+		<hotspot name="label2" type="image" url="skin/vtourskin_mapspot.png" ath="-180" atv="0" scale="0.5" onhover="showtext(Visitor Information Center, legend)" />
+		<hotspot name="label3" type="image" url="skin/vtourskin_mapspot.png" ath="-235" atv="0" scale="0.4" onhover="showtext(Security Center, legend)" />
+		<hotspot name="label4" type="image" url="skin/vtourskin_mapspot.png" ath="-87" atv="-1" scale="0.2" onhover="showtext(Souvenir Shop, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="4.780" atv="2.313" linkedscene="scene_1_1_red_bird" linkedscene_lookat ="-7.735,0"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="99.908" atv="3.216" rotate="10" linkedscene="scene_8-altruim-2-center_to_lg1" linkedscene_lookat ="178,0"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="-75.284" atv="3.924" linkedscene="scene_5-hang_seng_bank___souvernior_shop" linkedscene_lookat ="80,0"/>
+		<hotspot name="spot4" style="skin_hotspotstyle" ath="85" atv="3" rotate="-10"  linkedscene="scene_2-starbucks_stationary_shop" linkedscene_lookat ="-152,0"/>
+
+	</scene>
+
+	<scene name="scene_5-Hang_Seng_bank___Souvernior_shop" title="5-Hang Seng bank _ Souvernior shop" onstart="activatespot(mapspot5); updateribbon([b]Atrium[/b])" thumburl="panos/5-Hang_Seng_bank___Souvernior_shop.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="80.333" vlookat="-4.989" fovtype="MFOV" fov="131.787" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/5-Hang_Seng_bank___Souvernior_shop.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/5-Hang_Seng_bank___Souvernior_shop.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+
+		<hotspot name="label1" type="image" url="skin/atm.png" ath="237" atv="0" scale="0.6" onhover="showtext(Bank of China, legend)" />
+		<hotspot name="label2" type="image" url="skin/atm.png" ath="247" atv="-2" scale="0.4" onhover="showtext(Hang Seng Bank, legend)" />
+		<hotspot name="label3" type="image" url="skin/vtourskin_mapspot.png" ath="84" atv="-3" scale="0.4" onhover="showtext(Souvenir Shop, legend)" />
+		<hotspot name="label4" type="image" url="skin/lift.png" ath="-210" atv="0" scale="0.5" onhover="showtext(Lift 1, legend)" />
+		<hotspot name="label5" type="image" url="skin/kiosk.png" ath="-238" atv="-9" scale="0.6" onhover="showtext(KMB Fare Saving Kiosk, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="46.618" atv="3.230" linkedscene="scene_4-security_center" linkedscene_lookat ="152,0"/>
+	</scene>
+
+	<scene name="scene_6-Indoor_sport_center-GF" title="6-Indoor sport center-GF" onstart="activatespot(mapspot6); updateribbon([b]Indoor Sports Complex[/b])" thumburl="panos/6-Indoor_sport_center-GF.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-86.534" vlookat="0.498" fovtype="MFOV" fov="131.750" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/6-Indoor_sport_center-GF.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/6-Indoor_sport_center-GF.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/restaurant.png" ath="-12.000" atv="0.000" scale="0.6" onhover="showtext(Starbucks Coffee, legend)" />
+		<hotspot name="label2" type="image" url="skin/vtourskin_mapspot.png" ath="-53.000" atv="-3.000" scale="0.4" onhover="showtext(Student Service Counter, legend)" />
+		<hotspot name="label3" type="image" url="skin/lift.png" ath="-190.000" atv="2.000" scale="0.7" onhover="showtext(Lift 4, legend)" />
+		<hotspot name="label4" type="image" url="skin/virtualBarnWorkstation.png" ath="-110.506" atv="7.000" scale="0.5" onhover="showtext(Virtual Barn Workstation, legend)" />
+		<hotspot name="label5" type="image" url="skin/stair.png" ath="-110.506" atv="7" scale="0.5" onhover="showtext(Stair to LG1, legend)" />
+		<hotspot name="label6" type="image" url="skin/lift.png" ath="-102.920" atv="-1.216" scale="0.4" onhover="showtext(Lift 6 [br] [i]CLICK to go to LG4[i], legend )" 
+			onclick="loadpanoscene(../vtour AB-LG4/tour.xml, scene_8-Fitness_studio-to_lift_6, null, IGNOREKEEP); lookat(60,0,140)"/>
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="43.638" atv="7.898" linkedscene="scene_3_2-east_asia_bank" linkedscene_lookat ="100,0,130"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-114.506" atv="10.171" 
+			onhover="showtext(To LG1, legend)" onclick="loadpanoscene(../vtour AB-LG1/tour.xml, scene_6_1-Sports_Hall_Lobby, null, IGNOREKEEP); lookat(32.217,0,120)" />
+
+	</scene>
+
+	<scene name="scene_7-Altruim-1-to_the_academic_concourse" title="7-Altruim-1-to the academic concourse" onstart="activatespot(mapspot7); updateribbon([b]Atrium[/b])" thumburl="panos/7-Altruim-1-to_the_academic_concourse.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-20.167" vlookat="-1.922" fovtype="MFOV" fov="120" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/7-Altruim-1-to_the_academic_concourse.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/7-Altruim-1-to_the_academic_concourse.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/lift.png" ath="107.000" atv="-2.000" scale="0.4" onhover="showtext(Lift 2, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="155.686" atv="3.605" linkedscene="scene_2-starbucks_stationary_shop" linkedscene_lookat ="-152,0"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="121.970" atv="3.105" linkedscene="scene_1_1_red_bird" linkedscene_lookat ="-7.735,0,140"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="-66.776" atv="1.674" linkedscene="scene_10_1-altruim-4-out_of_cateen-gf" linkedscene_lookat ="15,0,130"/>
+		<hotspot name="spot4" style="skin_hotspotstyle" ath="1.591" atv="3.932" linkedscene="scene_15-altruim-7-gf-toilet" linkedscene_lookat ="84,0,140"/>
+		<hotspot name="spot5" style="skin_hotspotstyle" ath="-158.072" atv="7.377" linkedscene="scene_8-altruim-2-center_to_lg1" linkedscene_lookat ="100,0,120"/>
+		<hotspot name="spot6" style="skin_hotspotstyle" ath="23.335" atv="-0.616" onhover="showtext(To 1/F, legend)" 
+			onclick="loadpanoscene(../vtour AB-1F/tour.xml, scene_2_1-Academic_concourse-2-ATM, null, IGNOREKEEP)" />
+
+	</scene>
+
+	<scene name="scene_8-Altruim-2-center_to_LG1" title="8-Altruim-2-center to LG1" onstart="activatespot(mapspot8); updateribbon([b]Atrium[/b])" thumburl="panos/8-Altruim-2-center_to_LG1.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-163.541" vlookat="-5.001" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/8-Altruim-2-center_to_LG1.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/8-Altruim-2-center_to_LG1.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+
+		<hotspot name="label1" type="image" url="skin/lift.png" ath="-38.000" atv="-2.000" scale="0.4" onhover="showtext(Lift 2, legend)" />
+		<hotspot name="label2" type="image" url="skin/lift.png" ath="33.000" atv="-2.000" scale="0.4" onhover="showtext(Lift 3, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="-2.887" atv="1.887" linkedscene="scene_1_1_red_bird" linkedscene_lookat ="-7.735,0,140"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-100.783" atv="6.394" linkedscene="scene_7-altruim-1-to_the_academic_concourse" linkedscene_lookat ="-20,0,120"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="133.808" atv="6.227" linkedscene="scene_9-altruim-3-to_the_library" linkedscene_lookat ="-113,0,140"/>
+		<hotspot name="spot4" style="skin_hotspotstyle" ath="-34.350" atv="4.645" linkedscene="scene_4-security_center" linkedscene_lookat ="-110,0"/>
+		<hotspot name="spot5" style="skin_hotspotstyle" ath="20.352" atv="4.470" linkedscene="scene_2-starbucks_stationary_shop" linkedscene_lookat ="-152,0"/>
+		<hotspot name="spot6" style="skin_hotspotstyle" ath="177.317" atv="12.200" onhover="showtext(To LG1, legend)" onclick="loadpanoscene(../vtour AB-LG1/tour.xml, scene_1-LG1-to_center_Atrium, null, IGNOREKEEP); lookat(-161,0,140)" />
+
+	</scene>
+
+	<scene name="scene_9-Altruim-3-to_the_Library" title="9-Altruim-3-to the Library" onstart="activatespot(mapspot9); updateribbon([b]Atrium[/b])" thumburl="panos/9-Altruim-3-to_the_Library.tiles/thumb.jpg" lat="" lng="" heading="">
+
+		<control bouncinglimits="calc:image.cube ? true : false" />
+
+		<view hlookat="-113.855" vlookat="-1.794" fovtype="MFOV" fov="140.000" maxpixelzoom="2.0" fovmin="70" fovmax="140" limitview="auto" />
+
+		<preview url="panos/9-Altruim-3-to_the_Library.tiles/preview.jpg" />
+
+		<image>
+			<cube url="panos/9-Altruim-3-to_the_Library.tiles/%s/l%l/%v/l%l_%s_%v_%h.jpg" multires="512,1024,2176" />
+		</image>
+		<hotspot name="label1" type="image" url="skin/vtourskin_mapspot.png" ath="-176.508" atv="0" scale="0.6" onhover="showtext(Library, legend)" />
+		<hotspot name="label2" type="image" url="skin/lift.png" ath="-125" atv="-6" scale="0.5" onhover="showtext(Lift 10-12, legend)" />
+		<hotspot name="label3" type="image" url="skin/drinkingFountain.png" ath="-105" atv="-6" scale="0.5" onhover="showtext(Drinking Fountain, legend)" />
+		<hotspot name="label4" type="image" url="skin/stair.png" ath="-129" atv="-6" scale="0.5" onhover="showtext(Stair, legend)" />
+
+		<hotspot name="spot1" style="skin_hotspotstyle" ath="-176.508" atv="12.347" linkedscene="scene_13-library-gf-1" linkedscene_lookat ="150,0"/>
+		<hotspot name="spot2" style="skin_hotspotstyle" ath="-50.213" atv="6.159" linkedscene="scene_11-altruim-5-mushroom" linkedscene_lookat ="-167.426, -4.339"/>
+		<hotspot name="spot3" style="skin_hotspotstyle" ath="73.051" atv="4.108" linkedscene="scene_8-altruim-2-center_to_lg1" linkedscene_lookat ="-50,0"/>
+
+	</scene>
+
+
+</krpano>

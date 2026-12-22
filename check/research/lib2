@@ -1,0 +1,1692 @@
+<!DOCTYPE html>
+<html class='v2' dir='ltr' lang='en-GB'>
+<head>
+<link href='https://www.blogger.com/static/v1/widgets/2872013778-css_bundle_v2.css' rel='stylesheet' type='text/css'/>
+<meta content='width=1100' name='viewport'/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<meta content='blogger' name='generator'/>
+<link href='https://learningspacedesignanddevelopment.blogspot.com/favicon.ico' rel='icon' type='image/x-icon'/>
+<link href='http://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html' rel='canonical'/>
+<link rel="alternate" type="application/atom+xml" title="Exploring Learning Spaces and Libraries in Asia - Atom" href="https://learningspacedesignanddevelopment.blogspot.com/feeds/posts/default" />
+<link rel="alternate" type="application/rss+xml" title="Exploring Learning Spaces and Libraries in Asia - RSS" href="https://learningspacedesignanddevelopment.blogspot.com/feeds/posts/default?alt=rss" />
+<link rel="service.post" type="application/atom+xml" title="Exploring Learning Spaces and Libraries in Asia - Atom" href="https://www.blogger.com/feeds/8049505980410604410/posts/default" />
+
+<link rel="alternate" type="application/atom+xml" title="Exploring Learning Spaces and Libraries in Asia - Atom" href="https://learningspacedesignanddevelopment.blogspot.com/feeds/8444951902650533985/comments/default" />
+<link href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif' rel='image_src'/>
+<meta content='http://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html' property='og:url'/>
+<meta content='The Hong Kong University of Science and Technology - Learning Commons' property='og:title'/>
+<meta content='      This university has the most spectacular location at &quot;Clear Water Bay&quot; in the New Territories      View of Clear Water Bay      Imagin...' property='og:description'/>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/w1200-h630-p-k-no-nu/logo.gif' property='og:image'/>
+<title>Exploring Learning Spaces and Libraries in Asia: The Hong Kong University of Science and Technology - Learning Commons</title>
+<style id='page-skin-1' type='text/css'>
+/*
+-----------------------------------------------
+Blogger Template Style
+Name:     Watermark
+Designer: Blogger
+URL:      www.blogger.com
+----------------------------------------------- */
+/* Use this with templates/1ktemplate-*.html */
+/* Content
+----------------------------------------------- */
+body {
+font: normal normal 15px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #333333;
+background: #77ccee url(//www.blogblog.com/1kt/watermark/body_background_flower.png) repeat scroll top left;
+}
+html body .content-outer {
+min-width: 0;
+max-width: 100%;
+width: 100%;
+}
+.content-outer {
+font-size: 92%;
+}
+a:link {
+text-decoration:none;
+color: #3300cc;
+}
+a:visited {
+text-decoration:none;
+color: #997755;
+}
+a:hover {
+text-decoration:underline;
+color: #331100;
+}
+.body-fauxcolumns .cap-top {
+margin-top: 30px;
+background: transparent none no-repeat scroll top left;
+height: 0;
+}
+.content-inner {
+padding: 0;
+}
+/* Header
+----------------------------------------------- */
+.header-inner .Header .titlewrapper,
+.header-inner .Header .descriptionwrapper {
+padding-left: 20px;
+padding-right: 20px;
+}
+.Header h1 {
+font: normal normal 60px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #ffffff;
+text-shadow: 2px 2px rgba(0, 0, 0, .1);
+}
+.Header h1 a {
+color: #ffffff;
+}
+.Header .description {
+font-size: 140%;
+color: #5588aa;
+}
+/* Tabs
+----------------------------------------------- */
+.tabs-inner .section {
+margin: 0 20px;
+}
+.tabs-inner .PageList, .tabs-inner .LinkList, .tabs-inner .Labels {
+margin-left: -11px;
+margin-right: -11px;
+background-color: transparent;
+border-top: 0 solid #ffffff;
+border-bottom: 0 solid #ffffff;
+-moz-box-shadow: 0 0 0 rgba(0, 0, 0, .3);
+-webkit-box-shadow: 0 0 0 rgba(0, 0, 0, .3);
+-goog-ms-box-shadow: 0 0 0 rgba(0, 0, 0, .3);
+box-shadow: 0 0 0 rgba(0, 0, 0, .3);
+}
+.tabs-inner .PageList .widget-content,
+.tabs-inner .LinkList .widget-content,
+.tabs-inner .Labels .widget-content {
+margin: -3px -11px;
+background: transparent none  no-repeat scroll right;
+}
+.tabs-inner .widget ul {
+padding: 2px 25px;
+max-height: 34px;
+background: transparent none no-repeat scroll left;
+}
+.tabs-inner .widget li {
+border: none;
+}
+.tabs-inner .widget li a {
+display: inline-block;
+padding: .25em 1em;
+font: normal normal 20px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #3300cc;
+border-right: 1px solid #77ccee;
+}
+.tabs-inner .widget li:first-child a {
+border-left: 1px solid #77ccee;
+}
+.tabs-inner .widget li.selected a, .tabs-inner .widget li a:hover {
+color: #000000;
+}
+/* Headings
+----------------------------------------------- */
+h2 {
+font: normal normal 20px Georgia, Utopia, 'Palatino Linotype', Palatino, serif;
+color: #336600;
+margin: 0 0 .5em;
+}
+h2.date-header {
+font: normal normal 18px Georgia, Utopia, 'Palatino Linotype', Palatino, serif;
+color: #336600;
+}
+/* Main
+----------------------------------------------- */
+.main-inner .column-center-inner,
+.main-inner .column-left-inner,
+.main-inner .column-right-inner {
+padding: 0 5px;
+}
+.main-outer {
+margin-top: 100px;
+background: #66bb33 url(//www.blogblog.com/1kt/watermark/body_background_flower.png) repeat scroll top center;
+}
+.main-inner {
+padding-top: 0;
+}
+.main-cap-top {
+position: relative;
+}
+.main-cap-top .cap-right {
+position: absolute;
+height: 100px;
+width: 100%;
+bottom: 0;
+background: transparent url(//www.blogblog.com/1kt/watermark/main_cap_flower.png) repeat-x scroll bottom center;
+}
+.main-cap-top .cap-left {
+position: absolute;
+height: 245px;
+width: 280px;
+right: 0;
+bottom: 0;
+background: transparent url(//www.blogblog.com/1kt/watermark/main_overlay_flower.png) no-repeat scroll bottom left;
+}
+/* Posts
+----------------------------------------------- */
+.post-outer {
+padding: 15px 20px;
+margin: 0 0 25px;
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/watermark/post_background_birds.png) repeat scroll top left;
+_background-image: none;
+border: dotted 1px transparent;
+-moz-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-webkit-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-goog-ms-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+}
+h3.post-title {
+font: normal normal 30px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+margin: 0;
+}
+.comments h4 {
+font: normal normal 30px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+margin: 1em 0 0;
+}
+.post-body {
+font-size: 105%;
+line-height: 1.5;
+position: relative;
+}
+.post-header {
+margin: 0 0 1em;
+color: #997755;
+}
+.post-footer {
+margin: 10px 0 0;
+padding: 10px 0 0;
+color: #997755;
+border-top: dashed 1px #777777;
+}
+#blog-pager {
+font-size: 140%
+}
+#comments .comment-author {
+padding-top: 1.5em;
+border-top: dashed 1px #777777;
+background-position: 0 1.5em;
+}
+#comments .comment-author:first-child {
+padding-top: 0;
+border-top: none;
+}
+.avatar-image-container {
+margin: .2em 0 0;
+}
+/* Comments
+----------------------------------------------- */
+.comments .comments-content .icon.blog-author {
+background-repeat: no-repeat;
+background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEgAACxIB0t1+/AAAAAd0SU1FB9sLFwMeCjjhcOMAAAD+SURBVDjLtZSvTgNBEIe/WRRnm3U8RC1neQdsm1zSBIU9VVF1FkUguQQsD9ITmD7ECZIJSE4OZo9stoVjC/zc7ky+zH9hXwVwDpTAWWLrgS3QAe8AZgaAJI5zYAmc8r0G4AHYHQKVwII8PZrZFsBFkeRCABYiMh9BRUhnSkPTNCtVXYXURi1FpBDgArj8QU1eVXUzfnjv7yP7kwu1mYrkWlU33vs1QNu2qU8pwN0UpKoqokjWwCztrMuBhEhmh8bD5UDqur75asbcX0BGUB9/HAMB+r32hznJgXy2v0sGLBcyAJ1EK3LFcbo1s91JeLwAbwGYu7TP/3ZGfnXYPgAVNngtqatUNgAAAABJRU5ErkJggg==);
+}
+.comments .comments-content .loadmore a {
+border-top: 1px solid #777777;
+border-bottom: 1px solid #777777;
+}
+.comments .continue {
+border-top: 2px solid #777777;
+}
+/* Widgets
+----------------------------------------------- */
+.widget ul, .widget #ArchiveList ul.flat {
+padding: 0;
+list-style: none;
+}
+.widget ul li, .widget #ArchiveList ul.flat li {
+padding: .35em 0;
+text-indent: 0;
+border-top: dashed 1px #777777;
+}
+.widget ul li:first-child, .widget #ArchiveList ul.flat li:first-child {
+border-top: none;
+}
+.widget .post-body ul {
+list-style: disc;
+}
+.widget .post-body ul li {
+border: none;
+}
+.widget .zippy {
+color: #777777;
+}
+.post-body img, .post-body .tr-caption-container, .Profile img, .Image img,
+.BlogList .item-thumbnail img {
+padding: 5px;
+background: #fff;
+-moz-box-shadow: 1px 1px 5px rgba(0, 0, 0, .5);
+-webkit-box-shadow: 1px 1px 5px rgba(0, 0, 0, .5);
+-goog-ms-box-shadow: 1px 1px 5px rgba(0, 0, 0, .5);
+box-shadow: 1px 1px 5px rgba(0, 0, 0, .5);
+}
+.post-body img, .post-body .tr-caption-container {
+padding: 8px;
+}
+.post-body .tr-caption-container {
+color: #333333;
+}
+.post-body .tr-caption-container img {
+padding: 0;
+background: transparent;
+border: none;
+-moz-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-webkit-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-goog-ms-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+}
+/* Footer
+----------------------------------------------- */
+.footer-outer {
+color:#ffffff;
+background: #331100 url(https://resources.blogblog.com/blogblog/data/1kt/watermark/body_background_navigator.png) repeat scroll top left;
+}
+.footer-outer a {
+color: #ffdd99;
+}
+.footer-outer a:visited {
+color: #eecc77;
+}
+.footer-outer a:hover {
+color: #ffffcc;
+}
+.footer-outer .widget h2 {
+color: #ffffff;
+}
+/* Mobile
+----------------------------------------------- */
+body.mobile  {
+background-size: 100% auto;
+}
+.mobile .body-fauxcolumn-outer {
+background: transparent none repeat scroll top left;
+}
+html .mobile .mobile-date-outer {
+border-bottom: none;
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/watermark/post_background_birds.png) repeat scroll top left;
+_background-image: none;
+margin-bottom: 10px;
+}
+.mobile .main-inner .date-outer {
+padding: 0;
+}
+.mobile .main-inner .date-header {
+margin: 10px;
+}
+.mobile .main-cap-top {
+z-index: -1;
+}
+.mobile .content-outer {
+font-size: 100%;
+}
+.mobile .post-outer {
+padding: 10px;
+}
+.mobile .main-cap-top .cap-left {
+background: transparent none no-repeat scroll bottom left;
+}
+.mobile .body-fauxcolumns .cap-top {
+margin: 0;
+}
+.mobile-link-button {
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/watermark/post_background_birds.png) repeat scroll top left;
+}
+.mobile-link-button a:link, .mobile-link-button a:visited {
+color: #3300cc;
+}
+.mobile-index-date .date-header {
+color: #336600;
+}
+.mobile-index-contents {
+color: #333333;
+}
+.mobile .tabs-inner .section {
+margin: 0;
+}
+.mobile .tabs-inner .PageList {
+margin-left: 0;
+margin-right: 0;
+}
+.mobile .tabs-inner .PageList .widget-content {
+margin: 0;
+color: #000000;
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/watermark/post_background_birds.png) repeat scroll top left;
+}
+.mobile .tabs-inner .PageList .widget-content .pagelist-arrow {
+border-left: 1px solid #77ccee;
+}
+
+</style>
+<style id='template-skin-1' type='text/css'>
+body {
+min-width: 860px;
+}
+.content-outer, .content-fauxcolumn-outer, .region-inner {
+min-width: 860px;
+max-width: 860px;
+_width: 860px;
+}
+.main-inner .columns {
+padding-left: 260px;
+padding-right: 0px;
+}
+.main-inner .fauxcolumn-center-outer {
+left: 260px;
+right: 0px;
+/* IE6 does not respect left and right together */
+_width: expression(this.parentNode.offsetWidth -
+parseInt("260px") -
+parseInt("0px") + 'px');
+}
+.main-inner .fauxcolumn-left-outer {
+width: 260px;
+}
+.main-inner .fauxcolumn-right-outer {
+width: 0px;
+}
+.main-inner .column-left-outer {
+width: 260px;
+right: 100%;
+margin-left: -260px;
+}
+.main-inner .column-right-outer {
+width: 0px;
+margin-right: -0px;
+}
+#layout {
+min-width: 0;
+}
+#layout .content-outer {
+min-width: 0;
+width: 800px;
+}
+#layout .region-inner {
+min-width: 0;
+width: auto;
+}
+body#layout div.add_widget {
+padding: 8px;
+}
+body#layout div.add_widget a {
+margin-left: 32px;
+}
+</style>
+<link href='https://www.blogger.com/dyncss/8049505980410604410/authorization.css?zx=8fd6e050-ebed-4740-9d90-8420bcbe0e67' media='none' onload='if(media!=&#39;all&#39;)media=&#39;all&#39;' rel='stylesheet'/><noscript><link href='https://www.blogger.com/dyncss/8049505980410604410/authorization.css?zx=8fd6e050-ebed-4740-9d90-8420bcbe0e67' rel='stylesheet'/></noscript>
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+
+</head>
+<body class='loading variant-flower'>
+<div class='navbar section' id='navbar' name='Navbar'><div class='widget Navbar' data-version='1' id='Navbar1'><script type="text/javascript">
+    function setAttributeOnload(object, attribute, val) {
+      if(window.addEventListener) {
+        window.addEventListener('load',
+          function(){ object[attribute] = val; }, false);
+      } else {
+        window.attachEvent('onload', function(){ object[attribute] = val; });
+      }
+    }
+  </script>
+<div id="navbar-iframe-container"></div>
+<script type="text/javascript" src="https://apis.google.com/js/platform.js"></script>
+<script type="text/javascript">
+      gapi.load("gapi.iframes:gapi.iframes.style.bubble", function() {
+        if (gapi.iframes && gapi.iframes.getContext) {
+          gapi.iframes.getContext().openChild({
+              url: 'https://www.blogger.com/navbar/8049505980410604410?po\x3d8444951902650533985\x26origin\x3dhttps://learningspacedesignanddevelopment.blogspot.com',
+              where: document.getElementById("navbar-iframe-container"),
+              id: "navbar-iframe"
+          });
+        }
+      });
+    </script><script type="text/javascript">
+(function() {
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.src = '//pagead2.googlesyndication.com/pagead/js/google_top_exp.js';
+var head = document.getElementsByTagName('head')[0];
+if (head) {
+head.appendChild(script);
+}})();
+</script>
+</div></div>
+<div class='body-fauxcolumns'>
+<div class='fauxcolumn-outer body-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content'>
+<div class='content-fauxcolumns'>
+<div class='fauxcolumn-outer content-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content-outer'>
+<div class='content-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left content-fauxborder-left'>
+<div class='fauxborder-right content-fauxborder-right'></div>
+<div class='content-inner'>
+<header>
+<div class='header-outer'>
+<div class='header-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left header-fauxborder-left'>
+<div class='fauxborder-right header-fauxborder-right'></div>
+<div class='region-inner header-inner'>
+<div class='header section' id='header' name='Header'><div class='widget Header' data-version='1' id='Header1'>
+<div id='header-inner'>
+<div class='titlewrapper'>
+<h1 class='title'>
+<a href='https://learningspacedesignanddevelopment.blogspot.com/'>
+Exploring Learning Spaces and Libraries in Asia
+</a>
+</h1>
+</div>
+<div class='descriptionwrapper'>
+<p class='description'><span>
+</span></p>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class='header-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</header>
+<div class='tabs-outer'>
+<div class='tabs-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left tabs-fauxborder-left'>
+<div class='fauxborder-right tabs-fauxborder-right'></div>
+<div class='region-inner tabs-inner'>
+<div class='tabs no-items section' id='crosscol' name='Cross-column'></div>
+<div class='tabs no-items section' id='crosscol-overflow' name='Cross-Column 2'></div>
+</div>
+</div>
+<div class='tabs-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='main-outer'>
+<div class='main-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left main-fauxborder-left'>
+<div class='fauxborder-right main-fauxborder-right'></div>
+<div class='region-inner main-inner'>
+<div class='columns fauxcolumns'>
+<div class='fauxcolumn-outer fauxcolumn-center-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-left-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-right-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<!-- corrects IE6 width calculation -->
+<div class='columns-inner'>
+<div class='column-center-outer'>
+<div class='column-center-inner'>
+<div class='main section' id='main' name='Main'><div class='widget Blog' data-version='1' id='Blog1'>
+<div class='blog-posts hfeed'>
+
+          <div class="date-outer">
+        
+<h2 class='date-header'><span>Tuesday, 1 May 2012</span></h2>
+
+          <div class="date-posts">
+        
+<div class='post-outer'>
+<div class='post hentry uncustomized-post-template' itemprop='blogPost' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif' itemprop='image_url'/>
+<meta content='8049505980410604410' itemprop='blogId'/>
+<meta content='8444951902650533985' itemprop='postId'/>
+<a name='8444951902650533985'></a>
+<h3 class='post-title entry-title' itemprop='name'>
+The Hong Kong University of Science and Technology - Learning Commons
+</h3>
+<div class='post-header'>
+<div class='post-header-line-1'></div>
+</div>
+<div class='post-body entry-content' id='post-body-8444951902650533985' itemprop='description articleBody'>
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+This university has the most spectacular location at "Clear Water Bay" in the New Territories</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC-u5nXaO1-bqZJ6zMvncDAbP790hsf-nsGm0JqauJb6g7nyjwr0zIqkYw-4Ax0kozc33NtCMh04oVX75KLEMMtfAUNpsF9BwWhT50fIpCGSGIkA_b0DwYTfIMj8OVxhJYTw-JsnLo5-I/s1600/P1010271.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC-u5nXaO1-bqZJ6zMvncDAbP790hsf-nsGm0JqauJb6g7nyjwr0zIqkYw-4Ax0kozc33NtCMh04oVX75KLEMMtfAUNpsF9BwWhT50fIpCGSGIkA_b0DwYTfIMj8OVxhJYTw-JsnLo5-I/s320/P1010271.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View of Clear Water Bay</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>Imagine being a student here and your
+residence having these spectacular views over Clear Water Bay, and even if you
+are located at the back of the building, this is what greets you&#8230;.</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWC2Ue9Fpia2n-4WDS4zZ-_MUwmMjx-DK-enWm4_vp1LkVnxJLlrnDunL8KcAkYtG4VrWYh6xc0rFL8NuwlAOKbFdfVyr8dxXeMiHzuqNheXB0LO5IoT3f0ZIbnt5qHo5VQhpIOYVbMJ0/s1600/P1010286.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWC2Ue9Fpia2n-4WDS4zZ-_MUwmMjx-DK-enWm4_vp1LkVnxJLlrnDunL8KcAkYtG4VrWYh6xc0rFL8NuwlAOKbFdfVyr8dxXeMiHzuqNheXB0LO5IoT3f0ZIbnt5qHo5VQhpIOYVbMJ0/s320/P1010286.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+Which is not so bad!</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Hong Kong University of Science and
+Technology is a very young university which celebrated it&#8217;s 20<sup>th</sup>
+Anniversary in November 2011.&nbsp; <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The entrance to campus is quite impressive, with a semi circle of buildings leading into a large atrium<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfgvTrPWoGnJrPxHK_2h42QQHWo3HZMCPwF0Q157J4WYeiFp7T_dpwrNojopfVk84-V_TZnCOFMjEp3DxGP3HIMmvOTpaJzn-zQqsQHEZ03t2JFdf4dg_EwynGGyk6t4q6vCoOMt-FZU/s1600/P1010266.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCfgvTrPWoGnJrPxHK_2h42QQHWo3HZMCPwF0Q157J4WYeiFp7T_dpwrNojopfVk84-V_TZnCOFMjEp3DxGP3HIMmvOTpaJzn-zQqsQHEZ03t2JFdf4dg_EwynGGyk6t4q6vCoOMt-FZU/s320/P1010266.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Entrance to university</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLbbVooZ24sMW4IkLx04Tgx5Hf-efpow5CW1EeCVSaj5bjJbIVL2Y_JpWDPJns4HWt8133qqOv7SzDlDBn32R0ig3VMrAaD6g34EWcXTSmnK718X5rykJ0-otAsh72QgSTOXhg6Px5vh8/s1600/P1010262.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLbbVooZ24sMW4IkLx04Tgx5Hf-efpow5CW1EeCVSaj5bjJbIVL2Y_JpWDPJns4HWt8133qqOv7SzDlDBn32R0ig3VMrAaD6g34EWcXTSmnK718X5rykJ0-otAsh72QgSTOXhg6Px5vh8/s320/P1010262.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">At the far end of the plaza is a balcony
+with views of the bay<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxIM5I0VNimMc9EgE11YJY0RTGxYZvRB-FnRfCpKvuPq5jtJKRa_Ng4gaVn1Hp1U9gzNcN1pA7APx0CQBdOg7bNjmdZls_jO48zT3s4W5xuYnFu04Ddz6XXS5rGmZn4fiKZJENlNaJ8b4/s1600/P1010261.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxIM5I0VNimMc9EgE11YJY0RTGxYZvRB-FnRfCpKvuPq5jtJKRa_Ng4gaVn1Hp1U9gzNcN1pA7APx0CQBdOg7bNjmdZls_jO48zT3s4W5xuYnFu04Ddz6XXS5rGmZn4fiKZJENlNaJ8b4/s320/P1010261.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB1nA9E_zwsgs8Pf_B7ZfxngFNY3tfds6pGoLELxcgjAgSxn7tkAqEwDYTXhFcIxXhfi9oJqgKVvwY0lr8owsGpBdjy24oaWbAtODKa7T26eFDODYIO2gVzXpihtoyTArpgEwbQzvwNJU/s1600/P1010269.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB1nA9E_zwsgs8Pf_B7ZfxngFNY3tfds6pGoLELxcgjAgSxn7tkAqEwDYTXhFcIxXhfi9oJqgKVvwY0lr8owsGpBdjy24oaWbAtODKa7T26eFDODYIO2gVzXpihtoyTArpgEwbQzvwNJU/s320/P1010269.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View from the balcony</td></tr>
+</tbody></table>
+<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1gctcaQdlM8lfTg4X3pRDbDp8UJM7959bZ0YnSxR3g-hX0gFO9ykRPWS7lD0jPIGANyn5h4FhWuoeX9jV-UFFmkIpjkK8JWMMOQkUUkOVEPwyanLo1d6DqOgP-fYmqNSOzUd0ium_zHM/s1600/P1010270.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1gctcaQdlM8lfTg4X3pRDbDp8UJM7959bZ0YnSxR3g-hX0gFO9ykRPWS7lD0jPIGANyn5h4FhWuoeX9jV-UFFmkIpjkK8JWMMOQkUUkOVEPwyanLo1d6DqOgP-fYmqNSOzUd0ium_zHM/s320/P1010270.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View onto an open deck area</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+This atrium includes electronic information
+for students and leads to other departments, buildings and facilities</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFTxNPcIhB0n_Hd4FrRnEBY89-DyScPYlSVNUS1uxtSGtf195IGfOhv9wR5MehQj6cblJwOzJp15JUjlOuLXMjT1Ck3WIQvLbgXfT21V1OrAVmyb0tcwqh45iRq5B1FMLQMfgcCUdAxho/s1600/P1010264.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFTxNPcIhB0n_Hd4FrRnEBY89-DyScPYlSVNUS1uxtSGtf195IGfOhv9wR5MehQj6cblJwOzJp15JUjlOuLXMjT1Ck3WIQvLbgXfT21V1OrAVmyb0tcwqh45iRq5B1FMLQMfgcCUdAxho/s320/P1010264.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Large, external information display</td></tr>
+</tbody></table>
+<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_i8YS5UFMgt9NSrHeWlK9_kUPA4Vs44jlG9uDzZaOuXqp1vgnv5wjm3UE27uvDsKcAKsmKrDSXpDqCYAkTgUraJ9eVES34M0mlbLtbzfB1jGtLLA-4Q5xUQ-eunb_nkZDSCvYhEzrmRk/s1600/P1010265.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_i8YS5UFMgt9NSrHeWlK9_kUPA4Vs44jlG9uDzZaOuXqp1vgnv5wjm3UE27uvDsKcAKsmKrDSXpDqCYAkTgUraJ9eVES34M0mlbLtbzfB1jGtLLA-4Q5xUQ-eunb_nkZDSCvYhEzrmRk/s320/P1010265.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Most universities visited have escalators in use</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+The entrance to the University Main Library
+is from this large atrium area, and leads directly into the large open area
+used for exhibitions and other events.&nbsp;
+When I arrived it was set up ready for a &#8220;book talk&#8221; later I the
+afternoon.</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwEEiaqfYOCnKDJ2r85B1jTHeSYujZ2Oc_c-pEM39Op4ntER4_XqhfaYR5gSLAlyN5sIXpc3oLkoa3O6nvao9s5Vxd95_6JNvUA134e6C6a4Lh9diQTXWB798zope2YsBy-3k35fDJbN8/s1600/P1010263.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwEEiaqfYOCnKDJ2r85B1jTHeSYujZ2Oc_c-pEM39Op4ntER4_XqhfaYR5gSLAlyN5sIXpc3oLkoa3O6nvao9s5Vxd95_6JNvUA134e6C6a4Lh9diQTXWB798zope2YsBy-3k35fDJbN8/s320/P1010263.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">University Library</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+Entry into the library is simple, there is no need
+for University ID, this is because this is a publically funded University and
+it is open and available to the local community.&nbsp; However, the University is approximately 3
+miles from the local town, so although the local community does use the
+library, they are not usually inundated by visitors.</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Unlike the stream of visitors to the new
+learning commons that they have hosted since it opened in February 2012 and
+they have a busy schedule of visitors to&nbsp;
+come.&nbsp; <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">With all this interest in the new learning commons, it was wonderful to
+be hosted by the Learning Commons Manager and the Library IT and Infrastructure
+Manager who were&nbsp;not only enthusiastic
+about the library and its facilities, but seemed particularly delighted to have
+another opportunity to show me around and discuss every detail.&nbsp; They were happy to answer questions they must
+have answered many times previously, patiently and with very good humour!<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">We started the tour on the ground floor ,
+discussing first the digital &#8220;e-board&#8221; digital signage system they were running
+via large kiosks and screens throughout the library.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Again, the students were revising for
+examinations, there was one week of exams left, so revision was intense and we
+were keen to disturb the students as little as possible.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">A large area of this floor is dedicated to
+the Information Commons, an area created in 2007&nbsp; to combine the ability to study, research and
+collaborate and which was the precursor to the new Learning Commons.&nbsp; It is an area full of computers with a wide
+variety of furniture layouts.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKM8J_hm8i7zxwtJ2txCQa5W_vzolVQh6zRUk6cAgGs6QVhqZNLW0uiAy4jpZZ5SldKP4WfbP5aNabWEgqtJwpHLgXoVoZV9v1Q1HMlqDa-6mjbBUGtAQmMDZobBK-OmBjsUJ-80pwzB4/s1600/P1010274.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKM8J_hm8i7zxwtJ2txCQa5W_vzolVQh6zRUk6cAgGs6QVhqZNLW0uiAy4jpZZ5SldKP4WfbP5aNabWEgqtJwpHLgXoVoZV9v1Q1HMlqDa-6mjbBUGtAQmMDZobBK-OmBjsUJ-80pwzB4/s320/P1010274.JPG" width="320" /></a></div>
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+</div>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>Some of the layouts offer very generous
+spaces for students to work with a single PC and have space for a range of
+other resources, including their own devices</div>
+<div class="MsoNormal">
+<span lang="EN-US"><br /></span></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUaJt92z-ooMztpqTruXHbbNJ3Yd6KzW2mTcouf_SOEbU1ZVaOZye4rFK0LHofSDVD1UUsubvWWDGogcd4FKpJr360s6vBA9FgAPIE5lqQ-pxhvClqqQdg2OdPoB27LBORL9AZUHyr7f4/s1600/P1010275.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUaJt92z-ooMztpqTruXHbbNJ3Yd6KzW2mTcouf_SOEbU1ZVaOZye4rFK0LHofSDVD1UUsubvWWDGogcd4FKpJr360s6vBA9FgAPIE5lqQ-pxhvClqqQdg2OdPoB27LBORL9AZUHyr7f4/s320/P1010275.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>The Library have plans to increase PC provision on these tables 2 per side, doubling provision and improving the range of facilities for students.</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3nUapOHPQfkjUj_lFxNGBgfJqEtG6Zljhlpj4e7suyTvLY01E0Gs0DB1H6kF4FqkZ9N2gGDYlkrm8QRrl9PVdXPuVAfaUM2DVbgHfeIaT1PdMjL2Q53w4_bv-kXXBODwBQJCiCj-dUBg/s1600/P1010277.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3nUapOHPQfkjUj_lFxNGBgfJqEtG6Zljhlpj4e7suyTvLY01E0Gs0DB1H6kF4FqkZ9N2gGDYlkrm8QRrl9PVdXPuVAfaUM2DVbgHfeIaT1PdMjL2Q53w4_bv-kXXBODwBQJCiCj-dUBg/s320/P1010277.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Student using the fixed PC and his own laptop and <br />
+other resources</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>The university is also increasing the
+provision of MACs and has small clusters for Mac users</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixugGMmBuCV8JxhgM3A56ceplFSSwSgbVy-qvy5MhWdkKNX7GNyQhs16LyiCa7piliiruih6uBGgNk6BWL16JXl9ckxxGck-cnKmma5S3hHxHkOblAFCP5O-buib1zPZZ8wTKQ0W431rQ/s1600/P1010278.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixugGMmBuCV8JxhgM3A56ceplFSSwSgbVy-qvy5MhWdkKNX7GNyQhs16LyiCa7piliiruih6uBGgNk6BWL16JXl9ckxxGck-cnKmma5S3hHxHkOblAFCP5O-buib1zPZZ8wTKQ0W431rQ/s320/P1010278.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p><br /></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">The building is a half circle shape, and on
+every floor the light and the views from the full height windows was
+fantastic.&nbsp; <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-_G5qBbX4vRrarAXckzR69y0tLxF-uWsfHtGFIUYHbNuKXBRLqtDNhbijJ8dO9FTRx4xGPn0oAeMQcuPLOVKIJOVf7mK8zapl9LTTfHaGNlXi5H__mQoVRXnQYaPmfODeM0zYhjnnQmo/s1600/P1010273.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-_G5qBbX4vRrarAXckzR69y0tLxF-uWsfHtGFIUYHbNuKXBRLqtDNhbijJ8dO9FTRx4xGPn0oAeMQcuPLOVKIJOVf7mK8zapl9LTTfHaGNlXi5H__mQoVRXnQYaPmfODeM0zYhjnnQmo/s320/P1010273.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;T</o:p></span>owards the back of the Information commons
+was an area of traditional study tables, but with power retrofitted to enable
+use with laptops and other mobile devices.</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+Because of limited funding, the library has worked hard to reuse and recycle furniture to ensure that the students have plenty of access to facilities including power which has been installed retrospectively. &nbsp;So, although not all facilities are brand new, they are good quality, sound and completely fit for purpose.</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVItJ9-ME-8K3F-MQE0TvmbMEaMT7eN8zYQIj7flwQZKx0T6oxBj5HQgnkKsfavoz3Xq265hkU042YZYiXQia7ufAwbrR8jNsT4IBKcV17m3WbXfNGzhUKBQfq-nUNWOTm2vcCK0jWHag/s1600/P1010279.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVItJ9-ME-8K3F-MQE0TvmbMEaMT7eN8zYQIj7flwQZKx0T6oxBj5HQgnkKsfavoz3Xq265hkU042YZYiXQia7ufAwbrR8jNsT4IBKcV17m3WbXfNGzhUKBQfq-nUNWOTm2vcCK0jWHag/s320/P1010279.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Study facilities for groups and individuals</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US">We then moved to the first floor, which is
+actually the top floor of this 5 storey building, as the library is constructed
+on a hillside.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Each of the floors has access to a study
+deck, where students can work outside.&nbsp;
+Some furniture has been built into the deck, and other patio type
+furniture for group work has been provided.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3z0JYZhC_H9L2GnP6i7LQbCkY0F6pGBI6k_O6lj1oeKY1fYtHRqY7LlshZwUnsV6EZyWT1RljOUVKjhSB-W0lZP4h2L3_a0lqW0ADOW5D_jMdSYPcrMPB1Y9GX9vbiFgGYW8hwK4UsX4/s1600/P1010281.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3z0JYZhC_H9L2GnP6i7LQbCkY0F6pGBI6k_O6lj1oeKY1fYtHRqY7LlshZwUnsV6EZyWT1RljOUVKjhSB-W0lZP4h2L3_a0lqW0ADOW5D_jMdSYPcrMPB1Y9GX9vbiFgGYW8hwK4UsX4/s320/P1010281.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">External study decks, with solar lighting</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU3nO4jhuBhx9l42Xgculy7eMPuiSSGCCqC_8o_Eocecqic7Ex_lyOYBB2U3rZtmlZV7fe9REbJ_ptSym_9ZE9Rnfhhv0i_y-ePLD4wQqmWoopcNQsatGW9XPuzI2zW_teTdiJTTCvCa4/s1600/P1010282.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU3nO4jhuBhx9l42Xgculy7eMPuiSSGCCqC_8o_Eocecqic7Ex_lyOYBB2U3rZtmlZV7fe9REbJ_ptSym_9ZE9Rnfhhv0i_y-ePLD4wQqmWoopcNQsatGW9XPuzI2zW_teTdiJTTCvCa4/s320/P1010282.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Built in and "loose" furniture</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>Power has also been provided where possible</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPMyOh06KV1FPuOPkB6DCRaYSFI0fCKwI0vat6CW4p2VLAagvUIaaUEqmr-oqnTcvL7HltwA4nuDktpb5zf7fH9CPZaR0tNEkMJcdLxtbaV8sP6kFrh4HOaMZmeUb7i-eM4cqUfKY2628/s1600/P1010283.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPMyOh06KV1FPuOPkB6DCRaYSFI0fCKwI0vat6CW4p2VLAagvUIaaUEqmr-oqnTcvL7HltwA4nuDktpb5zf7fH9CPZaR0tNEkMJcdLxtbaV8sP6kFrh4HOaMZmeUb7i-eM4cqUfKY2628/s320/P1010283.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Wall mounted power units</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+Furniture needs to be robust as this area
+is subject to typhoons, so heavy furniture reduces the risk of it being blown about!</div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDy9f8mXdHiJQziD5XtbFEFrCX2fQrbkJFarMVT7pG2FbjjiV-es7V1ez-j_UWLYCuxXsLVOQknjfMFzzH9XvFFSbBheVVxKVhpOCmVwHL4s-v8goZtsHrwlv5FlC9BhdCeOdg13kd1OI/s1600/P1010288.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDy9f8mXdHiJQziD5XtbFEFrCX2fQrbkJFarMVT7pG2FbjjiV-es7V1ez-j_UWLYCuxXsLVOQknjfMFzzH9XvFFSbBheVVxKVhpOCmVwHL4s-v8goZtsHrwlv5FlC9BhdCeOdg13kd1OI/s320/P1010288.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Study Deck</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+Before going to look at the Learning
+Commons, we visited the other 2 floors, both Lower Ground, but with wonderful
+views and light.</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0CbCfYTkdo1_Mx6uloa9ASVrywZExAXOMSTidfRfl6jYvtmY4qO5576bj7uHC8DGLB5l5AxPHfLIGi-dIe1VPqvPtqLgYm_Ru9Sc_XmY0e1hePFaFnN4hmAccwLDqXpZDlZpRLyEsYaU/s1600/P1010297.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0CbCfYTkdo1_Mx6uloa9ASVrywZExAXOMSTidfRfl6jYvtmY4qO5576bj7uHC8DGLB5l5AxPHfLIGi-dIe1VPqvPtqLgYm_Ru9Sc_XmY0e1hePFaFnN4hmAccwLDqXpZDlZpRLyEsYaU/s320/P1010297.jpg" width="240" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">On Lower Ground 3 is a vast multi-media
+collection housed in compact shelving in addition to a large proportion of the
+approximately 750,000 volumes held by the library.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0BxCTHVB1IyND6ZJwzAXYT2uvlapWmxWChtTeHbhh3trJhJESp7Uel8ZHnNZlPnZo3gc-NiqVR7CTXGe4RFYA8LIXf_0qa11UOK2_7csDZntN2dO4LrfMynwcZo5l9O3Rinyd2vSEsXs/s1600/P1010293.jpg" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0BxCTHVB1IyND6ZJwzAXYT2uvlapWmxWChtTeHbhh3trJhJESp7Uel8ZHnNZlPnZo3gc-NiqVR7CTXGe4RFYA8LIXf_0qa11UOK2_7csDZntN2dO4LrfMynwcZo5l9O3Rinyd2vSEsXs/s320/P1010293.jpg" width="240" /></a></div>
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBpRTZ67JgApDCKQdrNMEXxUUEX9mqlp-VJM5197kLW2uO3UbEaUUp1xdCoirW-HsDMqX2_UqBf7A5ftDIbyEne-sztu4QnGj5olXXsP12VBhKtfyuUhMdee-uAFvevWuKVzwW522WM-c/s1600/P1010294.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBpRTZ67JgApDCKQdrNMEXxUUEX9mqlp-VJM5197kLW2uO3UbEaUUp1xdCoirW-HsDMqX2_UqBf7A5ftDIbyEne-sztu4QnGj5olXXsP12VBhKtfyuUhMdee-uAFvevWuKVzwW522WM-c/s320/P1010294.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">It was in this area that we saw the first
+of 40 group study rooms located in and managed by Library staff.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6mhUVAJ2yEwfnVpXTSvlxFXBhty4UO1VelmQzEJES17NrWFM4Nr9qtMYnuvPP1nQJ4x9wSV7zLm3bOH1c_AnrFCNHkJv-C4PcZisEt40IzPGlPEPOSF1KY1vPCO-pZ7YmYF6QHroM5A0/s1600/P1010291.jpg" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6mhUVAJ2yEwfnVpXTSvlxFXBhty4UO1VelmQzEJES17NrWFM4Nr9qtMYnuvPP1nQJ4x9wSV7zLm3bOH1c_AnrFCNHkJv-C4PcZisEt40IzPGlPEPOSF1KY1vPCO-pZ7YmYF6QHroM5A0/s320/P1010291.jpg" width="240" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Fully equipped multi-media group study room<span class="Apple-style-span" style="font-size: small;">&nbsp;</span></td></tr>
+</tbody></table>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKeWvvaWYsBwwiDHBXM0azSJcv2cMQ5lfbtATsHFJ58Sgx7hA7TrA2HVdxog2UsxrRn7rGK0zcFB1hyNhKby0tWnxcBvSsaNEWO-QxpqNIGBQyGvm8xnR4nnwJJm4N7RBfdE67sJ3nGG4/s1600/P1010292.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKeWvvaWYsBwwiDHBXM0azSJcv2cMQ5lfbtATsHFJ58Sgx7hA7TrA2HVdxog2UsxrRn7rGK0zcFB1hyNhKby0tWnxcBvSsaNEWO-QxpqNIGBQyGvm8xnR4nnwJJm4N7RBfdE67sJ3nGG4/s320/P1010292.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The floor on the lowest level is also the
+location for much of the library collection and provides many more areas for
+students to study.&nbsp; In addition to the
+large open areas with views outside and views up the building, <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimqsI33DkQyEdYGvzYtpe-UrBqGsEruC3zCmNbC-EFYhAiCPq1I0BFFgj4fwR8JCkNZfpe2wX45-94aZhwBT5GPEI-4MCeLbknl4FkWljndkRPreTbfzxE4D8UX9ohSAO8lMCpL2osirU/s1600/P1010303.jpg" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimqsI33DkQyEdYGvzYtpe-UrBqGsEruC3zCmNbC-EFYhAiCPq1I0BFFgj4fwR8JCkNZfpe2wX45-94aZhwBT5GPEI-4MCeLbknl4FkWljndkRPreTbfzxE4D8UX9ohSAO8lMCpL2osirU/s320/P1010303.jpg" width="240" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View of full height atrium in the library from lowest floor<span class="Apple-style-span" style="font-size: small;">&nbsp;</span></td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6GhaqQt6W27PILKFj0zd2Ny3Xf3kjSQ71DbdghiX5Dg8u6CQbOYhvSX3JBL20RYRC2d7wSphfCvFHXb_OCwZ2sKbk_BgUPsbIN3ic6wm7DmryKAyiigo61zcfchHfTSK6Ge4c53R2XxI/s1600/P1010307.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6GhaqQt6W27PILKFj0zd2Ny3Xf3kjSQ71DbdghiX5Dg8u6CQbOYhvSX3JBL20RYRC2d7wSphfCvFHXb_OCwZ2sKbk_BgUPsbIN3ic6wm7DmryKAyiigo61zcfchHfTSK6Ge4c53R2XxI/s320/P1010307.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View of garden from the lowest floor</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US">Students have access to more quiet and
+individual spaces</span></div>
+<div class="separator" style="clear: both; text-align: center;">
+</div>
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrvC_qyk1v1E1Jwr7eIFMxbJEOHUyhQee-aSZyKkkOWA04iY-HY5s652byT_C2wWI5hsOpHTeygOiwIRAyYBLXsvy2h15JkwHzC6xDvrXBZZviCUstBy_lfGdRFQoyUy79CHTTIdclOjg/s1600/P1010308.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrvC_qyk1v1E1Jwr7eIFMxbJEOHUyhQee-aSZyKkkOWA04iY-HY5s652byT_C2wWI5hsOpHTeygOiwIRAyYBLXsvy2h15JkwHzC6xDvrXBZZviCUstBy_lfGdRFQoyUy79CHTTIdclOjg/s320/P1010308.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjccqqTSrf101qBppOPid82Zid0uiVmrUaQ5ZabH4fPHLe6E7G9vVWA902QFdkuKuOlgEu0NyCAkZszEd8DlAx_LV9WGmw48KP9aE6Y9rMmkBR7VWfzWNYTDLBcuv6R637lAwaDuXhoPg8/s1600/P1010304.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjccqqTSrf101qBppOPid82Zid0uiVmrUaQ5ZabH4fPHLe6E7G9vVWA902QFdkuKuOlgEu0NyCAkZszEd8DlAx_LV9WGmw48KP9aE6Y9rMmkBR7VWfzWNYTDLBcuv6R637lAwaDuXhoPg8/s320/P1010304.JPG" width="320" /></a></div>
+<br />
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkMwmfCoukuywPU1PQs8QqAC3ghhumP1pBvtyKKRp5BMyqoWNxsAMsueq-i_LGIncI1IM-ndvHZeSXyl1zx2raxvWnAvYJxr0mUSGxWsDhFErVbZ-YJdBoHgLmiIesSQgIG-tqznWsVws/s1600/P1010306.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkMwmfCoukuywPU1PQs8QqAC3ghhumP1pBvtyKKRp5BMyqoWNxsAMsueq-i_LGIncI1IM-ndvHZeSXyl1zx2raxvWnAvYJxr0mUSGxWsDhFErVbZ-YJdBoHgLmiIesSQgIG-tqznWsVws/s320/P1010306.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<b>HKUST Learning Commons</b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The new learning commons is located on
+Lower Ground Floor 1 because it can be completely isolated from the main
+library and opened 24/7.&nbsp; The out of
+hours access is located by the Student&#8217;s Union. <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The space has 5 distinct areas of activity:<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Group Study Zone<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">E-Learning Zone<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">Refreshment Zone<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">Creative Media Zone<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">Open Study Zone<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The facility took 2 years to plan and
+complete, led by the University&nbsp;Librarian and assisted by an Architect who worked closely with the
+Library Team.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US">The Learning Commons occupies 1800 square
+metres of space with approximately 500 seats.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">In order to create the space, over 80,000
+books and resources were moved into &#8220;off site&#8221; storage.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<b style="mso-bidi-font-weight: normal;"><span lang="EN-US">Group
+Study Zone<o:p></o:p></span></b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">This compact area consists of 17 group
+study rooms of various sizes and an ideas corner.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">The design of the space cleverly &#8220;loses&#8221;
+the columns that we find in many buildings and which can be difficult obstacles
+to include and adapt in designs.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcKLMiJPf_TwEDyVoyhEYHZeAhy8IqIlpXPKQzcJAkvuKWGaYtQ_FmPOn3bsFlWmVe1R6hEmJltUFbR9vPCb5HLexpbarl0qKH1cr6gRTeTyBUuzrTLG3G8JjBo-Exbuo34Uu1HeDQSjY/s1600/P1010331.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcKLMiJPf_TwEDyVoyhEYHZeAhy8IqIlpXPKQzcJAkvuKWGaYtQ_FmPOn3bsFlWmVe1R6hEmJltUFbR9vPCb5HLexpbarl0qKH1cr6gRTeTyBUuzrTLG3G8JjBo-Exbuo34Uu1HeDQSjY/s320/P1010331.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Group study rooms<span class="Apple-style-span" style="font-size: small;">&nbsp;</span></td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNjQZXhAhjiaRgxMhq0L7ESgap20WM3gv0AExx9G8dOAp2-yDKvrrIFq8WW4RPnbaYh1ozMWpGbPI6RVfb64dqZbyl7_HBK_PijfZS9ZDs8asXyPhqjxpt6xMTpzdRCWLGC_WL6AwLBas/s1600/P1010335.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNjQZXhAhjiaRgxMhq0L7ESgap20WM3gv0AExx9G8dOAp2-yDKvrrIFq8WW4RPnbaYh1ozMWpGbPI6RVfb64dqZbyl7_HBK_PijfZS9ZDs8asXyPhqjxpt6xMTpzdRCWLGC_WL6AwLBas/s320/P1010335.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Interactive, short throw projectors</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW86VPy0kstkXFxyzB-aej3GWdfz0PE7rhXHGY_ujV8mgmdUGPg_DTW3cMuEX4idg3BNn30Coy2ThDeoVjOpO12rkupQkyZXo-vRMHR1jHD2lczqZY8QULjWAqg3zC2huxyzvFi_W_wbY/s1600/P1010338.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW86VPy0kstkXFxyzB-aej3GWdfz0PE7rhXHGY_ujV8mgmdUGPg_DTW3cMuEX4idg3BNn30Coy2ThDeoVjOpO12rkupQkyZXo-vRMHR1jHD2lczqZY8QULjWAqg3zC2huxyzvFi_W_wbY/s320/P1010338.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Power and controls fitted in the tabletop</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+The ideas corner is a small open space
+where students can work with a touch screen PC or writing board, and unlike the
+study spaces, is not bookable.</div>
+<div class="MsoNormal">
+<span lang="EN-US">It is also a quiet space to work away from
+the main study area.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEUg1ModbsJciUJYTvE5kG1UWJ6tX7Wtl6eQjDTxj2BKmFzvlX_F6b7o2k9AQXx7MNuLT47Aba4PKTYaPL0Z2QQifHi05RcnKgXyNhL_6zJBqAimGygYAtWoggr5OftVEpfL20U7gH9C4/s1600/P1010333.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEUg1ModbsJciUJYTvE5kG1UWJ6tX7Wtl6eQjDTxj2BKmFzvlX_F6b7o2k9AQXx7MNuLT47Aba4PKTYaPL0Z2QQifHi05RcnKgXyNhL_6zJBqAimGygYAtWoggr5OftVEpfL20U7gH9C4/s320/P1010333.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Quiet study in the ideas corner</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<b style="mso-bidi-font-weight: normal;"><span lang="EN-US">E-Learning
+Zone<o:p></o:p></span></b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">This zone consists of three rooms.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">One has a range of tables and large screens
+that groups of students can use on an ad hoc basic, but which can also be used
+by the Library staff for training purposes.&nbsp;
+There is no lectern for the teacher/instructor but there is an input
+plate on the wall which allows connectivity with the large screens<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgegEQ7jT0O-PK2YS3GZNPpZVmdjpaJBhFAi-4hfeNNRBukJuayf0sHnGIUsoWbgNDILUeMaeQ8pUq-eEV8bIdoxRXP-DRgjeRjP3w5J_ruwE0sfu4x82RGHZlhFuQ_aO1vqetVk8sRDgY/s1600/P1010312.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgegEQ7jT0O-PK2YS3GZNPpZVmdjpaJBhFAi-4hfeNNRBukJuayf0sHnGIUsoWbgNDILUeMaeQ8pUq-eEV8bIdoxRXP-DRgjeRjP3w5J_ruwE0sfu4x82RGHZlhFuQ_aO1vqetVk8sRDgY/s320/P1010312.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Group study and training room<br />
+each table has access to a large screen</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+The other two rooms are IT Training rooms
+that double up as open access study spaces when not in use for training.&nbsp; There is a fully sound proofed partition wall
+that can be opened to create a single training room.</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Room 1&nbsp;
+is set up with Pcs, and has a formal lectern for teaching<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZHGeJ-1LxEIl4BPDQ3nvjhst-qjj2kX_WFu9O0PX8gSm0kKlE6XcGGdBw_-aEdOzWJchG-RRpIImXQ8rBwiejedq0_fQ8ELs_QV8tfmZTvrsPsaomFpwYS0XFOPEKqyFflIsNFxPOtsw/s1600/P1010313.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZHGeJ-1LxEIl4BPDQ3nvjhst-qjj2kX_WFu9O0PX8gSm0kKlE6XcGGdBw_-aEdOzWJchG-RRpIImXQ8rBwiejedq0_fQ8ELs_QV8tfmZTvrsPsaomFpwYS0XFOPEKqyFflIsNFxPOtsw/s320/P1010313.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">PC Training room/cluster<span class="Apple-style-span" style="font-size: small;">&nbsp;</span></td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4-_3_49ykqtca2ErLoBfMRkmqdaHxGNNjUILZjciCTvnycLjGnhYTo_NS0ZkURZRDgxkQy3QGv2-LfPmFuZJwui2VB3SSb6xhdHis2YqyGzoEzksV25YtZr_DNx0e0KPOIroORNFZmtA/s1600/P1010314.jpg" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4-_3_49ykqtca2ErLoBfMRkmqdaHxGNNjUILZjciCTvnycLjGnhYTo_NS0ZkURZRDgxkQy3QGv2-LfPmFuZJwui2VB3SSb6xhdHis2YqyGzoEzksV25YtZr_DNx0e0KPOIroORNFZmtA/s320/P1010314.jpg" width="240" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Fixed lectern</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US"><o:p>&nbsp;</o:p></span>Room 2 is set up with MACs</div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Because the workstations are set up in
+groups, each room has multiple data projectors to ensure that all students can
+easily see the projected images<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCvJajcEMYq_lZjjWr35QRhKBhT3Uj0AROwuG8YAVE5Gn2G4l3_52eNGKIjMQHM6rNZiVqt_1HMXKsgRMgYn9R1uJ12oHfHD6XlJfG8bXmdKlxOXXFy5OfHnUqOi4kfBx0sdEKv7EKk3s/s1600/P1010317.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCvJajcEMYq_lZjjWr35QRhKBhT3Uj0AROwuG8YAVE5Gn2G4l3_52eNGKIjMQHM6rNZiVqt_1HMXKsgRMgYn9R1uJ12oHfHD6XlJfG8bXmdKlxOXXFy5OfHnUqOi4kfBx0sdEKv7EKk3s/s320/P1010317.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">MAC training room/cluster</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyF45f_si0p9Bsjm_aFJExg905JSzfpjxeoKalC1ndbaoEkgmevGF6FllCTzPO4YdmlvT6Av838TaEzvVs6q1LVrXe9W0po1R70v39eUaqLewtOOLY-MJovlqA0u5kkMVkYqVcsiGMdUg/s1600/P1010316.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyF45f_si0p9Bsjm_aFJExg905JSzfpjxeoKalC1ndbaoEkgmevGF6FllCTzPO4YdmlvT6Av838TaEzvVs6q1LVrXe9W0po1R70v39eUaqLewtOOLY-MJovlqA0u5kkMVkYqVcsiGMdUg/s320/P1010316.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Multiple data projectors</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<b style="mso-bidi-font-weight: normal;"><span lang="EN-US">Creative
+Media Zone</span></b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">I am getting used to seeing media
+production studios with associated accommodation located within university
+Libraries, and here is no exception.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">This small facility includes a fully
+equipped studio, AV control room, 4 AV Editing Suites a Graphics workshop and a
+service counter.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Students can produce work here and
+experienced library staff are on hand to provide assistance and support.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_K-Ria-5CPqeLhH0O3obqeFldPku1hD1v1P-tTttHeH8hAXrROz4k7S39H3EIRb4odR8ZybGYPYV1-ev7WmlGoCuyCJunKSAbDlT7oS1ne8wMGY4pjQnnpll20WhCVdt6bzwwuxARiM/s1600/P1010320.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS_K-Ria-5CPqeLhH0O3obqeFldPku1hD1v1P-tTttHeH8hAXrROz4k7S39H3EIRb4odR8ZybGYPYV1-ev7WmlGoCuyCJunKSAbDlT7oS1ne8wMGY4pjQnnpll20WhCVdt6bzwwuxARiM/s320/P1010320.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">AV Control Room</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiYN9R4YT56idXuhUasQcuFPEQdH1ML33gRCdtA4qQMR-0TlqpAaTn_h59_6AeiotBo3VmGlSz-tzKadg5FwF4Lql3kzQs2nA_6ZeWsc_n1UjHd4vikBHvM-G5yhGwlFIYR05VN91994w/s1600/P1010318.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiYN9R4YT56idXuhUasQcuFPEQdH1ML33gRCdtA4qQMR-0TlqpAaTn_h59_6AeiotBo3VmGlSz-tzKadg5FwF4Lql3kzQs2nA_6ZeWsc_n1UjHd4vikBHvM-G5yhGwlFIYR05VN91994w/s320/P1010318.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Video Edit Suite</td></tr>
+</tbody></table>
+<div class="separator" style="clear: both; text-align: center;">
+</div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPhT1uLuf2VeXTtqCdsaVNlu1bMH9mO0QRcu24Q2M0uproreSfpjAGaheozh2k-TJ6wxAGzhWUfuyS7UcnhfmgC_F8mjrkVkY9ociBlD7LKPIyNE4KMwcR4U0OIhLwqkpAEndNNVvbwo0/s1600/P1010321.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPhT1uLuf2VeXTtqCdsaVNlu1bMH9mO0QRcu24Q2M0uproreSfpjAGaheozh2k-TJ6wxAGzhWUfuyS7UcnhfmgC_F8mjrkVkY9ociBlD7LKPIyNE4KMwcR4U0OIhLwqkpAEndNNVvbwo0/s320/P1010321.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Graphics workshop with rear projection onto window</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<b style="mso-bidi-font-weight: normal;"><span lang="EN-US">Refreshment
+Zone<o:p></o:p></span></b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">This area has been set up behind a neat
+glass screen in order to ensure that food and drink does not spill out into the
+main area, and that the noisier activity in here does not disturb other
+students. <o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNeRwDSbejKus2XgIhXsWApagGJbH49UWZt2h3d2_SJw9VbzX3-RRuJIOxdoUCBB_cSRqt1U7Gz4aRgLBZAaB9xmLApzE19Agyn_9JkRwNd3yScDlJJprSn1-yHMB0G0Jqzh2rJ5vo3Wc/s1600/P1010323.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNeRwDSbejKus2XgIhXsWApagGJbH49UWZt2h3d2_SJw9VbzX3-RRuJIOxdoUCBB_cSRqt1U7Gz4aRgLBZAaB9xmLApzE19Agyn_9JkRwNd3yScDlJJprSn1-yHMB0G0Jqzh2rJ5vo3Wc/s320/P1010323.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Refreshment Zone separated by glazed screen<span class="Apple-style-span" style="font-size: small;">&nbsp;</span></td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifsv9301Dp_-l1m7SIitlf9hr5cwhn-5oU9yGR2Z6n9Uppwaafaa0xvycFkYdG7sQoR-w9Q4GVt82o_CVR83nr_oTgVkhIp4tlBhoyFLViONsI3fRZ9kPIGJNDmYTlA29SMb2OAcF1qeA/s1600/P1010325.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifsv9301Dp_-l1m7SIitlf9hr5cwhn-5oU9yGR2Z6n9Uppwaafaa0xvycFkYdG7sQoR-w9Q4GVt82o_CVR83nr_oTgVkhIp4tlBhoyFLViONsI3fRZ9kPIGJNDmYTlA29SMb2OAcF1qeA/s320/P1010325.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Comfy seating with display screen in the corner</td></tr>
+</tbody></table>
+<div class="separator" style="clear: both; text-align: center;">
+</div>
+<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSC7dsHuZrNi-Z7ZfACVgWGnDM7ECB0Y8N_W84-DoYVLd_j_e16Ds5oEBQ2hytYiUsQf8Q6hIfvSsQNRVhkWbUr3RrYiogfFnwYpfGC4oAT_fnSSKOiLwRhqzd81sFQVpDP5gKii57E_U/s1600/P1010327.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSC7dsHuZrNi-Z7ZfACVgWGnDM7ECB0Y8N_W84-DoYVLd_j_e16Ds5oEBQ2hytYiUsQf8Q6hIfvSsQNRVhkWbUr3RrYiogfFnwYpfGC4oAT_fnSSKOiLwRhqzd81sFQVpDP5gKii57E_U/s320/P1010327.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Alternative seating area</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US">Vending machines are provided for drinks
+and snacks<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="separator" style="clear: both; text-align: center;">
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivBmyRIebqY-mzqcUZSeX_Ztjn6NX4uPXgQDQkropb9h5t6pPsV7RFgzCHtpfFngoQWchlXWo7siUeTJL09VhrArpum2MEzslYqeys2Kf8Z6F-omKyxJwJtvbDp7b9yP9EI3DyH3TlBKA/s1600/P1010324.JPG" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivBmyRIebqY-mzqcUZSeX_Ztjn6NX4uPXgQDQkropb9h5t6pPsV7RFgzCHtpfFngoQWchlXWo7siUeTJL09VhrArpum2MEzslYqeys2Kf8Z6F-omKyxJwJtvbDp7b9yP9EI3DyH3TlBKA/s320/P1010324.JPG" width="320" /></a></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<b style="mso-bidi-font-weight: normal;"><span lang="EN-US">Open
+Study Zone<o:p></o:p></span></b></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Running through the centre of the other
+zones is the open Study Zone.&nbsp; This is an
+area providing tables with power for students to work individually and in
+groups.<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<div class="MsoNormal">
+<span lang="EN-US">Different groups exist with one area having
+round tables and task lighting provided by &#8220;mushroom towers<o:p></o:p></span></div>
+<div class="MsoNormal">
+<br /></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKQlanssBRDs2q7BNkxqYyunmqnlR4YVKPA4Gt451thRPC9xtXBVJ1pXFPL8UhAt5Mj4qSgGWvEB0IX_hbqqUmSkDtEMYpkyAuxcBvGvDJlvkcsuiJ7wRxFz_JcgEovSfVLv4Ss3OLE0Q/s1600/P1010311.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKQlanssBRDs2q7BNkxqYyunmqnlR4YVKPA4Gt451thRPC9xtXBVJ1pXFPL8UhAt5Mj4qSgGWvEB0IX_hbqqUmSkDtEMYpkyAuxcBvGvDJlvkcsuiJ7wRxFz_JcgEovSfVLv4Ss3OLE0Q/s320/P1010311.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Group study area with round tables</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDU5_jUV1vTkzg6DstWU6Z_c-TYjweO69eCCkxmExa2iC3FGzaImxlWaajpIZtZY5IocgZVh4gBCo_NSoWtBZF6Ohmnxyj6IwMLw6SBUltftVLlS2BumW5i3kNlCO2pfCs9ICdRZiceqc/s1600/P1010328.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDU5_jUV1vTkzg6DstWU6Z_c-TYjweO69eCCkxmExa2iC3FGzaImxlWaajpIZtZY5IocgZVh4gBCo_NSoWtBZF6Ohmnxyj6IwMLw6SBUltftVLlS2BumW5i3kNlCO2pfCs9ICdRZiceqc/s320/P1010328.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View through the centre of the Learning Commons</td></tr>
+</tbody></table>
+&nbsp;Awkward corners are brought into good use with the use of small individual seats<br />
+<br />
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKaGVJTHq4_mnTO1neajx6fhQeZvFubBAknO8CkhdtZoButPr0QVX_Jll0tg3JMhfflgRE4H59xZbx3ccwzSRq9qKhcwd-5FetqkY_q83T0F1cbU4YizUgiwvR-rU8kchBkiTxZeaJveA/s1600/P1010329.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKaGVJTHq4_mnTO1neajx6fhQeZvFubBAknO8CkhdtZoButPr0QVX_Jll0tg3JMhfflgRE4H59xZbx3ccwzSRq9qKhcwd-5FetqkY_q83T0F1cbU4YizUgiwvR-rU8kchBkiTxZeaJveA/s320/P1010329.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Chairs on wheels with writing tablets for laptops etc.</td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuJLq2BVpNEgEj2V4YxpP7wLCpuXPEhubXs1jqMjokCNKUXyZrsk6enJzm7zlF19p3XQL0E9bYUs-1x47oE6Mfj_ZEVwtmm_iqDIhZaV0uClPdgB1yw6vgFg_XhjPSFlezoMRVRz6AbME/s1600/P1010330.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuJLq2BVpNEgEj2V4YxpP7wLCpuXPEhubXs1jqMjokCNKUXyZrsk6enJzm7zlF19p3XQL0E9bYUs-1x47oE6Mfj_ZEVwtmm_iqDIhZaV0uClPdgB1yw6vgFg_XhjPSFlezoMRVRz6AbME/s320/P1010330.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;"><br /></td></tr>
+</tbody></table>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhh2iTesq-h93DbY6lnheouhZ7dDv9hVFYAV0qYHL8L-r_kLM1mnqM_fc2Kb-Uc84lfrproTTH9VNtD_zV8CKsQzta9wvSxankljEc3rCEXoD1K5P3OdUTfNWS3SRkjMie79AQymlfiQdk/s1600/P1010343.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhh2iTesq-h93DbY6lnheouhZ7dDv9hVFYAV0qYHL8L-r_kLM1mnqM_fc2Kb-Uc84lfrproTTH9VNtD_zV8CKsQzta9wvSxankljEc3rCEXoD1K5P3OdUTfNWS3SRkjMie79AQymlfiQdk/s320/P1010343.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">View towards the Media Zone</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US">At the close of the library, the learning commons can be isolated from the main library by the closing of these and other doors located at the top of the staircase. &nbsp;The lifts are also programmed to limit access to other areas<o:p></o:p></span></div>
+<div class="MsoNormal">
+<span lang="EN-US"><br /></span></div>
+<table align="center" cellpadding="0" cellspacing="0" class="tr-caption-container" style="margin-left: auto; margin-right: auto; text-align: center;"><tbody>
+<tr><td style="text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1k5XZ9lqykYYBS_myLI5uUmPLoiDUBfB4PsJYXp_6BI_D-3_WwB6-mMwwMAImcE6Y8PPYoYQqy8HNaKPltsYKDexubwehSWOtqFp4-wVqpyj7OXVBhI2Ap9Mj6GJQuFtkZD4J9J4XMRg/s1600/P1010342.JPG" imageanchor="1" style="margin-left: auto; margin-right: auto;"><img border="0" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1k5XZ9lqykYYBS_myLI5uUmPLoiDUBfB4PsJYXp_6BI_D-3_WwB6-mMwwMAImcE6Y8PPYoYQqy8HNaKPltsYKDexubwehSWOtqFp4-wVqpyj7OXVBhI2Ap9Mj6GJQuFtkZD4J9J4XMRg/s320/P1010342.JPG" width="320" /></a></td></tr>
+<tr><td class="tr-caption" style="text-align: center;">Access into main library study area</td></tr>
+</tbody></table>
+<div class="MsoNormal">
+<span lang="EN-US">Evaluation of the space and facilities is now ongoing and it will be interesting to see how the space is used and how it influences the evolution of the Main Library generally.</span></div>
+<div class="MsoNormal">
+<br /></div>
+<div style='clear: both;'></div>
+</div>
+<div class='post-footer'>
+<div class='post-footer-line post-footer-line-1'>
+<span class='post-author vcard'>
+Posted by
+<span class='fn' itemprop='author' itemscope='itemscope' itemtype='http://schema.org/Person'>
+<meta content='https://www.blogger.com/profile/11243091652281325073' itemprop='url'/>
+<a class='g-profile' href='https://www.blogger.com/profile/11243091652281325073' rel='author' title='author profile'>
+<span itemprop='name'>Toni Kelly</span>
+</a>
+</span>
+</span>
+<span class='post-timestamp'>
+at
+<meta content='http://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html' itemprop='url'/>
+<a class='timestamp-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html' rel='bookmark' title='permanent link'><abbr class='published' itemprop='datePublished' title='2012-05-01T04:42:00-07:00'>04:42</abbr></a>
+</span>
+<span class='post-comment-link'>
+</span>
+<span class='post-icons'>
+<span class='item-control blog-admin pid-1019925018'>
+<a href='https://www.blogger.com/post-edit.g?blogID=8049505980410604410&postID=8444951902650533985&from=pencil' title='Edit Post'>
+<img alt='' class='icon-action' height='18' src='https://resources.blogblog.com/img/icon18_edit_allbkg.gif' width='18'/>
+</a>
+</span>
+</span>
+<div class='post-share-buttons goog-inline-block'>
+<a class='goog-inline-block share-button sb-email' href='https://www.blogger.com/share-post/8049505980410604410/8444951902650533985?https=true&target=email' target='_blank' title='Email This'><span class='share-button-link-text'>Email This</span></a><a class='goog-inline-block share-button sb-blog' href='https://www.blogger.com/share-post/8049505980410604410/8444951902650533985?https=true&target=blog' onclick='window.open(this.href, "_blank", "height=270,width=475"); return false;' target='_blank' title='BlogThis!'><span class='share-button-link-text'>BlogThis!</span></a><a class='goog-inline-block share-button sb-twitter' href='https://www.blogger.com/share-post/8049505980410604410/8444951902650533985?https=true&target=twitter' target='_blank' title='Share to X'><span class='share-button-link-text'>Share to X</span></a><a class='goog-inline-block share-button sb-facebook' href='https://www.blogger.com/share-post/8049505980410604410/8444951902650533985?https=true&target=facebook' onclick='window.open(this.href, "_blank", "height=430,width=640"); return false;' target='_blank' title='Share to Facebook'><span class='share-button-link-text'>Share to Facebook</span></a><a class='goog-inline-block share-button sb-pinterest' href='https://www.blogger.com/share-post/8049505980410604410/8444951902650533985?https=true&target=pinterest' target='_blank' title='Share to Pinterest'><span class='share-button-link-text'>Share to Pinterest</span></a>
+</div>
+</div>
+<div class='post-footer-line post-footer-line-2'>
+<span class='post-labels'>
+</span>
+</div>
+<div class='post-footer-line post-footer-line-3'>
+<span class='post-location'>
+</span>
+</div>
+</div>
+</div>
+<div class='comments' id='comments'>
+<a name='comments'></a>
+<h4>5 comments:</h4>
+<div class='comments-content'>
+<script async='async' src='' type='text/javascript'></script>
+<script type='text/javascript'>
+    (function() {
+      var items = null;
+      var msgs = null;
+      var config = {};
+
+// <![CDATA[
+      var cursor = null;
+      if (items && items.length > 0) {
+        cursor = parseInt(items[items.length - 1].timestamp) + 1;
+      }
+
+      var bodyFromEntry = function(entry) {
+        var text = (entry &&
+                    ((entry.content && entry.content.$t) ||
+                     (entry.summary && entry.summary.$t))) ||
+            '';
+        if (entry && entry.gd$extendedProperty) {
+          for (var k in entry.gd$extendedProperty) {
+            if (entry.gd$extendedProperty[k].name == 'blogger.contentRemoved') {
+              return '<span class="deleted-comment">' + text + '</span>';
+            }
+          }
+        }
+        return text;
+      }
+
+      var parse = function(data) {
+        cursor = null;
+        var comments = [];
+        if (data && data.feed && data.feed.entry) {
+          for (var i = 0, entry; entry = data.feed.entry[i]; i++) {
+            var comment = {};
+            // comment ID, parsed out of the original id format
+            var id = /blog-(\d+).post-(\d+)/.exec(entry.id.$t);
+            comment.id = id ? id[2] : null;
+            comment.body = bodyFromEntry(entry);
+            comment.timestamp = Date.parse(entry.published.$t) + '';
+            if (entry.author && entry.author.constructor === Array) {
+              var auth = entry.author[0];
+              if (auth) {
+                comment.author = {
+                  name: (auth.name ? auth.name.$t : undefined),
+                  profileUrl: (auth.uri ? auth.uri.$t : undefined),
+                  avatarUrl: (auth.gd$image ? auth.gd$image.src : undefined)
+                };
+              }
+            }
+            if (entry.link) {
+              if (entry.link[2]) {
+                comment.link = comment.permalink = entry.link[2].href;
+              }
+              if (entry.link[3]) {
+                var pid = /.*comments\/default\/(\d+)\?.*/.exec(entry.link[3].href);
+                if (pid && pid[1]) {
+                  comment.parentId = pid[1];
+                }
+              }
+            }
+            comment.deleteclass = 'item-control blog-admin';
+            if (entry.gd$extendedProperty) {
+              for (var k in entry.gd$extendedProperty) {
+                if (entry.gd$extendedProperty[k].name == 'blogger.itemClass') {
+                  comment.deleteclass += ' ' + entry.gd$extendedProperty[k].value;
+                } else if (entry.gd$extendedProperty[k].name == 'blogger.displayTime') {
+                  comment.displayTime = entry.gd$extendedProperty[k].value;
+                }
+              }
+            }
+            comments.push(comment);
+          }
+        }
+        return comments;
+      };
+
+      var paginator = function(callback) {
+        if (hasMore()) {
+          var url = config.feed + '?alt=json&v=2&orderby=published&reverse=false&max-results=50';
+          if (cursor) {
+            url += '&published-min=' + new Date(cursor).toISOString();
+          }
+          window.bloggercomments = function(data) {
+            var parsed = parse(data);
+            cursor = parsed.length < 50 ? null
+                : parseInt(parsed[parsed.length - 1].timestamp) + 1
+            callback(parsed);
+            window.bloggercomments = null;
+          }
+          url += '&callback=bloggercomments';
+          var script = document.createElement('script');
+          script.type = 'text/javascript';
+          script.src = url;
+          document.getElementsByTagName('head')[0].appendChild(script);
+        }
+      };
+      var hasMore = function() {
+        return !!cursor;
+      };
+      var getMeta = function(key, comment) {
+        if ('iswriter' == key) {
+          var matches = !!comment.author
+              && comment.author.name == config.authorName
+              && comment.author.profileUrl == config.authorUrl;
+          return matches ? 'true' : '';
+        } else if ('deletelink' == key) {
+          return config.baseUri + '/comment/delete/'
+               + config.blogId + '/' + comment.id;
+        } else if ('deleteclass' == key) {
+          return comment.deleteclass;
+        }
+        return '';
+      };
+
+      var replybox = null;
+      var replyUrlParts = null;
+      var replyParent = undefined;
+
+      var onReply = function(commentId, domId) {
+        if (replybox == null) {
+          // lazily cache replybox, and adjust to suit this style:
+          replybox = document.getElementById('comment-editor');
+          if (replybox != null) {
+            replybox.height = '250px';
+            replybox.style.display = 'block';
+            replyUrlParts = replybox.src.split('#');
+          }
+        }
+        if (replybox && (commentId !== replyParent)) {
+          replybox.src = '';
+          document.getElementById(domId).insertBefore(replybox, null);
+          replybox.src = replyUrlParts[0]
+              + (commentId ? '&parentID=' + commentId : '')
+              + '#' + replyUrlParts[1];
+          replyParent = commentId;
+        }
+      };
+
+      var hash = (window.location.hash || '#').substring(1);
+      var startThread, targetComment;
+      if (/^comment-form_/.test(hash)) {
+        startThread = hash.substring('comment-form_'.length);
+      } else if (/^c[0-9]+$/.test(hash)) {
+        targetComment = hash.substring(1);
+      }
+
+      // Configure commenting API:
+      var configJso = {
+        'maxDepth': config.maxThreadDepth
+      };
+      var provider = {
+        'id': config.postId,
+        'data': items,
+        'loadNext': paginator,
+        'hasMore': hasMore,
+        'getMeta': getMeta,
+        'onReply': onReply,
+        'rendered': true,
+        'initComment': targetComment,
+        'initReplyThread': startThread,
+        'config': configJso,
+        'messages': msgs
+      };
+
+      var render = function() {
+        if (window.goog && window.goog.comments) {
+          var holder = document.getElementById('comment-holder');
+          window.goog.comments.render(holder, provider);
+        }
+      };
+
+      // render now, or queue to render when library loads:
+      if (window.goog && window.goog.comments) {
+        render();
+      } else {
+        window.goog = window.goog || {};
+        window.goog.comments = window.goog.comments || {};
+        window.goog.comments.loadQueue = window.goog.comments.loadQueue || [];
+        window.goog.comments.loadQueue.push(render);
+      }
+    })();
+// ]]>
+  </script>
+<div id='comment-holder'>
+<div class="comment-thread toplevel-thread"><ol id="top-ra"><li class="comment" id="c3342438365347874965"><div class="avatar-image-container"><img src="//resources.blogblog.com/img/blank.gif" alt=""/></div><div class="comment-block"><div class="comment-header"><cite class="user">Anonymous</cite><span class="icon user "></span><span class="datetime secondary-text"><a rel="nofollow" href="https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html?showComment=1335875652930#c3342438365347874965">1 May 2012 at 05:34</a></span></div><p class="comment-content">Toni. I remember see this building whilst I was in HK last November, but didnt realise at that time what it was. I agree views are fabulous along this stretech of the HK coastline, although the shark nets are a little off putting. What a place to study though, quite relaxing and i am guess even more fabulous when the sun is setting over the South China Sea with all the Junks sailing by?</p><span class="comment-actions secondary-text"><a class="comment-reply" target="_self" data-comment-id="3342438365347874965">Reply</a><span class="item-control blog-admin blog-admin pid-751051575"><a target="_self" href="https://www.blogger.com/comment/delete/8049505980410604410/3342438365347874965">Delete</a></span></span></div><div class="comment-replies"><div id="c3342438365347874965-rt" class="comment-thread inline-thread hidden"><span class="thread-toggle thread-expanded"><span class="thread-arrow"></span><span class="thread-count"><a target="_self">Replies</a></span></span><ol id="c3342438365347874965-ra" class="thread-chrome thread-expanded"><div></div><div id="c3342438365347874965-continue" class="continue"><a class="comment-reply" target="_self" data-comment-id="3342438365347874965">Reply</a></div></ol></div></div><div class="comment-replybox-single" id="c3342438365347874965-ce"></div></li><li class="comment" id="c2310957662370775587"><div class="avatar-image-container"><img src="//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3bwnPCGQ1ntz8obVaR3DmLU_UrRhFcVVE_oD-YTHvbM5lGpIc1Z0LVeIRQEhepORGV8r7DGkyHWaNeADUzi-rK1uxHORQjY22aA2yMEiS1A1wFzqUTsCUWzVaPmTCcg/s45-c/DSC03888.JPG" alt=""/></div><div class="comment-block"><div class="comment-header"><cite class="user"><a href="https://www.blogger.com/profile/11243091652281325073" rel="nofollow">Toni Kelly</a></cite><span class="icon user blog-author"></span><span class="datetime secondary-text"><a rel="nofollow" href="https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html?showComment=1335881445596#c2310957662370775587">1 May 2012 at 07:10</a></span></div><p class="comment-content">Ooooh, sounds delightful, but no-one mentioned the shark nets!!<br><br>Toni</p><span class="comment-actions secondary-text"><a class="comment-reply" target="_self" data-comment-id="2310957662370775587">Reply</a><span class="item-control blog-admin blog-admin pid-1019925018"><a target="_self" href="https://www.blogger.com/comment/delete/8049505980410604410/2310957662370775587">Delete</a></span></span></div><div class="comment-replies"><div id="c2310957662370775587-rt" class="comment-thread inline-thread hidden"><span class="thread-toggle thread-expanded"><span class="thread-arrow"></span><span class="thread-count"><a target="_self">Replies</a></span></span><ol id="c2310957662370775587-ra" class="thread-chrome thread-expanded"><div></div><div id="c2310957662370775587-continue" class="continue"><a class="comment-reply" target="_self" data-comment-id="2310957662370775587">Reply</a></div></ol></div></div><div class="comment-replybox-single" id="c2310957662370775587-ce"></div></li><li class="comment" id="c5031159402028472259"><div class="avatar-image-container"><img src="//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXkLlrsfJv-izBBvl4lMCxNQBNonjFxtGxlhMer9RcCNAVy_RrmBe3asst2aBA5V45JbNLYehW1rRSXsv05zsVSL5GI1vlNbZOo7E_VHB-WOuLknFz2SuvSHP-fXxEA/s45-c/DSCF0945.JPG" alt=""/></div><div class="comment-block"><div class="comment-header"><cite class="user"><a href="https://www.blogger.com/profile/06955725938503527781" rel="nofollow">Azzy</a></cite><span class="icon user "></span><span class="datetime secondary-text"><a rel="nofollow" href="https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html?showComment=1336081869117#c5031159402028472259">3 May 2012 at 14:51</a></span></div><p class="comment-content">Hi Toni, great to see all these different types of study spaces especially with students insitu as this shows how they are being used with great success. Az</p><span class="comment-actions secondary-text"><a class="comment-reply" target="_self" data-comment-id="5031159402028472259">Reply</a><span class="item-control blog-admin blog-admin pid-1828192457"><a target="_self" href="https://www.blogger.com/comment/delete/8049505980410604410/5031159402028472259">Delete</a></span></span></div><div class="comment-replies"><div id="c5031159402028472259-rt" class="comment-thread inline-thread hidden"><span class="thread-toggle thread-expanded"><span class="thread-arrow"></span><span class="thread-count"><a target="_self">Replies</a></span></span><ol id="c5031159402028472259-ra" class="thread-chrome thread-expanded"><div></div><div id="c5031159402028472259-continue" class="continue"><a class="comment-reply" target="_self" data-comment-id="5031159402028472259">Reply</a></div></ol></div></div><div class="comment-replybox-single" id="c5031159402028472259-ce"></div></li><li class="comment" id="c8689164540302736071"><div class="avatar-image-container"><img src="//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3bwnPCGQ1ntz8obVaR3DmLU_UrRhFcVVE_oD-YTHvbM5lGpIc1Z0LVeIRQEhepORGV8r7DGkyHWaNeADUzi-rK1uxHORQjY22aA2yMEiS1A1wFzqUTsCUWzVaPmTCcg/s45-c/DSC03888.JPG" alt=""/></div><div class="comment-block"><div class="comment-header"><cite class="user"><a href="https://www.blogger.com/profile/11243091652281325073" rel="nofollow">Toni Kelly</a></cite><span class="icon user blog-author"></span><span class="datetime secondary-text"><a rel="nofollow" href="https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html?showComment=1336144841787#c8689164540302736071">4 May 2012 at 08:20</a></span></div><p class="comment-content">Hi Az,<br><br>Yes, definitely afternoon visits are much better than the early morning to get a proper feel for how the students are using the spaces.  And these were certainly engaged!<br><br>Toni</p><span class="comment-actions secondary-text"><a class="comment-reply" target="_self" data-comment-id="8689164540302736071">Reply</a><span class="item-control blog-admin blog-admin pid-1019925018"><a target="_self" href="https://www.blogger.com/comment/delete/8049505980410604410/8689164540302736071">Delete</a></span></span></div><div class="comment-replies"><div id="c8689164540302736071-rt" class="comment-thread inline-thread hidden"><span class="thread-toggle thread-expanded"><span class="thread-arrow"></span><span class="thread-count"><a target="_self">Replies</a></span></span><ol id="c8689164540302736071-ra" class="thread-chrome thread-expanded"><div></div><div id="c8689164540302736071-continue" class="continue"><a class="comment-reply" target="_self" data-comment-id="8689164540302736071">Reply</a></div></ol></div></div><div class="comment-replybox-single" id="c8689164540302736071-ce"></div></li><li class="comment" id="c5239909317892610642"><div class="avatar-image-container"><img src="//resources.blogblog.com/img/blank.gif" alt=""/></div><div class="comment-block"><div class="comment-header"><cite class="user">Anonymous</cite><span class="icon user "></span><span class="datetime secondary-text"><a rel="nofollow" href="https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html?showComment=1677683727642#c5239909317892610642">1 March 2023 at 07:15</a></span></div><p class="comment-content">Very informative blog. <a href="https://www.novisign.com/solutions/education/" rel="nofollow">University digital signage</a> in numerous locations which can be used to promote programs, events, and more. <br></p><span class="comment-actions secondary-text"><a class="comment-reply" target="_self" data-comment-id="5239909317892610642">Reply</a><span class="item-control blog-admin blog-admin pid-751051575"><a target="_self" href="https://www.blogger.com/comment/delete/8049505980410604410/5239909317892610642">Delete</a></span></span></div><div class="comment-replies"><div id="c5239909317892610642-rt" class="comment-thread inline-thread hidden"><span class="thread-toggle thread-expanded"><span class="thread-arrow"></span><span class="thread-count"><a target="_self">Replies</a></span></span><ol id="c5239909317892610642-ra" class="thread-chrome thread-expanded"><div></div><div id="c5239909317892610642-continue" class="continue"><a class="comment-reply" target="_self" data-comment-id="5239909317892610642">Reply</a></div></ol></div></div><div class="comment-replybox-single" id="c5239909317892610642-ce"></div></li></ol><div id="top-continue" class="continue"><a class="comment-reply" target="_self">Add comment</a></div><div class="comment-replybox-thread" id="top-ce"></div><div class="loadmore hidden" data-post-id="8444951902650533985"><a target="_self">Load more...</a></div></div>
+</div>
+</div>
+<p class='comment-footer'>
+<div class='comment-form'>
+<a name='comment-form'></a>
+<p>
+</p>
+<a href='https://www.blogger.com/comment/frame/8049505980410604410?po=8444951902650533985&hl=en-GB&saa=85391&origin=https://learningspacedesignanddevelopment.blogspot.com' id='comment-editor-src'></a>
+<iframe allowtransparency='true' class='blogger-iframe-colorize blogger-comment-from-post' frameborder='0' height='410px' id='comment-editor' name='comment-editor' src='' width='100%'></iframe>
+<script src='https://www.blogger.com/static/v1/jsbin/2403658450-comment_from_post_iframe.js' type='text/javascript'></script>
+<script type='text/javascript'>
+      BLOG_CMT_createIframe('https://www.blogger.com/rpc_relay.html');
+    </script>
+</div>
+</p>
+<div id='backlinks-container'>
+<div id='Blog1_backlinks-container'>
+</div>
+</div>
+</div>
+</div>
+
+        </div></div>
+      
+</div>
+<div class='blog-pager' id='blog-pager'>
+<span id='blog-pager-newer-link'>
+<a class='blog-pager-newer-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/national-university-of-singapore-utown.html' id='Blog1_blog-pager-newer-link' title='Newer Post'>Newer Post</a>
+</span>
+<span id='blog-pager-older-link'>
+<a class='blog-pager-older-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/04/chinese-university-of-hong-kong-day-2.html' id='Blog1_blog-pager-older-link' title='Older Post'>Older Post</a>
+</span>
+<a class='home-link' href='https://learningspacedesignanddevelopment.blogspot.com/'>Home</a>
+</div>
+<div class='clear'></div>
+<div class='post-feeds'>
+<div class='feed-links'>
+Subscribe to:
+<a class='feed-link' href='https://learningspacedesignanddevelopment.blogspot.com/feeds/8444951902650533985/comments/default' target='_blank' type='application/atom+xml'>Post Comments (Atom)</a>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class='column-left-outer'>
+<div class='column-left-inner'>
+<aside>
+<div class='sidebar section' id='sidebar-left-1'><div class='widget Followers' data-version='1' id='Followers1'>
+<h2 class='title'>Followers</h2>
+<div class='widget-content'>
+<div id='Followers1-wrapper'>
+<div style='margin-right:2px;'>
+<div><script type="text/javascript" src="https://apis.google.com/js/platform.js"></script>
+<div id="followers-iframe-container"></div>
+<script type="text/javascript">
+    window.followersIframe = null;
+    function followersIframeOpen(url) {
+      gapi.load("gapi.iframes", function() {
+        if (gapi.iframes && gapi.iframes.getContext) {
+          window.followersIframe = gapi.iframes.getContext().openChild({
+            url: url,
+            where: document.getElementById("followers-iframe-container"),
+            messageHandlersFilter: gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER,
+            messageHandlers: {
+              '_ready': function(obj) {
+                window.followersIframe.getIframeEl().height = obj.height;
+              },
+              'reset': function() {
+                window.followersIframe.close();
+                followersIframeOpen("https://www.blogger.com/followers/frame/8049505980410604410?colors\x3dCgt0cmFuc3BhcmVudBILdHJhbnNwYXJlbnQaByMzMzMzMzMiByMzMzAwY2MqByM2NmJiMzMyByMzMzY2MDA6ByMzMzMzMzNCByMzMzAwY2NKByM3Nzc3NzdSByMzMzAwY2NaC3RyYW5zcGFyZW50\x26pageSize\x3d21\x26hl\x3den-GB\x26origin\x3dhttps://learningspacedesignanddevelopment.blogspot.com");
+              },
+              'open': function(url) {
+                window.followersIframe.close();
+                followersIframeOpen(url);
+              }
+            }
+          });
+        }
+      });
+    }
+    followersIframeOpen("https://www.blogger.com/followers/frame/8049505980410604410?colors\x3dCgt0cmFuc3BhcmVudBILdHJhbnNwYXJlbnQaByMzMzMzMzMiByMzMzAwY2MqByM2NmJiMzMyByMzMzY2MDA6ByMzMzMzMzNCByMzMzAwY2NKByM3Nzc3NzdSByMzMzAwY2NaC3RyYW5zcGFyZW50\x26pageSize\x3d21\x26hl\x3den-GB\x26origin\x3dhttps://learningspacedesignanddevelopment.blogspot.com");
+  </script></div>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div><div class='widget BlogArchive' data-version='1' id='BlogArchive1'>
+<h2>Blog Archive</h2>
+<div class='widget-content'>
+<div id='ArchiveList'>
+<div id='BlogArchive1_ArchiveList'>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/'>
+2012
+</a>
+<span class='post-count' dir='ltr'>(22)</span>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+<ul class='posts'>
+<li><a href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/nanyang-technological-university.html'>Nanyang Technological University - Learning Commons</a></li>
+<li><a href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/national-university-of-singapore-utown.html'>
+
+National University of Singapore &#8211; UTown
+
+
+
+
+Tow...</a></li>
+<li><a href='https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html'>The Hong Kong University of Science and Technology...</a></li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(15)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://learningspacedesignanddevelopment.blogspot.com/2012/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(4)</span>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div><div class='widget Profile' data-version='1' id='Profile1'>
+<h2>About Me</h2>
+<div class='widget-content'>
+<a href='https://www.blogger.com/profile/11243091652281325073'><img alt='My photo' class='profile-img' height='60' src='//blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3bwnPCGQ1ntz8obVaR3DmLU_UrRhFcVVE_oD-YTHvbM5lGpIc1Z0LVeIRQEhepORGV8r7DGkyHWaNeADUzi-rK1uxHORQjY22aA2yMEiS1A1wFzqUTsCUWzVaPmTCcg/s220/DSC03888.JPG' width='80'/></a>
+<dl class='profile-datablock'>
+<dt class='profile-data'>
+<a class='profile-name-link g-profile' href='https://www.blogger.com/profile/11243091652281325073' rel='author' style='background-image: url(//www.blogger.com/img/logo-16.png);'>
+Toni Kelly
+</a>
+</dt>
+<dd class='profile-data'>Birmingham, United Kingdom</dd>
+<dd class='profile-textblock'>I have worked at the University of Birmingham for almost 20 years, frightening as that is, it doesn't seem so long.  I have been fortunate to have undertaken a number of roles starting as an Estates Planner, moving into the world of Audio Visual support and then into Learning Space Development.</dd>
+</dl>
+<a class='profile-link' href='https://www.blogger.com/profile/11243091652281325073' rel='author'>View my complete profile</a>
+<div class='clear'></div>
+</div>
+</div></div>
+</aside>
+</div>
+</div>
+<div class='column-right-outer'>
+<div class='column-right-inner'>
+<aside>
+</aside>
+</div>
+</div>
+</div>
+<div style='clear: both'></div>
+<!-- columns -->
+</div>
+<!-- main -->
+</div>
+</div>
+<div class='main-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<footer>
+<div class='footer-outer'>
+<div class='footer-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left footer-fauxborder-left'>
+<div class='fauxborder-right footer-fauxborder-right'></div>
+<div class='region-inner footer-inner'>
+<div class='foot no-items section' id='footer-1'></div>
+<table border='0' cellpadding='0' cellspacing='0' class='section-columns columns-3'>
+<tbody>
+<tr>
+<td class='first columns-cell'>
+<div class='foot no-items section' id='footer-2-1'></div>
+</td>
+<td class='columns-cell'>
+<div class='foot no-items section' id='footer-2-2'></div>
+</td>
+<td class='columns-cell'>
+<div class='foot no-items section' id='footer-2-3'></div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- outside of the include in order to lock Attribution widget -->
+<div class='foot section' id='footer-3' name='Footer'><div class='widget Attribution' data-version='1' id='Attribution1'>
+<div class='widget-content' style='text-align: center;'>
+Watermark theme. Powered by <a href='https://www.blogger.com' target='_blank'>Blogger</a>.
+</div>
+<div class='clear'></div>
+</div></div>
+</div>
+</div>
+<div class='footer-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</footer>
+<!-- content -->
+</div>
+</div>
+<div class='content-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<script type='text/javascript'>
+    window.setTimeout(function() {
+        document.body.className = document.body.className.replace('loading', '');
+      }, 10);
+  </script>
+
+<script type="text/javascript" src="https://www.blogger.com/static/v1/widgets/2747533870-widgets.js"></script>
+<script type='text/javascript'>
+window['__wavt'] = 'AOHn_-0qc8RbcSeIuy6wzq8FfYFn:1797528794173';_WidgetManager._Init('//www.blogger.com/rearrange?blogID\x3d8049505980410604410','//learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html','8049505980410604410');
+_WidgetManager._SetDataContext([{'name': 'blog', 'data': {'blogId': '8049505980410604410', 'title': 'Exploring Learning Spaces and Libraries in Asia', 'url': 'https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html', 'canonicalUrl': 'http://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html', 'homepageUrl': 'https://learningspacedesignanddevelopment.blogspot.com/', 'searchUrl': 'https://learningspacedesignanddevelopment.blogspot.com/search', 'canonicalHomepageUrl': 'http://learningspacedesignanddevelopment.blogspot.com/', 'blogspotFaviconUrl': 'https://learningspacedesignanddevelopment.blogspot.com/favicon.ico', 'bloggerUrl': 'https://www.blogger.com', 'hasCustomDomain': false, 'httpsEnabled': true, 'enabledCommentProfileImages': true, 'gPlusViewType': 'FILTERED_POSTMOD', 'adultContent': false, 'analyticsAccountNumber': '', 'encoding': 'UTF-8', 'locale': 'en-GB', 'localeUnderscoreDelimited': 'en_gb', 'languageDirection': 'ltr', 'isPrivate': false, 'isMobile': false, 'isMobileRequest': false, 'mobileClass': '', 'isPrivateBlog': false, 'isDynamicViewsAvailable': true, 'feedLinks': '\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Exploring Learning Spaces and Libraries in Asia - Atom\x22 href\x3d\x22https://learningspacedesignanddevelopment.blogspot.com/feeds/posts/default\x22 /\x3e\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/rss+xml\x22 title\x3d\x22Exploring Learning Spaces and Libraries in Asia - RSS\x22 href\x3d\x22https://learningspacedesignanddevelopment.blogspot.com/feeds/posts/default?alt\x3drss\x22 /\x3e\n\x3clink rel\x3d\x22service.post\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Exploring Learning Spaces and Libraries in Asia - Atom\x22 href\x3d\x22https://www.blogger.com/feeds/8049505980410604410/posts/default\x22 /\x3e\n\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Exploring Learning Spaces and Libraries in Asia - Atom\x22 href\x3d\x22https://learningspacedesignanddevelopment.blogspot.com/feeds/8444951902650533985/comments/default\x22 /\x3e\n', 'meTag': '', 'adsenseHostId': 'ca-host-pub-1556223355139109', 'adsenseHasAds': false, 'adsenseAutoAds': false, 'boqCommentIframeForm': true, 'loginRedirectParam': '', 'view': '', 'dynamicViewsCommentsSrc': '//www.blogblog.com/dynamicviews/4224c15c4e7c9321/js/comments.js', 'dynamicViewsScriptSrc': '//www.blogblog.com/dynamicviews/22396d80805bcd77', 'plusOneApiSrc': 'https://apis.google.com/js/platform.js', 'disableGComments': true, 'interstitialAccepted': false, 'sharing': {'platforms': [{'name': 'Get link', 'key': 'link', 'shareMessage': 'Get link', 'target': ''}, {'name': 'Facebook', 'key': 'facebook', 'shareMessage': 'Share to Facebook', 'target': 'facebook'}, {'name': 'BlogThis!', 'key': 'blogThis', 'shareMessage': 'BlogThis!', 'target': 'blog'}, {'name': 'X', 'key': 'twitter', 'shareMessage': 'Share to X', 'target': 'twitter'}, {'name': 'Pinterest', 'key': 'pinterest', 'shareMessage': 'Share to Pinterest', 'target': 'pinterest'}, {'name': 'Email', 'key': 'email', 'shareMessage': 'Email', 'target': 'email'}], 'disableGooglePlus': true, 'googlePlusShareButtonWidth': 0, 'googlePlusBootstrap': '\x3cscript type\x3d\x22text/javascript\x22\x3ewindow.___gcfg \x3d {\x27lang\x27: \x27en_GB\x27};\x3c/script\x3e'}, 'hasCustomJumpLinkMessage': false, 'jumpLinkMessage': 'Read more', 'pageType': 'item', 'postId': '8444951902650533985', 'postImageThumbnailUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s72-c/logo.gif', 'postImageUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif', 'pageName': 'The Hong Kong University of Science and Technology - Learning Commons', 'pageTitle': 'Exploring Learning Spaces and Libraries in Asia: The Hong Kong University of Science and Technology - Learning Commons'}}, {'name': 'features', 'data': {}}, {'name': 'messages', 'data': {'edit': 'Edit', 'linkCopiedToClipboard': 'Link copied to clipboard', 'ok': 'Ok', 'postLink': 'Post link'}}, {'name': 'template', 'data': {'name': 'Watermark', 'localizedName': 'Watermark', 'isResponsive': false, 'isAlternateRendering': false, 'isCustom': false, 'variant': 'flower', 'variantId': 'flower'}}, {'name': 'view', 'data': {'classic': {'name': 'classic', 'url': '?view\x3dclassic'}, 'flipcard': {'name': 'flipcard', 'url': '?view\x3dflipcard'}, 'magazine': {'name': 'magazine', 'url': '?view\x3dmagazine'}, 'mosaic': {'name': 'mosaic', 'url': '?view\x3dmosaic'}, 'sidebar': {'name': 'sidebar', 'url': '?view\x3dsidebar'}, 'snapshot': {'name': 'snapshot', 'url': '?view\x3dsnapshot'}, 'timeslide': {'name': 'timeslide', 'url': '?view\x3dtimeslide'}, 'isMobile': false, 'title': 'The Hong Kong University of Science and Technology - Learning Commons', 'description': '      This university has the most spectacular location at \x22Clear Water Bay\x22 in the New Territories      View of Clear Water Bay    \xa0 Imagin...', 'featuredImage': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBbTl_bVa-JG0vHJKnvN6hU2xj5HMRdBDdnyolTNYjhSx1EGfbMERawKiB_5bdfGSQQPs7Ie438PA9DlQsMhmUMirQUfVryI5xTzgXVs8meYCEHF2VazTiyc8qrwbr00SeV676nXp5lus/s1600/logo.gif', 'url': 'https://learningspacedesignanddevelopment.blogspot.com/2012/05/hong-kong-university-of-science-and.html', 'type': 'item', 'isSingleItem': true, 'isMultipleItems': false, 'isError': false, 'isPage': false, 'isPost': true, 'isHomepage': false, 'isArchive': false, 'isLabelSearch': false, 'postId': 8444951902650533985}}]);
+_WidgetManager._RegisterWidget('_NavbarView', new _WidgetInfo('Navbar1', 'navbar', document.getElementById('Navbar1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_HeaderView', new _WidgetInfo('Header1', 'header', document.getElementById('Header1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogView', new _WidgetInfo('Blog1', 'main', document.getElementById('Blog1'), {'cmtInteractionsEnabled': false, 'lightboxEnabled': true, 'lightboxModuleUrl': 'https://www.blogger.com/static/v1/jsbin/3814676514-lbx__en_gb.js', 'lightboxCssUrl': 'https://www.blogger.com/static/v1/v-css/828616780-lightbox_bundle.css'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_FollowersView', new _WidgetInfo('Followers1', 'sidebar-left-1', document.getElementById('Followers1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogArchiveView', new _WidgetInfo('BlogArchive1', 'sidebar-left-1', document.getElementById('BlogArchive1'), {'languageDirection': 'ltr', 'loadingMessage': 'Loading\x26hellip;'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_ProfileView', new _WidgetInfo('Profile1', 'sidebar-left-1', document.getElementById('Profile1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_AttributionView', new _WidgetInfo('Attribution1', 'footer-3', document.getElementById('Attribution1'), {}, 'displayModeFull'));
+</script>
+</body>
+</html>
