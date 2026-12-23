@@ -3,8 +3,6 @@
 <p align="center"><strong>香港科技大学 · 清水湾校园漫游</strong></p>
 <p align="center">Windows 64 位　·　第一人称探索　·　自由飞行　·　离线运行</p>
 
-[![从红鸟广场正面看环形学术大楼，日晷位于广场中央](docs/screenshots/sundial.jpg)](docs/screenshots/sundial.jpg)
-
 <p align="center"><a href="#校园实景">实机截图</a>　·　<a href="#开始漫游">开始漫游</a>　·　<a href="#操作指南">操作指南</a>　·　<a href="#模型与开发">模型与开发</a></p>
 
 从红鸟日晷沿台阶走向主楼，穿过香港赛马会大堂，抬头能看见拱形玻璃天顶。想看校园如何沿山坡向海边展开，按 **F** 切换到飞行模式，越过屋顶就能看到宿舍、运动场和海湾。
@@ -13,15 +11,19 @@
 
 ## 校园实景
 
-以下画面均由第 79 版游戏直接截取。点击图片可查看 2560 × 1440 原图。
+点击下方 8 张实机截图中的任意一张，即可查看原图。
 
-| 北门 · 校名牌与回旋处 | 红鸟广场 · 环形主楼正面 |
-| :--- | :--- |
-| [![从北门车道看校名牌、旗杆与树木](docs/screenshots/north-gate.jpg)](docs/screenshots/north-gate.jpg) | [![从广场中轴俯看日晷、台阶和主楼入口](docs/screenshots/academic-building.jpg)](docs/screenshots/academic-building.jpg) |
+| 红鸟广场 · 环形主楼正面 | 北门 · 校名牌与回旋处 |
+| :---: | :---: |
+| [![从红鸟广场正面看环形学术大楼，日晷位于广场中央](docs/screenshots/sundial.jpg)](docs/screenshots/sundial.jpg) | [![从北门车道看校名牌、旗杆与树木](docs/screenshots/north-gate.jpg)](docs/screenshots/north-gate.jpg) |
 | **香港赛马会大堂 · 玻璃天顶** | **工程学院 · 树形灯与展墙** |
 | [![玻璃天顶下的中庭和远处拱门](docs/screenshots/atrium.jpg)](docs/screenshots/atrium.jpg) | [![工程学院树形灯与两侧展柜](docs/screenshots/engineering.jpg)](docs/screenshots/engineering.jpg) |
-| **海滨 · 宿舍与运动场** | **空中视角 · 山海之间的校园** |
-| [![沿海岸排列的宿舍楼和运动场](docs/screenshots/seafront.jpg)](docs/screenshots/seafront.jpg) | [![香港科技大学校园全景](docs/screenshots/campus.jpg)](docs/screenshots/campus.jpg) |
+| **逸夫演艺中心 · 环形露台** | **LG7 · 海侧学生餐厅** |
+| [![逸夫演艺中心的白色弧形外墙、玻璃幕墙与环形露台](docs/screenshots/shaw-auditorium.png)](docs/screenshots/shaw-auditorium.png) | [![LG7 海侧学生餐厅里的红色座椅、餐饮档口和扶梯](docs/screenshots/lg7-restaurant.jpg)](docs/screenshots/lg7-restaurant.jpg) |
+| **海滨全景 · 宿舍与运动场** | **校园全景 · 山海之间的清水湾** |
+| [![沿海岸排列的宿舍楼和运动场](docs/screenshots/seafront.jpg)](docs/screenshots/seafront.jpg) | [![从空中俯瞰香港科技大学校园](docs/screenshots/campus.jpg)](docs/screenshots/campus.jpg) |
+
+[从高处看红鸟广场与主楼入口](docs/screenshots/academic-building.jpg)
 
 ## 开始漫游
 
